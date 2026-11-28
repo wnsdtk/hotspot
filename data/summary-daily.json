@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T12:03:04.198995+08:00",
+  "generated_at": "2026-11-28T22:03:51.269875+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,25 +50,67 @@
           "hits": 2
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 4
+        },
+        {
+          "text": "#$WLFI 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$OKOWARE 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$马赛克 马斯克提及发酵",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$WLFI",
+          "chain": "sol",
+          "ca": "HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump",
+          "hits": 4
+        },
+        {
+          "symbol": "$BNBunnies",
+          "chain": "bsc",
+          "ca": "0x3194e80ab4429407c3cd57e3d3ff2b477bf07777",
+          "hits": 3
+        },
+        {
+          "symbol": "$OKOWARE",
+          "chain": "sol",
+          "ca": "ANxUJcRwevw9xcWMQNrwgpzcdeSgXzNq6hLUxGG3pump",
+          "hits": 3
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$mihao",
-      "coin_ca": "0xebe0f167b6bbac37f68ab7b9930b30799f487777",
-      "coin_chain": "bsc"
-    },
-    {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$小猫仙人",
-      "coin_ca": "0x0e45c50e8eb74382f8c985fd56829e2568807777",
+      "coin_symbol": "$赛伊德",
+      "coin_ca": "0x678a8a5c92bee66ab7989d4abc4c1985b1277777",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$DCTY",
-      "coin_ca": "FKzLbmXpyk3qxY4j3CbxqwjdtbCWb1HZZttok9AD5dio",
+      "coin_symbol": "$John",
+      "coin_ca": "EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump",
       "coin_chain": "sol"
     }
   ],
@@ -76,21 +118,15 @@
     "2026-11-28": {
       "tags": [
         {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$mihao",
-          "coin_ca": "0xebe0f167b6bbac37f68ab7b9930b30799f487777",
-          "coin_chain": "bsc"
-        },
-        {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$小猫仙人",
-          "coin_ca": "0x0e45c50e8eb74382f8c985fd56829e2568807777",
+          "coin_symbol": "$赛伊德",
+          "coin_ca": "0x678a8a5c92bee66ab7989d4abc4c1985b1277777",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$DCTY",
-          "coin_ca": "FKzLbmXpyk3qxY4j3CbxqwjdtbCWb1HZZttok9AD5dio",
+          "coin_symbol": "$John",
+          "coin_ca": "EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump",
           "coin_chain": "sol"
         }
       ],
@@ -120,7 +156,32 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 4
+        },
+        {
+          "text": "#$WLFI 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$OKOWARE 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$马赛克 马斯克提及发酵",
+          "hits": 1
+        }
+      ]
     }
   }
 }
