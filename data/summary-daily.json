@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T12:03:44.139279+08:00",
+  "generated_at": "2026-11-29T22:01:11.991317+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,24 +50,100 @@
           "hits": 3
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$埃隆 马斯克提及发酵",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$币安人生模拟",
+          "chain": "bsc",
+          "ca": "0x355f184e506151b077e341a665eacb69da287777",
+          "hits": 4
+        },
+        {
+          "symbol": "$EIDOS",
+          "chain": "bsc",
+          "ca": "0x678030f7cdad53a2283ef5cb66d7d9847b2e7777",
+          "hits": 3
+        },
+        {
+          "symbol": "$大黄",
+          "chain": "bsc",
+          "ca": "0x112304e8047fc38e36d9fe1bfacedd6922957777",
+          "hits": 3
+        }
+      ]
     }
   },
   "tags": [
     {
+      "text": "#$ELON6900 马斯克提及发酵",
+      "coin_symbol": "$ELON6900",
+      "coin_ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
+      "coin_chain": "bsc"
+    },
+    {
+      "text": "#人物概念持续发酵",
+      "coin_symbol": "$ELON6900",
+      "coin_ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
+      "coin_chain": "bsc"
+    },
+    {
+      "text": "#BSC链新币最密集",
+      "coin_symbol": "$ELONCOIN",
+      "coin_ca": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
+      "coin_chain": "bsc"
+    },
+    {
       "text": "#新币发行加速",
-      "coin_symbol": "$BAMBOO",
-      "coin_ca": "BSSMtV2RyDNPrX5tNRfsgNPEprtmcArAaN96hBUtFhSW",
-      "coin_chain": "sol"
+      "coin_symbol": "$ELONCOIN",
+      "coin_ca": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
+      "coin_chain": "bsc"
     }
   ],
   "history": {
     "2026-11-29": {
       "tags": [
         {
+          "text": "#$ELON6900 马斯克提及发酵",
+          "coin_symbol": "$ELON6900",
+          "coin_ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
+          "coin_chain": "bsc"
+        },
+        {
+          "text": "#人物概念持续发酵",
+          "coin_symbol": "$ELON6900",
+          "coin_ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
+          "coin_chain": "bsc"
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "coin_symbol": "$ELONCOIN",
+          "coin_ca": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
+          "coin_chain": "bsc"
+        },
+        {
           "text": "#新币发行加速",
-          "coin_symbol": "$BAMBOO",
-          "coin_ca": "BSSMtV2RyDNPrX5tNRfsgNPEprtmcArAaN96hBUtFhSW",
-          "coin_chain": "sol"
+          "coin_symbol": "$ELONCOIN",
+          "coin_ca": "0x9146d40fd13b05f7f81efaa0d4c702c1c3a97777",
+          "coin_chain": "bsc"
         }
       ],
       "morning": [
@@ -96,7 +172,24 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$埃隆 马斯克提及发酵",
+          "hits": 1
+        }
+      ]
     }
   }
 }
