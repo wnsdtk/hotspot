@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:04:49.053624+08:00",
+  "generated_at": "2026-11-30T22:04:04.673234+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,6 +50,54 @@
           "hits": 2
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#$ELON6900 马斯克提及发酵",
+          "hits": 9
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#人物概念持续发酵",
+          "hits": 5
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$RIKU 同名代币",
+          "hits": 2
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$ELON6900",
+          "chain": "bsc",
+          "ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
+          "hits": 14
+        },
+        {
+          "symbol": "$RIKU",
+          "chain": "sol",
+          "ca": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+          "hits": 4
+        },
+        {
+          "symbol": "$Coin",
+          "chain": "sol",
+          "ca": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+          "hits": 2
+        }
+      ]
     }
   },
   "tags": [
@@ -60,21 +108,21 @@
       "coin_chain": "bsc"
     },
     {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$HEPE",
-      "coin_ca": "CGVXLmus5quYiywDi8BsFX9gt64LHjVETEC3VfSv5Fyb",
-      "coin_chain": "sol"
+      "text": "#$Frontier 同名代币",
+      "coin_symbol": "$Frontier",
+      "coin_ca": "0x511c23341f99e266759c683813948c7553b67777",
+      "coin_chain": "bsc"
     },
     {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$BSC",
-      "coin_ca": "0xb5a5d1f1a6fc009e68f0cbbf9926cfa3f3997777",
+      "coin_symbol": "$Starsheep",
+      "coin_ca": "0xc85a6ef6f886e184d26386987e47a85d51568888",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$Coin",
-      "coin_ca": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+      "coin_symbol": "$RED",
+      "coin_ca": "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump",
       "coin_chain": "sol"
     }
   ],
@@ -88,21 +136,21 @@
           "coin_chain": "bsc"
         },
         {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$HEPE",
-          "coin_ca": "CGVXLmus5quYiywDi8BsFX9gt64LHjVETEC3VfSv5Fyb",
-          "coin_chain": "sol"
+          "text": "#$Frontier 同名代币",
+          "coin_symbol": "$Frontier",
+          "coin_ca": "0x511c23341f99e266759c683813948c7553b67777",
+          "coin_chain": "bsc"
         },
         {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$BSC",
-          "coin_ca": "0xb5a5d1f1a6fc009e68f0cbbf9926cfa3f3997777",
+          "coin_symbol": "$Starsheep",
+          "coin_ca": "0xc85a6ef6f886e184d26386987e47a85d51568888",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$Coin",
-          "coin_ca": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+          "coin_symbol": "$RED",
+          "coin_ca": "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump",
           "coin_chain": "sol"
         }
       ],
@@ -132,7 +180,32 @@
           "hits": 2
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#$ELON6900 马斯克提及发酵",
+          "hits": 9
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#人物概念持续发酵",
+          "hits": 5
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$RIKU 同名代币",
+          "hits": 2
+        }
+      ]
     }
   }
 }
