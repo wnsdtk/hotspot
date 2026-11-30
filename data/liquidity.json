@@ -1,122 +1,122 @@
 {
-  "updated_at": "2026-12-01T04:36:33.794676+08:00",
+  "updated_at": "2026-12-01T04:41:34.950378+08:00",
   "chains": [
     {
       "chain": "BSC",
-      "net_inflow": -48947.87703098048,
+      "net_inflow": -33862.18102389731,
       "metrics": {
-        "volume": 920420.6577259689,
-        "buy_volume": 435736.3903474942,
-        "sell_volume": 484684.2673784747,
-        "wallet_count": 3863.0,
-        "token_count": 673.0,
-        "token_created_count": 265.0,
+        "volume": 912718.0353861379,
+        "buy_volume": 439427.92718112026,
+        "sell_volume": 473290.1082050176,
+        "wallet_count": 3873.0,
+        "token_count": 658.0,
+        "token_created_count": 234.0,
         "token_migrated_count": 0.0,
-        "tx_count": 12029.0,
-        "volume_change_pct": -7.78,
-        "avg_buy_per_wallet": 112.8
+        "tx_count": 11747.0,
+        "volume_change_pct": -3.25,
+        "avg_buy_per_wallet": 113.46
       },
       "top_tokens": []
     },
     {
       "chain": "Solana",
-      "net_inflow": 399016.05310927145,
+      "net_inflow": 360582.4662710363,
       "metrics": {
-        "volume": 13756305.491351208,
-        "buy_volume": 7077660.77223024,
-        "sell_volume": 6678644.719120968,
-        "wallet_count": 52331.0,
-        "token_count": 5841.0,
-        "token_created_count": 2187.0,
-        "token_migrated_count": 46.0,
-        "tx_count": 370917.0,
-        "volume_change_pct": -4.8,
-        "avg_buy_per_wallet": 135.25
+        "volume": 14064727.425668746,
+        "buy_volume": 7212654.945969891,
+        "sell_volume": 6852072.4796988545,
+        "wallet_count": 52881.0,
+        "token_count": 5840.0,
+        "token_created_count": 2152.0,
+        "token_migrated_count": 48.0,
+        "tx_count": 371086.0,
+        "volume_change_pct": -4.71,
+        "avg_buy_per_wallet": 136.39
       },
       "top_tokens": []
     },
     {
       "chain": "Robinhood",
-      "net_inflow": 67052.89899344812,
+      "net_inflow": 105286.43332985218,
       "metrics": {
-        "volume": 1630850.1366084644,
-        "buy_volume": 848951.5178009563,
-        "sell_volume": 781898.6188075081,
-        "wallet_count": 5351.0,
-        "token_count": 466.0,
-        "token_created_count": 71.0,
+        "volume": 1528641.6696123085,
+        "buy_volume": 816964.0514710803,
+        "sell_volume": 711677.6181412281,
+        "wallet_count": 5216.0,
+        "token_count": 472.0,
+        "token_created_count": 80.0,
         "token_migrated_count": 4.0,
-        "tx_count": 16346.0,
-        "volume_change_pct": -20.92,
-        "avg_buy_per_wallet": 158.65
+        "tx_count": 15868.0,
+        "volume_change_pct": -24.43,
+        "avg_buy_per_wallet": 156.63
       },
       "top_tokens": []
     },
     {
       "chain": "OKX",
-      "net_inflow": -468.31442806299515,
+      "net_inflow": -189.44314574254935,
       "metrics": {
-        "volume": 1153.6805248835458,
-        "buy_volume": 342.6830484102753,
-        "sell_volume": 810.9974764732705,
+        "volume": 1190.6505495106373,
+        "buy_volume": 500.603701884044,
+        "sell_volume": 690.0468476265934,
         "wallet_count": 28.0,
         "token_count": 1.0,
-        "token_created_count": 1.0,
+        "token_created_count": 0.0,
         "token_migrated_count": 0.0,
         "tx_count": 28.0,
-        "volume_change_pct": 21.22,
-        "avg_buy_per_wallet": 12.24
+        "volume_change_pct": 15.5,
+        "avg_buy_per_wallet": 17.88
       },
       "top_tokens": []
     },
     {
       "chain": "Base",
-      "net_inflow": 287994.2415091435,
+      "net_inflow": 297724.51928760274,
       "metrics": {
-        "volume": 3195256.277014414,
-        "buy_volume": 1741625.2592617788,
-        "sell_volume": 1453631.0177526353,
-        "wallet_count": 508.0,
-        "token_count": 196.0,
-        "token_created_count": 147.0,
+        "volume": 3208102.8604438463,
+        "buy_volume": 1752913.6898657244,
+        "sell_volume": 1455189.1705781217,
+        "wallet_count": 499.0,
+        "token_count": 219.0,
+        "token_created_count": 134.0,
         "token_migrated_count": 0.0,
-        "tx_count": 2539.0,
-        "volume_change_pct": -17.6,
-        "avg_buy_per_wallet": 3428.4
+        "tx_count": 2596.0,
+        "volume_change_pct": 308.72,
+        "avg_buy_per_wallet": 3512.85
       },
       "top_tokens": []
     },
     {
       "chain": "Arc",
-      "net_inflow": 724.134938005128,
+      "net_inflow": 4765.941596355002,
       "metrics": {
-        "volume": 2120.1440080543225,
-        "buy_volume": 1422.1394730297252,
-        "sell_volume": 698.0045350245972,
-        "wallet_count": 67.0,
-        "token_count": 15.0,
+        "volume": 7278.973897653503,
+        "buy_volume": 6022.457747004252,
+        "sell_volume": 1256.5161506492504,
+        "wallet_count": 81.0,
+        "token_count": 13.0,
         "token_created_count": 3.0,
         "token_migrated_count": 0.0,
-        "tx_count": 111.0,
-        "volume_change_pct": -53.62,
-        "avg_buy_per_wallet": 21.23
+        "tx_count": 131.0,
+        "volume_change_pct": 63.81,
+        "avg_buy_per_wallet": 74.35
       },
       "top_tokens": []
     },
     {
       "chain": "Ethereum",
-      "net_inflow": -1303.4401852503652,
+      "net_inflow": -617.5870499484663,
       "metrics": {
-        "volume": 18004.255375153003,
-        "buy_volume": 8350.407594951319,
-        "sell_volume": 9653.847780201684,
-        "wallet_count": 90.0,
-        "token_count": 24.0,
+        "volume": 13362.739291379166,
+        "buy_volume": 6372.57612071535,
+        "sell_volume": 6990.163170663816,
+        "wallet_count": 80.0,
+        "token_count": 23.0,
         "token_created_count": 4.0,
         "token_migrated_count": 0.0,
-        "tx_count": 150.0,
-        "volume_change_pct": -71.76,
-        "avg_buy_per_wallet": 92.78
+        "tx_count": 124.0,
+        "volume_change_pct": -72.49,
+        "avg_buy_per_wallet": 79.66
       },
       "top_tokens": []
     }
