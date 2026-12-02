@@ -1,66 +1,66 @@
 {
- "updated_at": "2026-12-02T11:02:42.317+08:00",
+ "updated_at": "2026-12-02T11:33:20.918+08:00",
  "chains": {
   "BSC": [
    {
     "symbol": "FIGHT",
     "name": "FIGHT / USDT 0.007%",
     "ca": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-    "price": 0.0253249997215802,
-    "chg24": 44.365,
-    "vol24": 87832629.9416264,
-    "mcap": 25977061.6746415,
+    "price": 0.0269735450542497,
+    "chg24": 56.916,
+    "vol24": 87449010.2907204,
+    "mcap": 27684633.3162639,
     "url": ""
    },
    {
     "symbol": "EVAA",
     "name": "EVAA / USDT 0.01%",
     "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-    "price": 13.0471185164613,
-    "chg24": -4.685,
-    "vol24": 11921050.6878594,
-    "mcap": 397413120.623243,
+    "price": 13.1245047796811,
+    "chg24": -2.955,
+    "vol24": 12027491.5083509,
+    "mcap": 390768338.168165,
     "url": ""
    },
    {
     "symbol": "RIVER",
     "name": "RIVER / USDT 0.007%",
     "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-    "price": 0.752306041553672,
-    "chg24": -44.811,
-    "vol24": 10213353.0047029,
-    "mcap": 34344107.9517422,
+    "price": 0.752209823707855,
+    "chg24": -40.39,
+    "vol24": 9558928.47240229,
+    "mcap": 34016799.7367505,
     "url": ""
+   },
+   {
+    "symbol": "Warren",
+    "name": "Warren Currency",
+    "ca": "0xCd6c1131958313d7e96E49CA83f9676f7E233152",
+    "price": 0.005315,
+    "chg24": 4037,
+    "vol24": 189203.27,
+    "mcap": 111626,
+    "url": "https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729"
    },
    {
     "symbol": "BUFFET",
     "name": "The Greatest Investor",
     "ca": "0x0aE59b5F6bb57cd95876415425Bc8fe8Ca747777",
-    "price": 0.00005923,
-    "chg24": 61.61,
-    "vol24": 177066.08,
-    "mcap": 59240,
+    "price": 0.00003717,
+    "chg24": 1.4,
+    "vol24": 185842.15,
+    "mcap": 37171,
     "url": "https://dexscreener.com/bsc/0x5f2f78ad2856c2b3fdf36bcd7a4d94430dd19fa9"
    },
    {
     "symbol": "AI",
     "name": "Altair Intellect",
     "ca": "0xBCC22c2eC4e6728625cF40435EDCc6CC0a567777",
-    "price": 0.000002501,
-    "chg24": -93.08,
-    "vol24": 103778.68,
-    "mcap": 2502,
+    "price": 0.000002093,
+    "chg24": -94.21,
+    "vol24": 104093.35,
+    "mcap": 2094,
     "url": "https://dexscreener.com/bsc/0x6ebe598e2b9fb7039f49c1d21a8cf6a9c258f3e4"
-   },
-   {
-    "symbol": "Warren",
-    "name": "Warren Currency",
-    "ca": "0xCd6c1131958313d7e96E49CA83f9676f7E233152",
-    "price": 0.001702,
-    "chg24": 1225,
-    "vol24": 77526.17,
-    "mcap": 35746,
-    "url": "https://dexscreener.com/bsc/0x618ab334f743a68226f945b5249a0238d3d0357be509271c12e556d7082a7729"
    }
   ],
   "Solana": [
@@ -68,40 +68,50 @@
     "symbol": "SICLA",
     "name": "SI Claudia",
     "ca": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-    "price": 0.0008669,
-    "chg24": 2246,
-    "vol24": 3531295.83,
-    "mcap": 866881,
+    "price": 0.000001756,
+    "chg24": -95.25,
+    "vol24": 3582781.22,
+    "mcap": 1756,
     "url": "https://dexscreener.com/solana/5ayutxmzkwnc4zsfjrktex8a6udrzmpcffudy5usgdjm"
    },
    {
     "symbol": "BUFFETT",
     "name": "RIP Warren Buffett",
     "ca": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
-    "price": 0.00003221,
-    "chg24": -65.34,
-    "vol24": 1235252.59,
-    "mcap": 32219,
+    "price": 0.000002152,
+    "chg24": -97.68,
+    "vol24": 1242631.26,
+    "mcap": 2152,
     "url": "https://dexscreener.com/solana/h17pjsaj19weggvb9fqlnwh35p8ypxfjqhyjb4jkt62p"
    },
    {
     "symbol": "CatBoy",
     "name": "CatBoy",
     "ca": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
-    "price": 0.002102,
-    "chg24": 2152,
-    "vol24": 1025325.7,
-    "mcap": 2102905,
+    "price": 0.001673,
+    "chg24": 1692,
+    "vol24": 1094885.62,
+    "mcap": 1673417,
     "url": "https://dexscreener.com/solana/evsnvnuzckxundtwga3bdmkygqlbydarajhz6dikqp6b"
+   },
+   {
+    "symbol": "BUFFET",
+    "name": "Warren Buffet",
+    "ca": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
+    "price": 0.0005707,
+    "chg24": 417,
+    "vol24": 967583.55,
+    "mcap": 570749,
+    "url": "https://dexscreener.com/solana/cjrwv2tyzewnsbb6tuy67pjphnbuqamia3tlteswzhnw"
    },
    {
     "symbol": "OFFCUT",
     "name": "Offcut",
     "ca": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
-    "price": 0.00007873,
-    "chg24": 145,
-    "vol24": 851465.48,
-    "mcap": 78520,
+    "price": 0.00006502,
+    "chg24": 102,
+    "vol24": 861803.3,
+    "mcap": 64844,
     "url": "https://dexscreener.com/solana/hlgsw76rutx6lcmcgao8okfk4hiyergayt2cmcyewxxp"
    },
    {
@@ -118,10 +128,10 @@
     "symbol": "AI",
     "name": "Amazon Inu",
     "ca": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-    "price": 0.00007855,
-    "chg24": 196,
-    "vol24": 451025.34,
-    "mcap": 78558,
+    "price": 0.00008722,
+    "chg24": 228,
+    "vol24": 452695,
+    "mcap": 87222,
     "url": "https://dexscreener.com/solana/8fbatmnjmybhvftxjrufsbkazojj3g7tijaksndgfsdt"
    },
    {
@@ -133,16 +143,6 @@
     "vol24": 331555.8,
     "mcap": 1783,
     "url": "https://dexscreener.com/solana/enygsnvptoiwtjvzcm8gpbwqqngdtqjevvr16vzsxdkv"
-   },
-   {
-    "symbol": "BUFFETT",
-    "name": "Warren Buffett",
-    "ca": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
-    "price": 0.000002107,
-    "chg24": -86.49,
-    "vol24": 243170.91,
-    "mcap": 2107,
-    "url": "https://dexscreener.com/solana/39cy421msxvouapr4nzmfneuegvgstx3q2jmajxj3mdw"
    }
   ],
   "Ethereum": [
@@ -150,60 +150,60 @@
     "symbol": "Fortnite2",
     "name": "Fortnite2 / ETH",
     "ca": "0x500d648ff468178111a40ed71e3263b50eac2d14",
-    "price": 0.0134860908383412,
-    "chg24": 8.305,
-    "vol24": 2971249.36982581,
-    "mcap": 13273702.64,
+    "price": 0.0131661896267743,
+    "chg24": 14.005,
+    "vol24": 2943745.22740009,
+    "mcap": 13166189.63,
     "url": ""
    },
    {
     "symbol": "INFINITE",
     "name": "INFINITE / ETH",
     "ca": "0x2b6b8877e5a8de0dd75b7d129f0caca8aacc18ea",
-    "price": 0.00927698454175366,
-    "chg24": 161993.157,
-    "vol24": 2726705.66820463,
-    "mcap": 9306032.969,
-    "url": ""
-   },
-   {
-    "symbol": "PEPE",
-    "name": "PEPE / WETH",
-    "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "price": 0.0000034225401942057,
-    "chg24": -6.246,
-    "vol24": 1630105.58596203,
-    "mcap": 1416152476.46065,
-    "url": ""
-   },
-   {
-    "symbol": "GROKTIMUS",
-    "name": "GROKTIMUS / ETH",
-    "ca": "0x163dc10445f9c5187c7ddf1c16c7a27c99d08001",
-    "price": 0.0146255137407522,
-    "chg24": 4186.777,
-    "vol24": 1335883.35570826,
-    "mcap": 14625513.74,
+    "price": 0.00951335822772635,
+    "chg24": 165604.363,
+    "vol24": 2825202.5847719,
+    "mcap": 9513358.228,
     "url": ""
    },
    {
     "symbol": "LQDM",
     "name": "LIQUIDMANZANA",
     "ca": "0x62Da71e8E2bd84Dc718BDF570f56e077fBB9C502",
-    "price": 0.2469,
-    "chg24": 62.37,
-    "vol24": 798422.03,
-    "mcap": 191897254,
+    "price": 0.18,
+    "chg24": 18.36,
+    "vol24": 1672346.29,
+    "mcap": 139882585,
     "url": "https://dexscreener.com/ethereum/0x7920d38753c98d55fea52fa47ee78ed8b988b94bce6323a46833c424a9550bda"
+   },
+   {
+    "symbol": "GROKTIMUS",
+    "name": "GROKTIMUS / ETH",
+    "ca": "0x163dc10445f9c5187c7ddf1c16c7a27c99d08001",
+    "price": 0.0096993207388155,
+    "chg24": 4881.301,
+    "vol24": 1365684.53527581,
+    "mcap": 9699320.739,
+    "url": ""
+   },
+   {
+    "symbol": "PEPE",
+    "name": "PEPE / WETH",
+    "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "price": 0.00000342818053267384,
+    "chg24": -9.768,
+    "vol24": 1319324.39819591,
+    "mcap": 1418486292.74627,
+    "url": ""
    },
    {
     "symbol": "SP",
     "name": "SP / ETH",
     "ca": "0x8bb6aa42be6551d9843ce3f4ec5297b6c0d9179c",
-    "price": 0.00298544127973548,
-    "chg24": 10736.283,
-    "vol24": 468083.525328759,
-    "mcap": 2962437.51,
+    "price": 0.00315926071111034,
+    "chg24": 11374.392,
+    "vol24": 492374.903255276,
+    "mcap": 3136884.573,
     "url": ""
    }
   ]
