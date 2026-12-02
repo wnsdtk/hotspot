@@ -1,72 +1,32 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T22:00:00.605334+08:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:04:26.318825+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
       "themes": [
         {
+          "text": "#动物Meme持续发酵",
+          "hits": 12
+        },
+        {
           "text": "#新币发行加速",
           "hits": 12
         },
         {
-          "text": "#BSC链新币最密集",
-          "hits": 7
-        },
-        {
-          "text": "#$BENI 同名代币",
-          "hits": 6
-        },
-        {
-          "text": "#动物Meme持续发酵",
+          "text": "#$GROKTIMUS 同名代币",
           "hits": 4
         },
         {
-          "text": "#$ELON6900 马斯克提及发酵",
+          "text": "#$BUFFETT 同名代币",
           "hits": 3
-        },
-        {
-          "text": "#$SXSI 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$BENI",
-          "chain": "bsc",
-          "ca": "0x3ce4fe2daf19bca1dd39487c931e0547b6cd7777",
-          "hits": 9
-        },
-        {
-          "symbol": "$ELON6900",
-          "chain": "bsc",
-          "ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
-          "hits": 3
-        },
-        {
-          "symbol": "$INFINITE",
-          "chain": "sol",
-          "ca": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-          "hits": 3
-        }
-      ]
-    },
-    "evening": {
-      "themes": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
         },
         {
           "text": "#BSC链新币最密集",
-          "hits": 9
+          "hits": 2
         },
         {
-          "text": "#$ELON6900 马斯克提及发酵",
-          "hits": 3
-        },
-        {
-          "text": "#动物Meme持续发酵",
+          "text": "#$BUFFETTCOIN 同名代币",
           "hits": 2
         }
       ],
@@ -75,18 +35,18 @@
           "symbol": "$Froggie",
           "chain": "bsc",
           "ca": "0x43763504c30c109306dfb2def93e3aa4c8557777",
+          "hits": 9
+        },
+        {
+          "symbol": "$GROKTIMUS",
+          "chain": "sol",
+          "ca": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
           "hits": 4
         },
         {
-          "symbol": "$ELON6900",
-          "chain": "bsc",
-          "ca": "0x2a7d54a1c7629f0b632d66cd503757d28c9c7777",
-          "hits": 3
-        },
-        {
-          "symbol": "$KRUSTY",
+          "symbol": "$BUFFETT",
           "chain": "sol",
-          "ca": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
+          "ca": "9HYeQmBQ6CaPKyMCa19wcxNpyyULsurSqpLUHZ6JHR6P",
           "hits": 3
         }
       ]
@@ -94,9 +54,9 @@
   },
   "tags": [
     {
-      "text": "#$페페 同名代币",
-      "coin_symbol": "$페페",
-      "coin_ca": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+      "text": "#$Warren 同名代币",
+      "coin_symbol": "$Warren",
+      "coin_ca": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
       "coin_chain": "sol"
     },
     {
@@ -106,19 +66,25 @@
       "coin_chain": "bsc"
     },
     {
+      "text": "#BSC链新币最密集",
+      "coin_symbol": "$Warren",
+      "coin_ca": "0xb3445fc1d7d734679884700c9bb8b5daeb387777",
+      "coin_chain": "bsc"
+    },
+    {
       "text": "#新币发行加速",
-      "coin_symbol": "$BAG",
-      "coin_ca": "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4",
+      "coin_symbol": "$KNOB",
+      "coin_ca": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
       "coin_chain": "sol"
     }
   ],
   "history": {
-    "2026-12-01": {
+    "2026-12-02": {
       "tags": [
         {
-          "text": "#$페페 同名代币",
-          "coin_symbol": "$페페",
-          "coin_ca": "ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump",
+          "text": "#$Warren 同名代币",
+          "coin_symbol": "$Warren",
+          "coin_ca": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
           "coin_chain": "sol"
         },
         {
@@ -128,56 +94,45 @@
           "coin_chain": "bsc"
         },
         {
+          "text": "#BSC链新币最密集",
+          "coin_symbol": "$Warren",
+          "coin_ca": "0xb3445fc1d7d734679884700c9bb8b5daeb387777",
+          "coin_chain": "bsc"
+        },
+        {
           "text": "#新币发行加速",
-          "coin_symbol": "$BAG",
-          "coin_ca": "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4",
+          "coin_symbol": "$KNOB",
+          "coin_ca": "3wxxvJzJ7iP66QjB33zK56JFA7FP9QFfZ5GCZLXWFdEH",
           "coin_chain": "sol"
         }
       ],
       "morning": [
         {
+          "text": "#动物Meme持续发酵",
+          "hits": 12
+        },
+        {
           "text": "#新币发行加速",
           "hits": 12
         },
         {
-          "text": "#BSC链新币最密集",
-          "hits": 7
-        },
-        {
-          "text": "#$BENI 同名代币",
-          "hits": 6
-        },
-        {
-          "text": "#动物Meme持续发酵",
+          "text": "#$GROKTIMUS 同名代币",
           "hits": 4
         },
         {
-          "text": "#$ELON6900 马斯克提及发酵",
+          "text": "#$BUFFETT 同名代币",
           "hits": 3
-        },
-        {
-          "text": "#$SXSI 同名代币",
-          "hits": 1
-        }
-      ],
-      "evening": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
         },
         {
           "text": "#BSC链新币最密集",
-          "hits": 9
+          "hits": 2
         },
         {
-          "text": "#$ELON6900 马斯克提及发酵",
-          "hits": 3
-        },
-        {
-          "text": "#动物Meme持续发酵",
+          "text": "#$BUFFETTCOIN 同名代币",
           "hits": 2
         }
-      ]
+      ],
+      "evening": []
     }
   }
 }
