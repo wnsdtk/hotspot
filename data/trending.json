@@ -1,79 +1,69 @@
 {
- "updated_at": "2026-12-03T11:35:22.798+08:00",
+ "updated_at": "2026-12-03T12:05:44.630+08:00",
  "chains": {
   "BSC": [
    {
     "symbol": "FIGHT",
     "name": "FIGHT / USDT 0.007%",
     "ca": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-    "price": 0.0265760530815439,
-    "chg24": -1.209,
-    "vol24": 70210500.4095981,
-    "mcap": 27718526.9435253,
+    "price": 0.0257925614986431,
+    "chg24": 1.539,
+    "vol24": 70155867.5322525,
+    "mcap": 27000842.7540012,
     "url": ""
    },
    {
     "symbol": "EVAA",
     "name": "EVAA / USDT 0.01%",
     "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-    "price": 15.464035486494,
-    "chg24": 17.572,
-    "vol24": 15984881.2570073,
-    "mcap": 463921064.390997,
+    "price": 15.2481673383232,
+    "chg24": 19.97,
+    "vol24": 15890736.3883923,
+    "mcap": 457445019.947845,
     "url": ""
    },
    {
     "symbol": "RIVER",
     "name": "RIVER / USDT 0.007%",
     "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-    "price": 1.17807799762678,
-    "chg24": 57.736,
-    "vol24": 12208584.0082113,
-    "mcap": 53450905.8720706,
+    "price": 1.1598036496534,
+    "chg24": 54.938,
+    "vol24": 12700042.5979816,
+    "mcap": 52445676.3404471,
     "url": ""
    },
    {
     "symbol": "BLESS",
     "name": "BLESS / WBNB 0.01%",
     "ca": "0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f",
-    "price": 0.0142567110357276,
-    "chg24": -10.144,
-    "vol24": 4870240.46881753,
-    "mcap": 12135103.7461583,
+    "price": 0.0142221597114171,
+    "chg24": -11.214,
+    "vol24": 4836885.31812889,
+    "mcap": 12108217.7455696,
     "url": ""
    },
    {
     "symbol": "ARK",
     "name": "ARK / USDT",
     "ca": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.37160615786266,
-    "chg24": -0.752,
-    "vol24": 4323875.99800508,
-    "mcap": 184528537.956227,
+    "price": 6.40671616753437,
+    "chg24": -0.76,
+    "vol24": 4334440.79299833,
+    "mcap": 184616896.185216,
     "url": ""
    },
    {
     "symbol": "BILL",
     "name": "BILL / USDT 0.007%",
     "ca": "0xdf24f8c21cb404b3031a450d8e049d6e39fc1fa5",
-    "price": 0.00574646041211158,
-    "chg24": 35.249,
-    "vol24": 2181312.80315759,
-    "mcap": 1552799.1603836,
+    "price": 0.00606382762180399,
+    "chg24": 42.518,
+    "vol24": 2373949.61466771,
+    "mcap": 1637957.43560618,
     "url": ""
    }
   ],
   "Solana": [
-   {
-    "symbol": "S-CLAUDIA",
-    "name": "Santa Claudia",
-    "ca": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
-    "price": 0.001579,
-    "chg24": 1627,
-    "vol24": 1508203.68,
-    "mcap": 1579357,
-    "url": "https://dexscreener.com/solana/dta2du78o4giffvdbnbavcqcbto9a5roawiy5d8usduo"
-   },
    {
     "symbol": "BIBBLOOP",
     "name": "BIBBLOOP",
@@ -85,64 +75,74 @@
     "url": "https://dexscreener.com/solana/cnjr8yahzxtqvxgfrcrtjkvqech3kcvteqjdqsqg9pxp"
    },
    {
+    "symbol": "MARS",
+    "name": "Marscoin",
+    "ca": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+    "price": 0.0008485,
+    "chg24": 762,
+    "vol24": 1149617.32,
+    "mcap": 848545,
+    "url": "https://dexscreener.com/solana/43gs1zqjafqyhnjcunkwrkxenadgqyapm1acvtkbrc5r"
+   },
+   {
+    "symbol": "BRUH",
+    "name": "The Bruhvengers",
+    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "price": 0.00942,
+    "chg24": 5.72,
+    "vol24": 1139245.94,
+    "mcap": 9326651,
+    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv"
+   },
+   {
     "symbol": "BLACKOUT",
     "name": "Blackout",
     "ca": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
-    "price": 0.0002948,
-    "chg24": 642,
-    "vol24": 791721.59,
-    "mcap": 294842,
+    "price": 0.0002988,
+    "chg24": 652,
+    "vol24": 798859.73,
+    "mcap": 298828,
     "url": "https://dexscreener.com/solana/34joatqzbmya5vn4jacuxgvl26gjmcn2uodnsxzdz3vf"
    },
    {
     "symbol": "GROKIA",
     "name": "Grokia",
     "ca": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
-    "price": 0.00006774,
-    "chg24": -9.99,
-    "vol24": 457365.35,
-    "mcap": 67743,
+    "price": 0.00006793,
+    "chg24": 2.27,
+    "vol24": 435352.49,
+    "mcap": 67940,
     "url": "https://dexscreener.com/solana/3p9tp3wuosu7yc3k48goxxpgnvqipqqjynrzlbzufjkd"
-   },
-   {
-    "symbol": "CBUCKS",
-    "name": "Cartoon Money",
-    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "price": 0.003176,
-    "chg24": -38.18,
-    "vol24": 356696.61,
-    "mcap": 2993411,
-    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
-   },
-   {
-    "symbol": "PUMP",
-    "name": "Pump Wrapped",
-    "ca": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump",
-    "price": 0.00002878,
-    "chg24": -37.91,
-    "vol24": 290688.62,
-    "mcap": 28747,
-    "url": "https://dexscreener.com/solana/cpknuvx9vdjvhp8jzgsc82ikcm7y4kvbsrzcju6olvst"
-   },
-   {
-    "symbol": "SENTRY",
-    "name": "Sentry",
-    "ca": "XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc",
-    "price": 0.00001924,
-    "chg24": -33.91,
-    "vol24": 281055.3,
-    "mcap": 19211,
-    "url": "https://dexscreener.com/solana/7hknmjkuqnyubucn8ww87kgpgj5wpjfhkfiv5hvrhnb7"
    },
    {
     "symbol": "VAULT",
     "name": "The Game Informer Vault",
     "ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-    "price": 0.0001468,
-    "chg24": 216,
-    "vol24": 267755.54,
-    "mcap": 146612,
+    "price": 0.0001255,
+    "chg24": 170,
+    "vol24": 366631.23,
+    "mcap": 125328,
     "url": "https://dexscreener.com/solana/8piw2vvij6pp3my6xwmi55cbf6xu5ocr6ekliw1zktkf"
+   },
+   {
+    "symbol": "CBUCKS",
+    "name": "Cartoon Money",
+    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "price": 0.003346,
+    "chg24": -34.17,
+    "vol24": 359647.91,
+    "mcap": 3153455,
+    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
+   },
+   {
+    "symbol": "SENTRY",
+    "name": "Sentry",
+    "ca": "XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc",
+    "price": 0.00001088,
+    "chg24": -62.64,
+    "vol24": 301910.31,
+    "mcap": 10860,
+    "url": "https://dexscreener.com/solana/7hknmjkuqnyubucn8ww87kgpgj5wpjfhkfiv5hvrhnb7"
    }
   ],
   "Ethereum": [
@@ -150,50 +150,40 @@
     "symbol": "KURO",
     "name": "KURO / ETH",
     "ca": "0x000457b4843028144c18d36a859a99c784487436",
-    "price": 0.00802766591540127,
-    "chg24": 74.598,
-    "vol24": 2851069.94571907,
-    "mcap": 8074024.683,
+    "price": 0.00871819335281502,
+    "chg24": 84.298,
+    "vol24": 3051568.25257073,
+    "mcap": 8718193.353,
     "url": ""
    },
    {
     "symbol": "MEME",
     "name": "MEME / WETH 1%",
     "ca": "0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
-    "price": 0.000615338043466004,
-    "chg24": 110.762,
-    "vol24": 1692963.58423885,
-    "mcap": 42458324.817672,
+    "price": 0.000614715248319051,
+    "chg24": 86.157,
+    "vol24": 1701032.38234917,
+    "mcap": 42415351.9490581,
     "url": ""
    },
    {
     "symbol": "GROKTIMUS",
     "name": "GROKTIMUS / ETH",
     "ca": "0x163dc10445f9c5187c7ddf1c16c7a27c99d08001",
-    "price": 0.000272004211653411,
-    "chg24": -96.627,
-    "vol24": 1318206.67974991,
-    "mcap": 272004.2117,
+    "price": 0.000794488583231856,
+    "chg24": -85.758,
+    "vol24": 1287722.79022358,
+    "mcap": 794488.5832,
     "url": ""
    },
    {
     "symbol": "APE",
     "name": "APE / ETH 0.3%",
     "ca": "0x4d224452801aced8b2f0aebe155379bb5d594381",
-    "price": 0.0561512719779877,
-    "chg24": -20.127,
-    "vol24": 1250471.62632301,
-    "mcap": 56151138.8786442,
-    "url": ""
-   },
-   {
-    "symbol": "PEPE",
-    "name": "PEPE / WETH",
-    "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "price": 0.00000338576193806145,
-    "chg24": -0.929,
-    "vol24": 574583.089712416,
-    "mcap": 1400934651.28928,
+    "price": 0.0552879219406866,
+    "chg24": -22.1,
+    "vol24": 1250915.48183007,
+    "mcap": 55287790.8851349,
     "url": ""
    },
    {
@@ -201,10 +191,20 @@
     "name": "SP / ETH",
     "ca": "0x8bb6aa42be6551d9843ce3f4ec5297b6c0d9179c",
     "price": 0.000338143548730593,
-    "chg24": -89.47,
-    "vol24": 251150.864699972,
+    "chg24": -90.081,
+    "vol24": 229006.348555962,
     "mcap": 338143.5487,
     "url": ""
+   },
+   {
+    "symbol": "Sola-tan",
+    "name": "Sola-tan",
+    "ca": "0x734d26c922C1f50029399fBeBbb2dd7c3Bef8ec0",
+    "price": 0.000007625,
+    "chg24": 391,
+    "vol24": 8529.24,
+    "mcap": 7625,
+    "url": "https://dexscreener.com/ethereum/0xcbff8c32f291a0695fe51f5643200a1391cb6faa"
    }
   ]
  }
