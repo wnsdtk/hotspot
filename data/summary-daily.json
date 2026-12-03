@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T12:00:52.934966+08:00",
+  "generated_at": "2026-12-03T22:02:22.550996+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,27 +50,57 @@
           "hits": 3
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#$TERMINUS 同名代币",
+          "hits": 9
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$VAULT 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#游戏概念持续发酵",
+          "hits": 3
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$TERMINUS",
+          "chain": "sol",
+          "ca": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+          "hits": 19
+        },
+        {
+          "symbol": "$VAULT",
+          "chain": "sol",
+          "ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
+          "hits": 7
+        },
+        {
+          "symbol": "$SAFE",
+          "chain": "bsc",
+          "ca": "0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777",
+          "hits": 7
+        }
+      ]
     }
   },
   "tags": [
-    {
-      "text": "#$VAULT 同名代币",
-      "coin_symbol": "$VAULT",
-      "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#$TERMINUS 同名代币",
-      "coin_symbol": "$TERMINUS",
-      "coin_ca": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#游戏概念持续发酵",
-      "coin_symbol": "$VAULT",
-      "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-      "coin_chain": "sol"
-    },
     {
       "text": "#动物Meme持续发酵",
       "coin_symbol": "$TERMINUS",
@@ -79,38 +109,20 @@
     },
     {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$VAULT",
-      "coin_ca": "0x2c32b942c1f717ee5fa1d1beb901ea6d70887777",
+      "coin_symbol": "$七",
+      "coin_ca": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$VAULT",
-      "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-      "coin_chain": "sol"
+      "coin_symbol": "$七",
+      "coin_ca": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
+      "coin_chain": "bsc"
     }
   ],
   "history": {
     "2026-12-03": {
       "tags": [
-        {
-          "text": "#$VAULT 同名代币",
-          "coin_symbol": "$VAULT",
-          "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#$TERMINUS 同名代币",
-          "coin_symbol": "$TERMINUS",
-          "coin_ca": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#游戏概念持续发酵",
-          "coin_symbol": "$VAULT",
-          "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-          "coin_chain": "sol"
-        },
         {
           "text": "#动物Meme持续发酵",
           "coin_symbol": "$TERMINUS",
@@ -119,15 +131,15 @@
         },
         {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$VAULT",
-          "coin_ca": "0x2c32b942c1f717ee5fa1d1beb901ea6d70887777",
+          "coin_symbol": "$七",
+          "coin_ca": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$VAULT",
-          "coin_ca": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
-          "coin_chain": "sol"
+          "coin_symbol": "$七",
+          "coin_ca": "0x63d0d276cfa1f7a4c8a432a2913e53122c1a7777",
+          "coin_chain": "bsc"
         }
       ],
       "morning": [
@@ -156,7 +168,32 @@
           "hits": 2
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#$TERMINUS 同名代币",
+          "hits": 9
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$VAULT 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#游戏概念持续发酵",
+          "hits": 3
+        }
+      ]
     }
   }
 }
