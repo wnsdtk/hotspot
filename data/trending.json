@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-04T18:57:53.753+08:00",
+ "updated_at": "2026-12-04T19:28:19.514+08:00",
  "chains": {
   "BSC": [
    {
     "symbol": "NaiWa",
     "name": "奶蛙",
     "ca": "0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d",
-    "price": 0.1697,
-    "chg24": 33835,
-    "vol24": 13625343.91,
-    "mcap": 16979504,
+    "price": 0.1329,
+    "chg24": 26476,
+    "vol24": 14082223.05,
+    "mcap": 13297772,
     "url": "https://dexscreener.com/bsc/0x7a10e2290c570218cfc3d5bcbd46ba79f152168c"
    },
    {
     "symbol": "BAGENT",
     "name": "BOND AGENT",
     "ca": "0xB9e0d9386Fc63a6a0a8e292b0955F4122bCf4444",
-    "price": 1.443e-8,
-    "chg24": -99.22,
-    "vol24": 260677.1,
-    "mcap": 52312,
+    "price": 1.277e-8,
+    "chg24": -99.31,
+    "vol24": 270570.38,
+    "mcap": 46291,
     "url": "https://dexscreener.com/bsc/0xd12de7f5d07517e18a814bbe560410488b94d908"
    },
    {
     "symbol": "QL1",
     "name": "QL1",
     "ca": "0x1EFA0777E7d31d80F7b3a86981dD5249C21e7777",
-    "price": 0.00001112,
-    "chg24": -60.08,
-    "vol24": 35406.31,
-    "mcap": 11122,
+    "price": 0.00001789,
+    "chg24": -35.77,
+    "vol24": 45387.14,
+    "mcap": 17894,
     "url": "https://dexscreener.com/bsc/0x64c1b350a7025534f5211cb1e318e69d15cc1c0a"
    },
    {
@@ -45,34 +45,14 @@
   ],
   "Solana": [
    {
-    "symbol": "ACR",
-    "name": "American Crypto Reserve",
-    "ca": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
-    "price": 3.054,
-    "chg24": -0.64,
-    "vol24": 2897373.42,
-    "mcap": 3054580562,
-    "url": "https://dexscreener.com/solana/4v2vdq9w2e6go9pmn3rnkzo9wjfdqhsnfwpvkawagitd"
-   },
-   {
     "symbol": "Emmy",
     "name": "Emmy the QuantumDog",
     "ca": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-    "price": 0.000001605,
-    "chg24": -98.42,
-    "vol24": 2018112.88,
-    "mcap": 1605,
+    "price": 0.000001624,
+    "chg24": -98.4,
+    "vol24": 2018282.56,
+    "mcap": 1625,
     "url": "https://dexscreener.com/solana/c7uas1vn83ver3wwxjbjzs72pqxymjehlfbs1rvtmwuz"
-   },
-   {
-    "symbol": "OPCAT",
-    "name": "OP_CAT",
-    "ca": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-    "price": 0.0001793,
-    "chg24": 309,
-    "vol24": 1917163.77,
-    "mcap": 179322,
-    "url": "https://dexscreener.com/solana/8p3j8nwhiihn1dnm1fj4qezet9wbjxdhdgn6z6qnwvep"
    },
    {
     "symbol": "Bob",
@@ -88,20 +68,20 @@
     "symbol": "SQL",
     "name": "SQLANA",
     "ca": "B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x",
-    "price": 0.00001223,
-    "chg24": -55.55,
-    "vol24": 1388442.51,
-    "mcap": 12213,
+    "price": 0.00001275,
+    "chg24": -53.67,
+    "vol24": 1388731.17,
+    "mcap": 12729,
     "url": "https://dexscreener.com/solana/6n7f8ey6rfqfzfttrcqpksupbpnmsk27uzqf98tbyxyt"
    },
    {
     "symbol": "QI",
     "name": "Quantum Inu",
     "ca": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
-    "price": 0.00007942,
-    "chg24": 191,
-    "vol24": 640305.87,
-    "mcap": 79424,
+    "price": 0.00007232,
+    "chg24": 165,
+    "vol24": 641331.71,
+    "mcap": 72324,
     "url": "https://dexscreener.com/solana/guc5pkeen8ydghhpzhpdg6zynjquwwn5yoh2zdmebpsh"
    },
    {
@@ -118,11 +98,31 @@
     "symbol": "Schrödinger",
     "name": "Schrödinger's Dog",
     "ca": "9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump",
-    "price": 0.000001268,
-    "chg24": -95.53,
-    "vol24": 333734.39,
-    "mcap": 1268,
+    "price": 0.000001306,
+    "chg24": -95.4,
+    "vol24": 333741.35,
+    "mcap": 1306,
     "url": "https://dexscreener.com/solana/engiudujasyhslhefjlfx3bmem5buxnwqlcbm29exjnf"
+   },
+   {
+    "symbol": "GIFTMAS",
+    "name": "Giftmas",
+    "ca": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
+    "price": 0.00009338,
+    "chg24": 80.5,
+    "vol24": 300196.55,
+    "mcap": 93335,
+    "url": "https://dexscreener.com/solana/7fmcvtn37bkna9uwn9ygbz3hwxqe5sgk6bane2rxc7ef"
+   },
+   {
+    "symbol": "CBUCKS",
+    "name": "Cartoon Money",
+    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "price": 0.003796,
+    "chg24": 27.59,
+    "vol24": 185971.25,
+    "mcap": 3578085,
+    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
    }
   ],
   "Ethereum": [
@@ -130,60 +130,60 @@
     "symbol": "crvUSD",
     "name": "crvUSD / USDC",
     "ca": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
-    "price": 0.996579884810825,
-    "chg24": -0.325,
-    "vol24": 15570401.494213,
-    "mcap": 2127349559.56255,
+    "price": 0.999965067226495,
+    "chg24": 0.227,
+    "vol24": 15146277.6965732,
+    "mcap": 2129237618.2703,
     "url": ""
    },
    {
     "symbol": "PEPE",
     "name": "PEPE / WETH",
     "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "price": 0.00000320969847383082,
-    "chg24": 0.983,
-    "vol24": 3130399.20234206,
-    "mcap": 1328084459.20243,
+    "price": 0.00000320691972854951,
+    "chg24": 1.426,
+    "vol24": 3121150.26271778,
+    "mcap": 1326934691.37207,
     "url": ""
    },
    {
     "symbol": "QI",
     "name": "QI / ETH",
     "ca": "0xfa8632fa6ceb936f327daf77bc12b9aaf08ce1b4",
-    "price": 0.00777330947509791,
-    "chg24": 208889.035,
-    "vol24": 1256048.29844058,
-    "mcap": 7636302.41,
+    "price": 0.00814912518962661,
+    "chg24": 222923.882,
+    "vol24": 1269841.38076535,
+    "mcap": 8149125.19,
     "url": ""
    },
    {
     "symbol": "LMEOW",
     "name": "LMEOW / WETH",
     "ca": "0x1ae7e1d0ce06364ced9ad58225a1705b3e5db92b",
-    "price": 0.00172876960399181,
-    "chg24": 45.672,
-    "vol24": 546379.729029808,
-    "mcap": 1728769.604,
+    "price": 0.00170829539259532,
+    "chg24": 43.947,
+    "vol24": 546572.37447731,
+    "mcap": 1708295.393,
     "url": ""
    },
    {
     "symbol": "CELL",
     "name": "CELL / WETH",
     "ca": "0x26c8afbbfe1ebaca03c2bb082e69d0476bffe099",
-    "price": 0.172615065654378,
-    "chg24": 211.141,
-    "vol24": 430273.985539313,
-    "mcap": 5143419.66532831,
+    "price": 0.165485343763734,
+    "chg24": 210.597,
+    "vol24": 446760.224284238,
+    "mcap": 4920706.69787799,
     "url": ""
    },
    {
     "symbol": "PEI",
     "name": "PEI / ETH",
     "ca": "0x9579dde255f9a982d2598ff87fdcf2887ea8a273",
-    "price": 0.000628657823522195,
-    "chg24": 159.086,
-    "vol24": 114956.507406667,
-    "mcap": 628657.8235,
+    "price": 0.00069844024806914,
+    "chg24": 193.9,
+    "vol24": 115531.213501686,
+    "mcap": 698440.2481,
     "url": ""
    }
   ]
