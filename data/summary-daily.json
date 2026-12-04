@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T12:00:42.153123+08:00",
+  "generated_at": "2026-12-04T22:02:05.250482+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,37 +50,73 @@
           "hits": 3
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 7
+        },
+        {
+          "text": "#$ELON 马斯克提及发酵",
+          "hits": 7
+        },
+        {
+          "text": "#$ELON 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#人物概念持续发酵",
+          "hits": 3
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$ELON",
+          "chain": "bsc",
+          "ca": "0xe191a2c799dff4e6fcb166df23940a526a677777",
+          "hits": 8
+        },
+        {
+          "symbol": "$OPCAT",
+          "chain": "sol",
+          "ca": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+          "hits": 7
+        },
+        {
+          "symbol": "$ELON",
+          "chain": "sol",
+          "ca": "DERgiqWBynxd5sXLKqka1zqwDhFWREzgYBhk1piLpump",
+          "hits": 6
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#$MOOSUZY 同名代币",
-      "coin_symbol": "$MOOSUZY",
-      "coin_ca": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#$MTC 同名代币",
-      "coin_symbol": "$MTC",
-      "coin_ca": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$OPCAT",
-      "coin_ca": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+      "text": "#$Suzy 同名代币",
+      "coin_symbol": "$Suzy",
+      "coin_ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
       "coin_chain": "sol"
     },
     {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$MOOSUZY",
-      "coin_ca": "0x68aa5ce6fa358baab75caf3a5d212a4fb78e7777",
+      "coin_symbol": "$RETURNSHARE",
+      "coin_ca": "0xacd0e37a30ae61913fe6db64ee420f843cf17777",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$MOOSUZY",
-      "coin_ca": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
+      "coin_symbol": "$Suzy",
+      "coin_ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
       "coin_chain": "sol"
     }
   ],
@@ -88,33 +124,21 @@
     "2026-12-04": {
       "tags": [
         {
-          "text": "#$MOOSUZY 同名代币",
-          "coin_symbol": "$MOOSUZY",
-          "coin_ca": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#$MTC 同名代币",
-          "coin_symbol": "$MTC",
-          "coin_ca": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$OPCAT",
-          "coin_ca": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+          "text": "#$Suzy 同名代币",
+          "coin_symbol": "$Suzy",
+          "coin_ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
           "coin_chain": "sol"
         },
         {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$MOOSUZY",
-          "coin_ca": "0x68aa5ce6fa358baab75caf3a5d212a4fb78e7777",
+          "coin_symbol": "$RETURNSHARE",
+          "coin_ca": "0xacd0e37a30ae61913fe6db64ee420f843cf17777",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$MOOSUZY",
-          "coin_ca": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
+          "coin_symbol": "$Suzy",
+          "coin_ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
           "coin_chain": "sol"
         }
       ],
@@ -144,7 +168,32 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 7
+        },
+        {
+          "text": "#$ELON 马斯克提及发酵",
+          "hits": 7
+        },
+        {
+          "text": "#$ELON 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#人物概念持续发酵",
+          "hits": 3
+        }
+      ]
     }
   }
 }
