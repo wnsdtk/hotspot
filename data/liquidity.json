@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T04:21:11.861260+08:00",
+  "updated_at": "2026-12-06T04:26:14.365633+08:00",
   "chains": [
     {
       "chain": "BSC",
       "net_inflow": 19917.639478877652,
       "metrics": {
-        "volume": 640821.2714917723,
-        "buy_volume": 330369.45548532496,
-        "sell_volume": 310451.8160064473,
+        "volume": 640821.2714917721,
+        "buy_volume": 330369.4554853249,
+        "sell_volume": 310451.81600644725,
         "wallet_count": 3011.0,
         "token_count": 570.0,
         "token_created_count": 203.0,
@@ -20,10 +20,10 @@
     },
     {
       "chain": "Solana",
-      "net_inflow": -68412.42254129704,
+      "net_inflow": -68412.42254129611,
       "metrics": {
-        "volume": 11226107.111742686,
-        "buy_volume": 5578847.344600695,
+        "volume": 11226107.111742688,
+        "buy_volume": 5578847.344600696,
         "sell_volume": 5647259.767141992,
         "wallet_count": 49703.0,
         "token_count": 5510.0,
@@ -39,9 +39,9 @@
       "chain": "Robinhood",
       "net_inflow": 113646.91266866404,
       "metrics": {
-        "volume": 544784.9070372598,
-        "buy_volume": 329215.9098529619,
-        "sell_volume": 215568.99718429786,
+        "volume": 544784.9070372599,
+        "buy_volume": 329215.90985296195,
+        "sell_volume": 215568.9971842979,
         "wallet_count": 1547.0,
         "token_count": 282.0,
         "token_created_count": 34.0,
@@ -71,11 +71,11 @@
     },
     {
       "chain": "Base",
-      "net_inflow": 15645.28703081049,
+      "net_inflow": 15645.287030810025,
       "metrics": {
-        "volume": 5266373.878721009,
+        "volume": 5266373.87872101,
         "buy_volume": 2641009.5828759097,
-        "sell_volume": 2625364.2958450993,
+        "sell_volume": 2625364.2958450997,
         "wallet_count": 543.0,
         "token_count": 308.0,
         "token_created_count": 97.0,
@@ -105,11 +105,11 @@
     },
     {
       "chain": "Ethereum",
-      "net_inflow": 2518.2337966716573,
+      "net_inflow": 2518.233796671655,
       "metrics": {
-        "volume": 8288.26161501245,
-        "buy_volume": 5403.247705842054,
-        "sell_volume": 2885.0139091703963,
+        "volume": 8288.261615012449,
+        "buy_volume": 5403.247705842052,
+        "sell_volume": 2885.013909170397,
         "wallet_count": 53.0,
         "token_count": 22.0,
         "token_created_count": 3.0,
