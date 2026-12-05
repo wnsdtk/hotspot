@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T12:02:37.975762+08:00",
+  "generated_at": "2026-12-05T22:03:37.482451+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,19 +50,67 @@
           "hits": 2
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 6
+        },
+        {
+          "text": "#$bro 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$KINDELIA 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$D33P 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$Satoshi 同名代币",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$bro",
+          "chain": "sol",
+          "ca": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+          "hits": 4
+        },
+        {
+          "symbol": "$KINDELIA",
+          "chain": "sol",
+          "ca": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
+          "hits": 4
+        },
+        {
+          "symbol": "$PQSP",
+          "chain": "bsc",
+          "ca": "0x20701984aee35abfc6700165af10652d0e9f7777",
+          "hits": 2
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#$bro 同名代币",
-      "coin_symbol": "$bro",
-      "coin_ca": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
-      "coin_chain": "sol"
+      "text": "#BSC链新币最密集",
+      "coin_symbol": "$羊太子",
+      "coin_ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777",
+      "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$bro",
-      "coin_ca": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "coin_symbol": "$988",
+      "coin_ca": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
       "coin_chain": "sol"
     }
   ],
@@ -70,15 +118,15 @@
     "2026-12-05": {
       "tags": [
         {
-          "text": "#$bro 同名代币",
-          "coin_symbol": "$bro",
-          "coin_ca": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
-          "coin_chain": "sol"
+          "text": "#BSC链新币最密集",
+          "coin_symbol": "$羊太子",
+          "coin_ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777",
+          "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$bro",
-          "coin_ca": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+          "coin_symbol": "$988",
+          "coin_ca": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
           "coin_chain": "sol"
         }
       ],
@@ -108,7 +156,32 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 6
+        },
+        {
+          "text": "#$bro 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$KINDELIA 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$D33P 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$Satoshi 同名代币",
+          "hits": 1
+        }
+      ]
     }
   }
 }
