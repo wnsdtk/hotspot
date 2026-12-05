@@ -1,65 +1,65 @@
 {
- "updated_at": "2026-12-05T15:21:30.458+08:00",
+ "updated_at": "2026-12-05T15:51:51.253+08:00",
  "chains": {
   "BSC": [
    {
     "symbol": "EVAA",
     "name": "EVAA / USDT 0.01%",
     "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-    "price": 0.692904763078581,
-    "chg24": -87.836,
-    "vol24": 47317066.9100769,
-    "mcap": 20199805.9107675,
+    "price": 0.675884289227149,
+    "chg24": -90.541,
+    "vol24": 47288319.9409661,
+    "mcap": 20175941.1027961,
     "url": ""
    },
    {
     "symbol": "RIVER",
     "name": "RIVER / USDT 0.007%",
     "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-    "price": 0.513526136752447,
-    "chg24": -32.343,
-    "vol24": 12827161.3096029,
-    "mcap": 23289523.7568717,
+    "price": 0.525903891330405,
+    "chg24": -30.944,
+    "vol24": 13016815.7625829,
+    "mcap": 23865691.2362412,
     "url": ""
    },
    {
     "symbol": "B",
     "name": "B / USD1 0.01%",
     "ca": "0x6bdcce4a559076e37755a78ce0c06214e59e4444",
-    "price": 0.0844210490659277,
-    "chg24": -7.021,
-    "vol24": 6123279.33960813,
-    "mcap": 84393822.7700507,
+    "price": 0.0837600884980894,
+    "chg24": -6.941,
+    "vol24": 6141276.53838362,
+    "mcap": 83695155.0971379,
     "url": ""
    },
    {
     "symbol": "ARK",
     "name": "ARK / USDT",
     "ca": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.3380727869772,
-    "chg24": -0.903,
-    "vol24": 4818488.97410131,
-    "mcap": 177128416.068284,
+    "price": 6.33330629802939,
+    "chg24": -1.966,
+    "vol24": 4792782.45269792,
+    "mcap": 176768477.1356,
     "url": ""
    },
    {
     "symbol": "BLESS",
     "name": "BLESS / WBNB 0.01%",
     "ca": "0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f",
-    "price": 0.0122894424821984,
-    "chg24": -3.001,
-    "vol24": 3877272.76630415,
-    "mcap": 10353488.95063,
+    "price": 0.0125172846931961,
+    "chg24": -1.729,
+    "vol24": 3894357.32327911,
+    "mcap": 10543234.2144439,
     "url": ""
    },
    {
     "symbol": "AKE",
     "name": "AKE / WBNB 0.01%",
     "ca": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
-    "price": 0.000420952680828287,
-    "chg24": -34.611,
-    "vol24": 1708866.60920842,
-    "mcap": 42118471.5604518,
+    "price": 0.000417028456322532,
+    "chg24": -35.567,
+    "vol24": 1679777.17203393,
+    "mcap": 41702845.6106447,
     "url": ""
    }
   ],
@@ -68,21 +68,31 @@
     "symbol": "KINDELIA",
     "name": "Kindelia",
     "ca": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
-    "price": 0.00001844,
-    "chg24": -22.14,
-    "vol24": 912505.54,
-    "mcap": 18449,
+    "price": 0.00002477,
+    "chg24": 4.55,
+    "vol24": 927870.42,
+    "mcap": 24772,
     "url": "https://dexscreener.com/solana/7guzppco9cae5h8xtcheicuff5c1s6mymx1wneusud7q"
    },
    {
     "symbol": "PQSB",
     "name": "Practical Quantum Safe Bitcoin",
     "ca": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
-    "price": 0.000001582,
-    "chg24": -93.43,
-    "vol24": 910286.79,
-    "mcap": 1583,
+    "price": 0.000001554,
+    "chg24": -93.54,
+    "vol24": 910290.6,
+    "mcap": 1555,
     "url": "https://dexscreener.com/solana/9cslpy29buewhyszpnxzavi4ni1ro5j7dx2dly2v5rx5"
+   },
+   {
+    "symbol": "QBTC",
+    "name": "Quantum Resistant Bitcoin",
+    "ca": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+    "price": 0.001013,
+    "chg24": 995,
+    "vol24": 846407.17,
+    "mcap": 1013319,
+    "url": "https://dexscreener.com/solana/2rsfpku7frsob964tsjwnxm3zc1ns89umnxk6dqetahr"
    },
    {
     "symbol": "Seg",
@@ -93,16 +103,6 @@
     "vol24": 827906.55,
     "mcap": 1214,
     "url": "https://dexscreener.com/solana/gdj2vd7xbdy7vtts2xznrnv6psvtpw2upb41puvewyvw"
-   },
-   {
-    "symbol": "QBTC",
-    "name": "Quantum Resistant Bitcoin",
-    "ca": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
-    "price": 0.0007626,
-    "chg24": 724,
-    "vol24": 824546.28,
-    "mcap": 762576,
-    "url": "https://dexscreener.com/solana/2rsfpku7frsob964tsjwnxm3zc1ns89umnxk6dqetahr"
    },
    {
     "symbol": "NONCE",
@@ -118,11 +118,21 @@
     "symbol": "Potatude",
     "name": "Potatude",
     "ca": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
-    "price": 0.000001638,
-    "chg24": -93.02,
-    "vol24": 650042.59,
-    "mcap": 1636,
+    "price": 0.000001608,
+    "chg24": -93.15,
+    "vol24": 650071.17,
+    "mcap": 1607,
     "url": "https://dexscreener.com/solana/2cgdmfsjgrxiuwagjjnujvdwequkrtwtlaleyi9ad5be"
+   },
+   {
+    "symbol": "P=3N15",
+    "name": "P=3N15",
+    "ca": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
+    "price": 0.0000304,
+    "chg24": 27.02,
+    "vol24": 564774.79,
+    "mcap": 30406,
+    "url": "https://dexscreener.com/solana/buujhfbwphwpsawufmcabq7dhbjvwapqvmh9qrpztqdf"
    },
    {
     "symbol": "QESUS",
@@ -133,16 +143,6 @@
     "vol24": 402446.66,
     "mcap": 1088,
     "url": "https://dexscreener.com/solana/hxwa5che3mha3wp9iigy9wxpxcaxp7y1xovijyzspgkv"
-   },
-   {
-    "symbol": "SAFEMOON",
-    "name": "Safemoon",
-    "ca": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
-    "price": 0.00006244,
-    "chg24": 65.66,
-    "vol24": 363141.02,
-    "mcap": 62447,
-    "url": "https://dexscreener.com/solana/2w2d9bvtkltqzf3nxjpcxsbheqoob4alyf3rybucijzm"
    }
   ],
   "Ethereum": [
@@ -150,40 +150,40 @@
     "symbol": "crvUSD",
     "name": "crvUSD / USDC",
     "ca": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
-    "price": 0.992919196148205,
-    "chg24": -0.213,
-    "vol24": 35588263.3254599,
-    "mcap": 2119535269.29599,
+    "price": 0.995466225862098,
+    "chg24": -0.215,
+    "vol24": 35472478.9402487,
+    "mcap": 2124972287.24695,
+    "url": ""
+   },
+   {
+    "symbol": "cirBTC",
+    "name": "cirBTC / WBTC 0.01%",
+    "ca": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+    "price": 44691.5362997807,
+    "chg24": -12.402,
+    "vol24": 28394742.7971318,
+    "mcap": 18639765.7146297,
     "url": ""
    },
    {
     "symbol": "PEPE",
     "name": "PEPE / WETH",
     "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "price": 0.00000280880701149426,
-    "chg24": -13.934,
-    "vol24": 2942492.44893155,
-    "mcap": 1162206659.10686,
+    "price": 0.00000281739738806637,
+    "chg24": -13.148,
+    "vol24": 2938974.29241894,
+    "mcap": 1166416552.71302,
     "url": ""
    },
    {
     "symbol": "NIO",
     "name": "NIO / ETH",
     "ca": "0x55ef2fb044bd6cd3778091e92c0a03b46e7cd5bf",
-    "price": 0.00599642269924585,
-    "chg24": 202.169,
-    "vol24": 936703.024840944,
-    "mcap": 5996422.699,
-    "url": ""
-   },
-   {
-    "symbol": "Jesus",
-    "name": "Jesus / ETH",
-    "ca": "0x5e49e400d9beb90ad7a8181d6c5f225a10a78c1d",
-    "price": 0.00243028536449164,
-    "chg24": 86200.627,
-    "vol24": 547801.306474802,
-    "mcap": 2430285.364,
+    "price": 0.00626681682497286,
+    "chg24": 118.08,
+    "vol24": 816462.515657059,
+    "mcap": 6266816.825,
     "url": ""
    },
    {
@@ -191,8 +191,8 @@
     "name": "QI / ETH",
     "ca": "0xfa8632fa6ceb936f327daf77bc12b9aaf08ce1b4",
     "price": 0.00705936778165213,
-    "chg24": -26.966,
-    "vol24": 447409.338536608,
+    "chg24": -13.198,
+    "vol24": 383678.289812692,
     "mcap": 7059367.782,
     "url": ""
    },
@@ -200,10 +200,10 @@
     "symbol": "PEI",
     "name": "PEI / ETH",
     "ca": "0x9579dde255f9a982d2598ff87fdcf2887ea8a273",
-    "price": 0.000110697910094245,
-    "chg24": -74.846,
-    "vol24": 100140.933280418,
-    "mcap": 110697.9101,
+    "price": 0.000113683912244681,
+    "chg24": -75.752,
+    "vol24": 98570.0677161431,
+    "mcap": 113683.9122,
     "url": ""
    }
   ]
