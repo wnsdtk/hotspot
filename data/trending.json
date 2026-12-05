@@ -1,66 +1,66 @@
 {
- "updated_at": "2026-12-06T05:07:34.970+08:00",
+ "updated_at": "2026-12-06T05:40:26.670+08:00",
  "chains": {
   "BSC": [
    {
     "symbol": "EVAA",
     "name": "EVAA / USDT 0.01%",
     "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-    "price": 0.570448632409686,
-    "chg24": 5.293,
-    "vol24": 30529932.6790476,
-    "mcap": 17015425.3265876,
+    "price": 0.536644949493273,
+    "chg24": 7.289,
+    "vol24": 29279664.908993,
+    "mcap": 16099348.4656865,
+    "url": ""
+   },
+   {
+    "symbol": "RIVER",
+    "name": "RIVER / USDT 0.007%",
+    "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+    "price": 0.525423539315048,
+    "chg24": -18.761,
+    "vol24": 12139057.6233516,
+    "mcap": 23796718.8340519,
     "url": ""
    },
    {
     "symbol": "UAI",
     "name": "UAI / BNB 0.007%",
     "ca": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
-    "price": 0.030001104393949,
-    "chg24": 27.89,
-    "vol24": 9834507.20817784,
-    "mcap": 29996127.9131733,
+    "price": 0.0313143999882444,
+    "chg24": 33.19,
+    "vol24": 9906478.02744577,
+    "mcap": 31314399.9724338,
     "url": ""
    },
    {
     "symbol": "$BANANA",
     "name": "$BANANA / WBNB 0.01%",
     "ca": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
-    "price": 0.00389551529301974,
-    "chg24": -10.49,
-    "vol24": 8819066.95401435,
-    "mcap": 38750120.9342042,
+    "price": 0.00393305901765697,
+    "chg24": -9.267,
+    "vol24": 8597669.78348499,
+    "mcap": 39111714.0847426,
     "url": ""
    },
    {
     "symbol": "ARK",
     "name": "ARK / USDT",
     "ca": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.33888767885738,
-    "chg24": -0.044,
-    "vol24": 4942380.01573613,
-    "mcap": 187447235.928481,
+    "price": 6.31189634667135,
+    "chg24": -0.323,
+    "vol24": 4966823.08969438,
+    "mcap": 185613843.60295,
     "url": ""
    },
    {
     "symbol": "羊太子",
     "name": "羊太子 / WBNB",
     "ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777",
-    "price": 0.0000746503145596617,
-    "chg24": -52.171,
-    "vol24": 497516.915224415,
-    "mcap": 74650.31456,
+    "price": 0.0000747359063986945,
+    "chg24": -52.116,
+    "vol24": 498113.838738791,
+    "mcap": 74735.9064,
     "url": ""
-   },
-   {
-    "symbol": "표표",
-    "name": "Chou Chou",
-    "ca": "0xC71697eA2CAC357d16284A7B8be9712b28A97777",
-    "price": 0.000003042,
-    "chg24": -89.87,
-    "vol24": 54603.75,
-    "mcap": 3042,
-    "url": "https://dexscreener.com/bsc/0x5139c577d5f75a1de7710b003d7b260084778223"
    }
   ],
   "Solana": [
@@ -68,31 +68,41 @@
     "symbol": "UNKN",
     "name": "UNKN",
     "ca": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
-    "price": 0.002012,
-    "chg24": 677,
-    "vol24": 1315863.48,
-    "mcap": 2012550,
+    "price": 0.002361,
+    "chg24": 811,
+    "vol24": 1488413.8,
+    "mcap": 2361598,
     "url": "https://dexscreener.com/solana/gakdvwpnkfscqmvxshtqmunnfxxrkhk7u88bejsqz2w6"
    },
    {
-    "symbol": "QROK",
-    "name": "Quantum Grok",
-    "ca": "DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump",
-    "price": 0.000001452,
-    "chg24": -98.17,
-    "vol24": 656991.54,
-    "mcap": 1452,
-    "url": "https://dexscreener.com/solana/cpglvhgcxyp2j6dompu7xjvzevwcm5unjgdvifhzaacz"
+    "symbol": "MEMESTONK",
+    "name": "Memestonk",
+    "ca": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+    "price": 0.0007635,
+    "chg24": 951,
+    "vol24": 878642.81,
+    "mcap": 763518,
+    "url": "https://dexscreener.com/solana/3qejh8vmm5ohikvoz4ztuk3xxxxgt6dgyrwznktzenum"
    },
    {
     "symbol": "A=NUS",
     "name": "a=nus",
     "ca": "3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
-    "price": 0.000001083,
-    "chg24": -98.65,
-    "vol24": 626230.63,
-    "mcap": 1083,
+    "price": 0.00000112,
+    "chg24": -98.6,
+    "vol24": 626242.06,
+    "mcap": 1120,
     "url": "https://dexscreener.com/solana/cuv41viaabzwshyxlovloitkuxrzz87rifb3ujssgch"
+   },
+   {
+    "symbol": "Trev",
+    "name": "Trev",
+    "ca": "B2yn4v4CEHnAjp6MMncyZ4LUNdxXBsmARn8bB3D1WaLs",
+    "price": 0.00001901,
+    "chg24": -21.8,
+    "vol24": 575680.38,
+    "mcap": 19016,
+    "url": "https://dexscreener.com/solana/9zynw7q86qqrmqubfxyczsmdbde5k1rc4fq9f4gkukqz"
    },
    {
     "symbol": "QESUS",
@@ -105,44 +115,34 @@
     "url": "https://dexscreener.com/solana/q1aavh5ye6kp9vakost3msrcm4zsmcnf9qkyihucykb"
    },
    {
-    "symbol": "Trev",
-    "name": "Trev",
-    "ca": "B2yn4v4CEHnAjp6MMncyZ4LUNdxXBsmARn8bB3D1WaLs",
-    "price": 0.00001886,
-    "chg24": -22.43,
-    "vol24": 569900.98,
-    "mcap": 18864,
-    "url": "https://dexscreener.com/solana/9zynw7q86qqrmqubfxyczsmdbde5k1rc4fq9f4gkukqz"
-   },
-   {
     "symbol": "P=U55Y",
     "name": "P=U55Y",
     "ca": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
-    "price": 0.0004036,
-    "chg24": 741,
-    "vol24": 488163.9,
-    "mcap": 403688,
+    "price": 0.0003659,
+    "chg24": 663,
+    "vol24": 514931.12,
+    "mcap": 365973,
     "url": "https://dexscreener.com/solana/2hel6ystcol8hca8usmy6tkpjan5gqzy9uqsfgpzeygt"
    },
    {
     "symbol": "QXM",
     "name": "Quantum X Money",
     "ca": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
-    "price": 0.0001691,
-    "chg24": 430,
-    "vol24": 436213.33,
-    "mcap": 169132,
+    "price": 0.0002031,
+    "chg24": 537,
+    "vol24": 468831.05,
+    "mcap": 203105,
     "url": "https://dexscreener.com/solana/hsypiehruupybhk9usxzwg8izwk566qu5epmvrknw3w"
    },
    {
-    "symbol": "P=syop",
-    "name": "P=syop",
-    "ca": "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
-    "price": 0.00008723,
-    "chg24": 210,
-    "vol24": 298387.04,
-    "mcap": 87211,
-    "url": "https://dexscreener.com/solana/bkwce4ec31yzyepw9h8y4mwqgnhpwmxpp5zvtfrnbfdh"
+    "symbol": "Fluffball",
+    "name": "ふわもこ",
+    "ca": "4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX",
+    "price": 0.00005431,
+    "chg24": 136,
+    "vol24": 299133.35,
+    "mcap": 54312,
+    "url": "https://dexscreener.com/solana/grgyfpxh5bzcrmkw7dkp6m6ynzd6pcyh7mm4hrsjz2zc"
    }
   ],
   "Ethereum": [
