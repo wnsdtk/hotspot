@@ -471,6 +471,17 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
 .bntag{font-size:10.5px;padding:1px 7px;border-radius:999px;background:#f1ede2;color:#6b6453;font-weight:700;}
 .bngo{flex:0 0 auto;color:#b9b3a4;font-size:13px;padding-top:2px;}
 .bnmeta{font-size:11px;color:#8a8271;margin:-2px 0 8px;font-family:monospace;}
+
+/* ===== TG 频道摘要卡片 ===== */
+.tgitem{font-size:12.8px;line-height:1.75;color:#181c24;padding:7px 0;border-bottom:1px dashed #ece6d8;}
+.tgitem b{color:#14181f;font-weight:800;}
+.tghead{font-size:12.5px;font-weight:800;color:#a9760e;margin:12px 0 4px;
+  padding-left:8px;border-left:3px solid #d9b25a;}
+.tgpara{font-size:12.6px;line-height:1.75;color:#3a3f4a;padding:2px 0 6px;}
+.tgmeta{font-size:11px;color:#8a8271;margin:-2px 0 8px;font-family:monospace;}
+.tglinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.tglinks a{font-size:11.5px;padding:5px 10px;border-radius:8px;background:#f6f3ea;
+  border:1px solid #e6dfce;color:#3a3f4a;text-decoration:none;font-weight:600;}
 </style>
 </head>
 <body>
@@ -536,7 +547,7 @@ var WORKER_POLL_MS=30000; // 30 seconds
 var DATA_FILES=[
   ['tweets','tweets.json'],['bsc','trench-bsc.json'],['sol','trench-sol.json'],
   ['rb','trench-rb.json'],
-  ['douyin','douyin.json'],['binance','binance.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
+  ['douyin','douyin.json'],['binance','binance.json'],['tg','tg-digest.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
   ['twsdaily','tweets-daily.json']
 ];
 function dataUrl(f){return DATA_BASE+f+'?t='+Date.now();}
@@ -1717,7 +1728,7 @@ var SECTIONS=[
   {id:'sec-sol',     sig:function(){return sigData(S.data.sol);}, html:function(){return htmlChain('sol','Solana 战壕',CHAIN_COLOR.Solana);}},
   {id:'sec-rb',      sig:function(){return sigData(S.data.rb);}, html:function(){return htmlChain('rb','Robinhood 战壕',CHAIN_COLOR.Robinhood);}},
   {id:'sec-counts',  sig:function(){var hh=S.hist?(S.hist.updated_at||(S.hist.tweets||[]).length):'0';return hh+'|'+(UI.histOpen||'')+'|'+sigData(S.data.tweets);}, html:htmlCounts},
-  {id:'sec-bindigest', sig:function(){return sigData(S.data.binance);}, html:htmlBinDigest},
+  {id:'sec-bindigest', sig:function(){return sigData(S.data.tg);}, html:htmlBinDigest},
   {id:'sec-daily',   sig:function(){return sigData(S.data.daily)+'|'+((S.data.trending&&S.data.trending.updated_at)||'') + '|' + ((S.data.weibo&&S.data.weibo.updated_at)||'');}, html:htmlDaily},
 ];
 var SEEN_SIG={};
@@ -1857,24 +1868,29 @@ function bnDigestTime(iso){
   return (d.getMonth()+1)+'/'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes());
 }
 function htmlBinDigest(){
-  var d=S.data.binance;
-  var items=(d&&Array.isArray(d.items))?d.items.slice(0,12):[];
-  var h='<div class="card"><div class="sect">📋 Binance 频道摘要'+updInfo('binance','每5分钟更新')+'</div>';
-  if(!items.length) return h+'<div class="empty">暂无公告</div></div>';
-  var last=d.updated_at?bnDigestTime(d.updated_at):'';
-  h+='<div class="bnmeta">最近 '+items.length+' 条 · 更新于 '+esc(last)+'</div>';
-  h+=items.map(function(it){
-    var title=it.title_zh||it.title_en||'';
-    return '<div class="bnrow" data-act="open-url" data-url="'+esc(it.url||'')+'">'
-      + '<span class="bnemoji">'+bnDigestEmoji(it.type)+'</span>'
-      + '<div class="bnmain"><div class="bnt">'+esc(title)+'</div>'
-      +   '<div class="bnm"><span class="bntag">'+bnDigestType(it.type)+'</span>'
-      +   '<span>'+esc(bnDigestTime(it.time))+'</span></div></div>'
-      + '<span class="bngo">›</span></div>';
-  }).join('');
+  var d=S.data.tg;
+  var h='<div class="card"><div class="sect">🧾 Binance 频道摘要'+updInfo('tg','每5分钟更新')+'</div>';
+  if(!d||!Array.isArray(d.lines)||!d.lines.length) return h+'<div class="empty">暂无数据</div></div>';
+  h+='<div class="tgmeta">'+esc(d.range||'')+(d.message_time?' · '+esc(new Date(d.message_time).toLocaleString('zh-CN',{hour12:false})):'')+'</div>';
+  var lines=d.lines.slice(1);
+  var out=[];
+  for(var i=0;i<lines.length;i++){
+    var l=lines[i];
+    if(!l) continue;
+    if(/查看原文/.test(l)) continue;
+    if(/^(🔎|📊|🔗)\s/.test(l)){ out.push('<div class="tghead">'+esc(l)+'</div>'); continue; }
+    var m=l.match(/^([^\s]{1,2}\s*[^：]{1,18})：([\s\S]*)$/);
+    if(m){ out.push('<div class="tgitem"><b>'+esc(m[1])+'：</b>'+esc(m[2])+'</div>'); continue; }
+    out.push('<div class="tgpara">'+esc(l)+'</div>');
+  }
+  h+=out.join('');
+  if(d.links&&d.links.length){
+    h+='<div class="tglinks">'+d.links.map(function(x){
+      return '<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.label)+'</a>';
+    }).join('')+'</div>';
+  }
   return h+'</div>';
 }
-
 function buildShell(){
   setHtml('tab-all','<div id="sec-newtok"></div><div id="sec-moves"></div>');
   setHtml('tab-hot','<div id="sec-dy-trend"></div><div id="sec-dy-rise"></div><div id="sec-dy-list"></div><div id="sec-wb-list"></div>');
