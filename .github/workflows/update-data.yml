@@ -75,6 +75,12 @@ jobs:
         run: python /tmp/work/fetch_loop.py --out-dir ./data --state-dir .
 
 
+      - name: Fetch TG digest (Binance channel summary)
+        continue-on-error: true
+        run: |
+          git show origin/main:scripts/fetch-tg-digest.mjs > /tmp/work/fetch-tg-digest.mjs 2>/dev/null || true
+          if [ -s /tmp/work/fetch-tg-digest.mjs ]; then node /tmp/work/fetch-tg-digest.mjs || true; fi
+
       - name: Fetch weibo + trending (inline)
         continue-on-error: true
         run: |
