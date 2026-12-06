@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-06T17:01:22.178555+08:00",
+  "updated_at": "2026-12-06T17:27:58.365974+08:00",
   "days": 7,
   "tweets": [
+    {
+      "id": "TechMelonElonMusk_13563",
+      "person": "elon",
+      "name": "马斯克",
+      "handle": "@elonmusk",
+      "time": "2026-12-06T17:27:27+08:00",
+      "text": "X Money 强调其后量子安全架构，以保护金融交易免受新兴网络安全威胁。\n该系统专门使用 TLS 1.3 进行安全连接。\n它实现了 X25519MLKEM768，这是一种混合密钥交换，旨在保护数据免受未来量子计算攻击。\n还使用 P-384 证书，符合 NSA 临时安全指南。\n这一消息发布之际，X Money 正准备扩大其在美国的金融服务。\n用户也对其计划中的借记卡功能做出了反应，包括 6% 的余额利息和 3% 的现金返还，尽管最初的推出仍然仅限于美国。",
+      "kind": "retweet",
+      "media": [
+        {
+          "url": "https://cdn4.telesco.pe/file/J5cERewj7z0UelvqpJu9B7r2yZvgqKTfDE_X-f0biPMuvQrErbYo0GIyBt3UW3Tq9W7kM2-6S5WHicTUf5h2WUVL7VIvsGxovR3qix1DevIChXLUSnO1I_4uqwtJzPt2er7OBdRg5gIGogWqWQdsdQrjPCdzDVqOg9QeGpy_1bKRb4vsnyCy2YlbTVTCEgs4tYtE8e_HaGsMIWU7FBt7zyR6fYJ5wesvXjZMa33F1Ho6pj_y-wQOnIyWw9Pf0rCmGr0poGzcE505W1QpIFQqp4sa4Cx53O449VSczyJ5_ugjSRNbXcZXbu2dimXOfy9gQ8JGG30_BRnrXJ5CNYiyIw.jpg",
+          "type": "img"
+        }
+      ],
+      "url": "https://x.com/teslaownersSV/status/2129503301704237105",
+      "parent_text": "X Money 强调其后量子安全架构，以保护金融交易免受新兴网络安全威胁。\n该系统专门使用 TLS 1.3 进行安全连接。\n它实现了 X25519MLKEM768，这是一种混合密钥交换，旨在保护数据免受未来量子计算攻击。\n还使用 P-384 证书，符合 NSA 临时安全指南。\n这一消息发布之际，X Money 正准备扩大其在美国的金融服务。\n用户也对其计划中的借记卡功能做出了反应，包括 6% 的余额利息和 3% 的现金返还，尽管最初的推出仍然仅限于美国。",
+      "parent_author": "Tesla Owners Silicon Valley",
+      "parent_handle": "teslaownersSV",
+      "text_zh": ""
+    },
+    {
+      "id": "TechMelonElonMusk_13562",
+      "person": "elon",
+      "name": "马斯克",
+      "handle": "@elonmusk",
+      "time": "2026-12-06T17:27:10+08:00",
+      "text": "Colossus 2 will be ~double that number within ~30 days",
+      "kind": "quote",
+      "media": [
+        {
+          "url": "https://cdn4.telesco.pe/file/UuvCCPYpBkuvVIRYS71ARlIhFxVBG24w8dRAWezzPGSZeSAB9AbZbtp3J2JUVxnKQJ5meW8OY8lW3woekqMG-8Ac3TBov2mcHSg9G9tojI5AgXa_fETuJ0wuYgTC097kWJ4tZ0h4G21IiKiBsFqNZKi7MD0nhp0mmAMs6HXxaoBh61haE3usnS6HOW1fVtcPjzTLmvJGrNMUrm0sxeZHHQRJHXiYmT71TJ7jonwOScPGdNRc5aFJ4Yyq8_-tAiz2x7aovsrajqe2U36NrqEKe239upjLr-VnG2-1pglLiVsj1qYRNyxp37N8ul0bKS64joqXgN65p-m-Dpuq4l6MSw.jpg",
+          "type": "img"
+        }
+      ],
+      "url": "https://x.com/elonmusk/status/2129507934644396418",
+      "parent_text": "Colossus 2 是世界上最大的人工智能数据中心。\nIT 电力为 1,246 兆瓦，领先于亚马逊新卡莱尔园区的 1,037 兆瓦和 OpenAI 的 Stargate Abilene 的 824 兆瓦。\n来源：纪元人工智能\nhttps://epoch.ai/data/ai-data-centers/directory/colossus-2",
+      "parent_author": "Tesla Owners Silicon Valley",
+      "parent_handle": "teslaownersSV",
+      "text_zh": "Colossus 2 将在 30 天内将这个数字翻倍"
+    },
+    {
+      "id": "TechMelonElonMusk_13561",
+      "person": "elon",
+      "name": "马斯克",
+      "handle": "@elonmusk",
+      "time": "2026-12-06T17:25:03+08:00",
+      "text": "Nice work",
+      "kind": "reply",
+      "media": [],
+      "url": "https://x.com/elonmusk/status/2129507401728671874",
+      "parent_text": "在过去的 5-6 天里与人们一起工作了一些。自 11 月 29 日以来，我们将全局缓存未命中率减少了大约一半。在 TPU Neon 单元上缓存命中率 ~roofline。其余单元将在接下来的 2-3 天内完成修复。更多内容将来自付费 TTL。\n- 很高兴与你们一起工作。也在 14 年后发表了我的第一篇 X 帖子……并升级了这个东西。\n- 现在快乐吗？ :-)",
+      "parent_author": "Emanuel Taropa",
+      "parent_handle": "EmanuelTaropa",
+      "text_zh": "干得好"
+    },
     {
       "id": "TechMelonElonMusk_13560",
       "person": "elon",
