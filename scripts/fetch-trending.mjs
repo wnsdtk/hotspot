@@ -73,6 +73,7 @@ async function details(addresses) {
             vol24: vol,
             mcap: num(p.fdv),
             url: p.url || '',
+            created: num(p.pairCreatedAt) || null,
           };
         }
       }
@@ -109,6 +110,7 @@ async function gecko(network) {
       vol24: num(a.volume_usd && a.volume_usd.h24) || 0,
       mcap: num(a.fdv_usd),
       url: '',
+      created: a.pool_created_at ? Date.parse(a.pool_created_at) : null,
     });
   }
   return rows;
