@@ -560,7 +560,7 @@ var WORKER_POLL_MS=30000; // 30 seconds
 var DATA_FILES=[
   ['tweets','tweets.json'],['bsc','trench-bsc.json'],['sol','trench-sol.json'],
   ['rb','trench-rb.json'],
-  ['douyin','douyin.json'],['binance','binance.json'],['tg','tg-digest.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
+  ['douyin','douyin.json'],['binance','binance.json'],['tg','tg-digest.json'],['narrAi','narrative-ai.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
   ['twsdaily','tweets-daily.json']
 ];
 function dataUrl(f){return DATA_BASE+f+'?t='+Date.now();}
@@ -2045,6 +2045,21 @@ function buildRuleBuckets(pool){
   return res;
 }
 function htmlNarratives(){
+  var ai=S.data.narrAi;
+  if(ai&&Array.isArray(ai.narratives)&&ai.narratives.length){
+    var h0='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 12:00 / 20:00')+'</div>';
+    var mx=Math.max.apply(null,ai.narratives.map(function(x){return x.tokens&&x.tokens.length?1:1;}))||1;
+    h0+=ai.narratives.map(function(x){
+      var toks=(x.tokens||[]).map(function(t){
+        return '<a href="'+esc(debotUrl(t.chain||'bsc',t.ca||''))+'" target="_blank" rel="noopener">'+esc(t.symbol)+'</a>';
+      }).join('');
+      return '<div class="nrrow"><span class="nrname" style="min-width:auto;flex:1;font-size:13px">'+esc(x.name)+'</span></div>'
+        + '<div class="tgpara" style="padding-bottom:4px">'+esc(x.desc||'')+'</div>'
+        + '<div class="nrtok">'+toks+'</div>';
+    }).join('');
+    h0+='<div class="nrhint">AI 归纳（每天 12:00 / 20:00 各一次，只统计 2 天内新币）。</div>';
+    return h0+'</div>';
+  }
   var bs=buildNarratives();
   var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('trench','本地实时聚合')+'</div>';
   if(!bs.length) return h+'<div class="empty">数据加载中…</div></div>';
