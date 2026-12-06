@@ -2941,12 +2941,21 @@ window.__narrV2=function(){
   var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 12:00 / 20:00')+'</div>';
   if(ai&&Array.isArray(ai.narratives)&&ai.narratives.length){
     h+=ai.narratives.map(function(x){
+      var CC={bsc:['#F0B90B','rgba(240,185,11,.16)','#8a6100','BSC'],
+                sol:['#8b5cf6','rgba(139,92,246,.14)','#5b32c9','SOL'],
+                rb:['#00A63E','rgba(0,166,62,.14)','#0a7a32','RH'],
+                eth:['#2f6feb','rgba(47,111,235,.14)','#1d4fb5','ETH']};
       var toks=(x.tokens||[]).map(function(t){
-        return '<a href="'+esc(debotUrl(t.chain||'bsc',t.ca||''))+'">'+esc(t.symbol)+'</a>';
+        var k=String(t.chain||'bsc').toLowerCase();
+        if(k.indexOf('sol')===0)k='sol'; else if(k.indexOf('robin')===0||k==='rb')k='rb';
+        else if(k.indexOf('eth')===0)k='eth'; else k='bsc';
+        var c=CC[k]||CC.bsc;
+        return '<a href="'+esc(debotUrl(k,t.ca||''))+'" style="border-color:'+c[0]+';background:'+c[1]+';color:'+c[2]+';font-weight:700">'
+          +esc(t.symbol)+'<i style="color:'+c[0]+'">'+c[3]+'</i></a>';
       }).join('');
-      return '<div class="nrrow" style="display:block"><div style="font-size:13.5px;font-weight:800;color:#14181f;margin-bottom:4px">'+esc(x.name)+'</div>'
-        +'<div class="tgpara" style="padding:0 0 6px">'+esc(x.desc||'')+'</div>'
-        +'<div class="nrtok" style="padding-bottom:2px">'+toks+'</div></div>';
+      return '<div class="nrrow" style="display:block"><div style="font-size:14.5px;font-weight:800;color:#14181f;margin-bottom:5px">'+esc(x.name)+'</div>'
+        +'<div style="font-size:13px;line-height:1.75;color:#3a3f4a;padding:0 0 7px;font-weight:500">'+esc(x.desc||'')+'</div>'
+        +'<div class="nrtok" style="padding-bottom:2px;gap:6px">'+toks+'</div></div>';
     }).join('');
     h+='<div class="nrhint">由 DeepSeek 归纳（每天 12:00 / 20:00，仅统计 2 天内新币）。</div>';
     return h+'</div>';
