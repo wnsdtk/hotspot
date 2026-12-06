@@ -459,6 +459,18 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
 .hrow .word{color:#14181f !important; font-weight:700 !important;}
 .hrow{font-weight:600;}
 .nm{color:#5d5748 !important;}
+
+/* ===== Binance 频道摘要（新卡） ===== */
+.bnrow{display:flex;gap:8px;padding:9px 4px;border-bottom:1px solid #e6dfce;align-items:flex-start;}
+.bnrow:last-child{border-bottom:none;}
+.bnemoji{flex:0 0 auto;font-size:15px;line-height:1.4;}
+.bnmain{flex:1;min-width:0;}
+.bnt{font-size:12.8px;line-height:1.55;color:#181c24;font-weight:600;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.bnm{font-size:11px;color:#8a8271;margin-top:3px;display:flex;gap:8px;align-items:center;}
+.bntag{font-size:10.5px;padding:1px 7px;border-radius:999px;background:#f1ede2;color:#6b6453;font-weight:700;}
+.bngo{flex:0 0 auto;color:#b9b3a4;font-size:13px;padding-top:2px;}
+.bnmeta{font-size:11px;color:#8a8271;margin:-2px 0 8px;font-family:monospace;}
 </style>
 </head>
 <body>
@@ -524,7 +536,7 @@ var WORKER_POLL_MS=30000; // 30 seconds
 var DATA_FILES=[
   ['tweets','tweets.json'],['bsc','trench-bsc.json'],['sol','trench-sol.json'],
   ['rb','trench-rb.json'],
-  ['douyin','douyin.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
+  ['douyin','douyin.json'],['binance','binance.json'],['weibo','weibo.json'],['trending','trending.json'],['narr','narr.json'],['tags','tags-halfhour.json'],['daily','summary-daily.json'],
   ['twsdaily','tweets-daily.json']
 ];
 function dataUrl(f){return DATA_BASE+f+'?t='+Date.now();}
@@ -1705,6 +1717,7 @@ var SECTIONS=[
   {id:'sec-sol',     sig:function(){return sigData(S.data.sol);}, html:function(){return htmlChain('sol','Solana 战壕',CHAIN_COLOR.Solana);}},
   {id:'sec-rb',      sig:function(){return sigData(S.data.rb);}, html:function(){return htmlChain('rb','Robinhood 战壕',CHAIN_COLOR.Robinhood);}},
   {id:'sec-counts',  sig:function(){var hh=S.hist?(S.hist.updated_at||(S.hist.tweets||[]).length):'0';return hh+'|'+(UI.histOpen||'')+'|'+sigData(S.data.tweets);}, html:htmlCounts},
+  {id:'sec-bindigest', sig:function(){return sigData(S.data.binance);}, html:htmlBinDigest},
   {id:'sec-daily',   sig:function(){return sigData(S.data.daily)+'|'+((S.data.trending&&S.data.trending.updated_at)||'') + '|' + ((S.data.weibo&&S.data.weibo.updated_at)||'');}, html:htmlDaily},
 ];
 var SEEN_SIG={};
@@ -1831,11 +1844,42 @@ function ntOpen(ev,el){
 }
 function ntCopy(v,el){ try{copyText(v,el);}catch(e){} }
 
+
+function bnDigestEmoji(type){
+  return type==='listing'?'🎯':type==='delisting'?'⚠️':type==='alpha'?'🔷':'📰';
+}
+function bnDigestType(type){
+  return type==='listing'?'上市':type==='delisting'?'下架':type==='alpha'?'Alpha':'公告';
+}
+function bnDigestTime(iso){
+  var d=new Date(iso); if(isNaN(d)) return '';
+  function p(n){return ('0'+n).slice(-2);}
+  return (d.getMonth()+1)+'/'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes());
+}
+function htmlBinDigest(){
+  var d=S.data.binance;
+  var items=(d&&Array.isArray(d.items))?d.items.slice(0,12):[];
+  var h='<div class="card"><div class="sect">📋 Binance 频道摘要'+updInfo('binance','每5分钟更新')+'</div>';
+  if(!items.length) return h+'<div class="empty">暂无公告</div></div>';
+  var last=d.updated_at?bnDigestTime(d.updated_at):'';
+  h+='<div class="bnmeta">最近 '+items.length+' 条 · 更新于 '+esc(last)+'</div>';
+  h+=items.map(function(it){
+    var title=it.title_zh||it.title_en||'';
+    return '<div class="bnrow" data-act="open-url" data-url="'+esc(it.url||'')+'">'
+      + '<span class="bnemoji">'+bnDigestEmoji(it.type)+'</span>'
+      + '<div class="bnmain"><div class="bnt">'+esc(title)+'</div>'
+      +   '<div class="bnm"><span class="bntag">'+bnDigestType(it.type)+'</span>'
+      +   '<span>'+esc(bnDigestTime(it.time))+'</span></div></div>'
+      + '<span class="bngo">›</span></div>';
+  }).join('');
+  return h+'</div>';
+}
+
 function buildShell(){
   setHtml('tab-all','<div id="sec-newtok"></div><div id="sec-moves"></div>');
   setHtml('tab-hot','<div id="sec-dy-trend"></div><div id="sec-dy-rise"></div><div id="sec-dy-list"></div><div id="sec-wb-list"></div>');
   setHtml('tab-trench','<div id="sec-liq"></div><div id="sec-tags"></div><div id="sec-bsc"></div><div id="sec-sol"></div><div id="sec-rb"></div>');
-  setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-daily"></div><div id="sec-tws"></div>');
+  setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-bindigest"></div><div id="sec-daily"></div><div id="sec-tws"></div>');
 }
 function updateSections(){
   var sy=(typeof window.scrollY==='number')?window.scrollY:(document.documentElement.scrollTop||0);
