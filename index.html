@@ -1930,29 +1930,36 @@ function fmtVol(v){
 }
 
 function buildPoolNarr(){
+  // 只看最近 N 天上线的新币（叙事看的是"这两天在玩什么"）
+  var maxMin=(typeof NARR_MAX_DAYS==='number'?NARR_MAX_DAYS:3)*1440;
   var pool=[];
-  var t=S.data.trending;
-  if(t&&t.chains){
-    Object.keys(t.chains).forEach(function(ch){
-      (t.chains[ch]||[]).forEach(function(x){
-        if(!x||!x.symbol)return;
-        pool.push({symbol:String(x.symbol).replace(/^\$/,''), name:x.name||'',
-                   vol:Number(x.vol24)||0, chain:ch, ca:x.ca});
-      });
-    });
-  }
   [['bsc','BSC'],['sol','Solana'],['rb','Robinhood']].forEach(function(p){
     var d=S.data[p[0]];
     if(!d||!Array.isArray(d.tokens))return;
     d.tokens.forEach(function(x){
       if(!x||!x.symbol)return;
+      var age=(typeof ntAgeMin==='function')?ntAgeMin(x.age_text):0;
+      if(age>maxMin) return;                       // 老币直接排除
       pool.push({symbol:String(x.symbol).replace(/^\$/,''), name:x.name||'',
-                 vol:(Number(x.vol_1h)||0)*24, chain:p[1], ca:x.ca});
+                 vol:(Number(x.vol_1h)||0)*24, chain:p[1], ca:x.ca, age:age});
     });
   });
+  // 用热门池的 24h 量给同符号新币补量（仅补量，不新增老币）
+  var t=S.data.trending;
+  if(t&&t.chains){
+    var bysym={};
+    pool.forEach(function(x){ bysym[x.symbol.toUpperCase()]=x; });
+    Object.keys(t.chains).forEach(function(ch){
+      (t.chains[ch]||[]).forEach(function(x){
+        if(!x||!x.symbol)return;
+        var hit=bysym[String(x.symbol).toUpperCase()];
+        if(hit && (Number(x.vol24)||0)>hit.vol) hit.vol=Number(x.vol24)||0;
+      });
+    });
+  }
   return pool;
 }
-
+var NARR_MAX_DAYS=3;
 function buildNarratives(){
   var pool=buildPoolNarr();
   if(!pool.length) return [];
@@ -1995,7 +2002,7 @@ function htmlNarratives(){
       + '<span class="nrnum">'+bd.count+' 个</span></div>'
       + '<div class="nrtok">'+toks+'</div>';
   }).join('');
-  h+='<div class="nrhint">按各币 24 小时成交量聚合，标签由本地关键词规则生成（不调用 AI）。</div>';
+  h+='<div class="nrhint">仅统计 3 天内上线的新币，按成交量聚合；标签由本地关键词规则生成（不调用 AI）。</div>';
   return h+'</div>';
 }
 function htmlNarratives(){
