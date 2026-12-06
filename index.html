@@ -1737,7 +1737,6 @@ var SECTIONS=[
   {id:'sec-dy-list', sig:function(){return JSON.stringify(S.dy)+'|'+UI.dyN;}, html:htmlDyList},
   {id:'sec-wb-list', sig:function(){return JSON.stringify(S.wb)+'|'+UI.wbN;}, html:htmlWbList},
   {id:'sec-liq',     sig:function(){var c=LIQ.cache[UI.liq.iv];return (c?c.ts:0)+'|'+UI.liq.iv+'|'+UI.liq.chain+'|'+(UI.expanded.liq?'1':'0');}, html:htmlLiquidity},
-  {id:'sec-tags',    sig:function(){return sigData(S.data.tags);}, html:htmlTags},
     {id:'sec-bsc',     sig:function(){return sigData(S.data.bsc);}, html:function(){return htmlChain('bsc','BSC 战壕',CHAIN_COLOR.BSC);}},
   {id:'sec-sol',     sig:function(){return sigData(S.data.sol);}, html:function(){return htmlChain('sol','Solana 战壕',CHAIN_COLOR.Solana);}},
   {id:'sec-rb',      sig:function(){return sigData(S.data.rb);}, html:function(){return htmlChain('rb','Robinhood 战壕',CHAIN_COLOR.Robinhood);}},
@@ -2102,7 +2101,7 @@ function htmlNarratives(){
 function buildShell(){
   setHtml('tab-all','<div id="sec-narr"></div><div id="sec-newtok"></div><div id="sec-moves"></div>');
   setHtml('tab-hot','<div id="sec-dy-trend"></div><div id="sec-dy-rise"></div><div id="sec-dy-list"></div><div id="sec-wb-list"></div>');
-  setHtml('tab-trench','<div id="sec-liq"></div><div id="sec-tags"></div><div id="sec-bsc"></div><div id="sec-sol"></div><div id="sec-rb"></div>');
+  setHtml('tab-trench','<div id="sec-liq"></div><div id="sec-bsc"></div><div id="sec-sol"></div><div id="sec-rb"></div>');
   setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-bindigest"></div><div id="sec-daily"></div><div id="sec-tws"></div>');
 }
 function updateSections(){
