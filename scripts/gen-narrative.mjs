@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const OUT = 'data/narrative-ai.json';
 const CHAIN_FILES = [['BSC','data/trench-bsc.json','bsc'],['Solana','data/trench-sol.json','sol'],['Robinhood','data/trench-rb.json','rb']];
-const MAX_DAYS = 3;
+const MAX_DAYS = 2;
 
 const load = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return null; } };
 const nowCST = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().replace('Z', '+08:00');
