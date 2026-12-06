@@ -81,6 +81,32 @@ jobs:
           git show origin/main:scripts/fetch-tg-digest.mjs > /tmp/work/fetch-tg-digest.mjs 2>/dev/null || true
           if [ -s /tmp/work/fetch-tg-digest.mjs ]; then node /tmp/work/fetch-tg-digest.mjs || true; fi
 
+      - name: Generate narratives (12:00 / 20:00 CST)
+        continue-on-error: true
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          git show origin/main:scripts/gen-narrative.mjs > /tmp/work/gen-narrative.mjs 2>/dev/null || true
+          if [ ! -s /tmp/work/gen-narrative.mjs ]; then exit 0; fi
+          H=$(TZ=Asia/Shanghai date +%H)
+          D=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          HAVE=$(python3 - <<'PY'
+import json,os
+try:
+    d=json.load(open('data/narrative-ai.json'))
+    print(d.get('updated_at','')[:10])
+except Exception:
+    print('')
+PY
+)
+          if [ "$H" = "12" ] || [ "$H" = "20" ] || [ "$HAVE" != "$D" ]; then
+            LAST=$(git log -1 --format=%ct -- data/narrative-ai.json 2>/dev/null || echo 0)
+            NOW=$(date +%s)
+            if [ "$HAVE" != "$D" ] || [ $((NOW-LAST)) -ge 1500 ]; then
+              node /tmp/work/gen-narrative.mjs || true
+            fi
+          fi
+
       - name: Fetch weibo + trending (inline)
         continue-on-error: true
         run: |
