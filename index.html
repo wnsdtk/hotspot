@@ -1967,10 +1967,68 @@ function buildPoolNarr(){
   return pool;
 }
 var NARR_MAX_DAYS=3;
+function nKeywords(t){
+  var s=String(t.symbol||'')+' '+String(t.name||'');
+  var out={};
+  // 中文片段（2~6 字）
+  var cn=s.match(/[\u4e00-\u9fa5]{2,6}/g)||[];
+  cn.forEach(function(w){ if(w.length>=2) out[w]=1; });
+  // 英文单词（>=3 字母）
+  var en=s.toLowerCase().match(/[a-z][a-z0-9]{2,15}/g)||[];
+  var STOP={the:1,and:1,coin:1,token:1,meme:1,ai:0,dao:0};
+  en.forEach(function(w){ if(!STOP[w]) out[w]=1; });
+  return Object.keys(out);
+}
 function buildNarratives(){
   var pool=buildPoolNarr();
   if(!pool.length) return [];
-  var buckets=[];
+  // 统计每个关键词出现的币（含成交量）
+  var map={};
+  pool.forEach(function(t){
+    nKeywords(t).forEach(function(k){
+      var e=map[k]||(map[k]={key:k,items:[],vol:0});
+      e.items.push(t); e.vol+=t.vol;
+    });
+  });
+  // 只看出现 >=2 次的关键词，按 (次数, 成交量) 排序
+  var cands=Object.keys(map).map(function(k){return map[k];})
+    .filter(function(e){ return e.items.length>=2; });
+  cands.sort(function(x,y){
+    if(y.items.length!==x.items.length) return y.items.length-x.items.length;
+    return y.vol-x.vol;
+  });
+  // 去掉被更长关键词覆盖的短词（如「量子」被「量子抗性」覆盖）
+  var picked=[];
+  cands.forEach(function(e){
+    if(picked.length>=6) return;
+    var dup=picked.some(function(p){
+      return p.key.indexOf(e.key)>=0 || e.key.indexOf(p.key)>=0;
+    });
+    if(dup) return;
+    picked.push(e);
+  });
+  var out=picked.map(function(e){
+    e.items.sort(function(x,y){return y.vol-x.vol;});
+    var seen={}, toks=[];
+    for(var i=0;i<e.items.length && toks.length<3;i++){
+      var k=e.items[i].symbol.toUpperCase();
+      if(seen[k])continue; seen[k]=1; toks.push(e.items[i]);
+    }
+    var label;
+    if(/[\u4e00-\u9fa5]/.test(e.key)) label='「'+e.key+'」系集中出没';
+    else label='「'+e.key.toUpperCase()+'」系集中出没';
+    if(e.items.length>=5) label='「'+e.key+'」系全面开花';
+    return {name:label, count:e.items.length, vol:e.vol, toks:toks};
+  });
+  // 不足 3 条时，用规则桶补齐
+  if(out.length<3){
+    var extra=buildRuleBuckets(pool);
+    extra.forEach(function(x){ if(out.length<6 && !out.some(function(y){return y.name===x.name;})) out.push(x); });
+  }
+  return out;
+}
+function buildRuleBuckets(pool){
+  var res=[];
   NARR_RULES.forEach(function(r){
     var hit=pool.filter(function(x){ return r.re.test(x.symbol+' '+x.name); });
     if(!hit.length) return;
@@ -1978,20 +2036,14 @@ function buildNarratives(){
     var seen={}, toks=[];
     for(var i=0;i<hit.length && toks.length<3;i++){
       var k=hit[i].symbol.toUpperCase();
-      if(seen[k])continue; seen[k]=1;
-      toks.push(hit[i]);
+      if(seen[k])continue; seen[k]=1; toks.push(hit[i]);
     }
-    buckets.push({
-      name: hit.length>=6 ? r.big : r.small,
-      count: hit.length,
-      vol: hit.reduce(function(s,x){return s+x.vol;},0),
-      toks: toks
-    });
+    res.push({name: hit.length>=6?r.big:r.small, count:hit.length,
+              vol:hit.reduce(function(s,x){return s+x.vol;},0), toks:toks});
   });
-  buckets.sort(function(x,y){ return y.vol-x.vol; });
-  return buckets;
+  res.sort(function(x,y){return y.vol-x.vol;});
+  return res;
 }
-
 function htmlNarratives(){
   var bs=buildNarratives();
   var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('trench','本地实时聚合')+'</div>';
@@ -2028,7 +2080,7 @@ function htmlNarratives(){
       + '<span class="nrnum">'+b.count+' 个</span></div>'
       + '<div class="nrtok">'+toks+'</div>';
   }).join('');
-  h+='<div class="nrhint">仅统计 3 天内上线的新币（按成交量排序），标签由本地关键词规则生成，不调用 AI。</div>';
+  h+='<div class="nrhint">仅统计 3 天内上线的新币；标签由当天币名关键词自动聚类（本地计算，不调用 AI）。</div>';
   return h+'</div>';
 }
 
