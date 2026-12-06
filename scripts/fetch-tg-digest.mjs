@@ -53,7 +53,10 @@ async function main() {
   // 去掉频道名等噪音，保留从「🧾」开始的内容
   let start = lines.findIndex((l) => l.includes('Binance 频道摘要'));
   if (start < 0) start = 0;
-  const body = lines.slice(start);
+  let body = lines.slice(start);
+  // 去掉尾部噪音：浏览量、时间、未闭合标签
+  const cut = body.findIndex((l) => /^\d+\s*views?/i.test(l) || /<div|js-widget|tgme_/i.test(l));
+  if (cut > 0) body = body.slice(0, cut);
 
   // 提取「查看原文」链接（按出现顺序）
   const linkRe = /<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
@@ -67,6 +70,22 @@ async function main() {
     links.push({ label, url: href });
   }
 
+  // 只保留外部链接（排除频道自身）
+  const extLinks = links.filter(function (x) {
+    return !/^https:\/\/t\.me\//i.test(x.url);
+  });
+  // 「回看」段落里每行形如「量子讨论 查看原文」，用它做标签
+  const lookIdx = body.findIndex(function (l) { return l.indexOf('🔗') === 0; });
+  let labels = [];
+  if (lookIdx >= 0) {
+    labels = body.slice(lookIdx + 1)
+      .map(function (l) { return l.replace(/\s*查看原文\s*$/, '').trim(); })
+      .filter(Boolean);
+  }
+  const pairedLinks = extLinks.slice(0, labels.length || extLinks.length).map(function (x, i) {
+    return { label: labels[i] || x.label, url: x.url };
+  });
+
   const range = (body.find((l) => /共\s*\d+\s*条推文/.test(l)) || '').replace(/^[\s·•]+/, '');
   const total = Number((range.match(/共\s*(\d+)\s*条/) || [])[1] || 0);
 
@@ -77,7 +96,7 @@ async function main() {
     range,
     total,
     lines: body,
-    links: links.slice(0, 8),
+    links: pairedLinks.slice(0, 8),
   };
 
   mkdirSync('data', { recursive: true });
