@@ -2970,5 +2970,40 @@ window.__narrV2=function(){
   return h+'</div>';
 };
 </script>
+
+<script>
+(function(){
+  function names(){
+    var ai=S.data&&S.data.narrAi;
+    if(!ai||!Array.isArray(ai.narratives)||!ai.narratives.length) return [];
+    return ai.narratives.map(function(x){return '#'+String(x.name||'').replace(/^#/,'').replace(/\s+/g,'');});
+  }
+  function apply(){
+    var ns=names(); if(!ns.length) return;
+    // 1) 替换热度总结/各公链里的机械标签
+    document.querySelectorAll('.dchip').forEach(function(el,i){
+      var t=ns[i%ns.length];
+      if(el.textContent!==t) el.textContent=t;
+    });
+    // 2) 1小时热度总结：顶部插入一条主线标签
+    var cards=[].slice.call(document.querySelectorAll('.card'));
+    cards.forEach(function(c){
+      var h=c.querySelector('.sect');
+      if(!h||h.textContent.indexOf('1小时热度总结')<0) return;
+      if(c.querySelector('.ai-line')) return;
+      var d=document.createElement('div');
+      d.className='dchips ai-line';
+      d.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px';
+      d.innerHTML=ns.slice(0,4).map(function(t){
+        return '<span class="dchip">'+t+'</span>';
+      }).join('');
+      var sect=c.querySelector('.sect');
+      sect.parentNode.insertBefore(d, sect.nextSibling);
+    });
+  }
+  setInterval(apply, 2500);
+  setTimeout(apply, 1500);
+})();
+</script>
 </body>
 </html>
