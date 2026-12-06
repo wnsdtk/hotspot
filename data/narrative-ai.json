@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T00:36:17.775+08:00",
+ "updated_at": "2026-12-07T00:56:06.266+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新狗闪电开盘",
-   "desc": "上线1小时内成交量即破千万美元，抢筹情绪极浓，纯情绪博弈。",
+   "name": "Solana新盘闪电抢跑",
+   "desc": "上线即爆量，Clavicular、GNOCCHI、Nasduck三只分钟级新币吸金超14M，资金在极短窗口内抢跑博弈。",
    "tokens": [
     {
      "symbol": "Clavicular",
@@ -17,20 +17,41 @@
      "ca": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump"
     },
     {
-     "symbol": "MOG",
+     "symbol": "Nasduck",
      "chain": "sol",
-     "ca": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX"
+     "ca": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump"
     }
    ]
   },
   {
-   "name": "量子Meme叙事升温",
-   "desc": "量子概念币扎堆Solana，借科技梗包装土狗，短线资金轮流炒作。",
+   "name": "动物Meme集体狂欢",
+   "desc": "MOG、SIMBA、mimi等动物系老梗新盘接力上线，短线资金轮动扫货，情绪面主导成交。",
    "tokens": [
     {
-     "symbol": "FEPE",
+     "symbol": "MOG",
      "chain": "sol",
-     "ca": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
+     "ca": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX"
+    },
+    {
+     "symbol": "SIMBA",
+     "chain": "sol",
+     "ca": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump"
+    },
+    {
+     "symbol": "mimi",
+     "chain": "bsc",
+     "ca": "0x59931db399425ec1cc6f2e152ea56bce52d97777"
+    }
+   ]
+  },
+  {
+   "name": "量子叙事再度点火",
+   "desc": "Quanticular、QROLL、PQSB、QPM扎堆登场，量子概念被反复包装，小资金试盘但叙事热度不减。",
+   "tokens": [
+    {
+     "symbol": "Quanticular",
+     "chain": "sol",
+     "ca": "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr"
     },
     {
      "symbol": "QROLL",
@@ -45,34 +66,29 @@
    ]
   },
   {
-   "name": "动物系Meme接力",
-   "desc": "辛巴、测试球等动物名币快速轮动，靠社区梗图维持热度。",
+   "name": "宗教Meme强势登陆",
+   "desc": "Jesus与羊太子借信仰符号造梗，ETH与BSC双链呼应，社区传播带动成交量放大。",
    "tokens": [
     {
-     "symbol": "SIMBA",
-     "chain": "sol",
-     "ca": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump"
+     "symbol": "Jesus",
+     "chain": "bsc",
+     "ca": "0x99194c790dd6de7d959b98c919b884e995dbfd6f"
     },
     {
-     "symbol": "TEST",
-     "chain": "sol",
-     "ca": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump"
-    },
-    {
-     "symbol": "Blep",
-     "chain": "sol",
-     "ca": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump"
+     "symbol": "羊太子",
+     "chain": "bsc",
+     "ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777"
     }
    ]
   },
   {
-   "name": "中文土狗BSC抢跑",
-   "desc": "咪咪、喵标、月球币等中文符号密集上线，BSC小资金试盘活跃。",
+   "name": "亚洲叙事接力发酵",
+   "desc": "ALM、miao、月球币围绕亚洲身份与中文梗接力，BSC中文盘资金小幅试探性流入。",
    "tokens": [
     {
-     "symbol": "mimi",
+     "symbol": "ALM",
      "chain": "bsc",
-     "ca": "0x59931db399425ec1cc6f2e152ea56bce52d97777"
+     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
     },
     {
      "symbol": "miao",
@@ -87,34 +103,23 @@
    ]
   },
   {
-   "name": "宗教与抗争符号",
-   "desc": "耶稣、ALM等社会议题符号被做成Meme，靠话题性吸引眼球。",
+   "name": "测试概念席卷Solana",
+   "desc": "TEST、FEPE、BNUT以测试与实验为名快速上线，短线玩家博傻情绪浓，量能集中在Solana。",
    "tokens": [
     {
-     "symbol": "Jesus",
-     "chain": "bsc",
-     "ca": "0x99194c790dd6de7d959b98c919b884e995dbfd6f"
+     "symbol": "TEST",
+     "chain": "sol",
+     "ca": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump"
     },
     {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
-    }
-   ]
-  },
-  {
-   "name": "量子抗性叙事外溢",
-   "desc": "量子安全比特币概念延伸到BSC，蹭抗量子热点做小盘投机。",
-   "tokens": [
-    {
-     "symbol": "QPM",
-     "chain": "bsc",
-     "ca": "0xdc788d8b70914d957f99b4f358860802e1817777"
+     "symbol": "FEPE",
+     "chain": "sol",
+     "ca": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
     },
     {
-     "symbol": "NATIVE",
-     "chain": "bsc",
-     "ca": "0xb760c6ceea75a0dbb54a05f7bdd9876e70487777"
+     "symbol": "BNUT",
+     "chain": "sol",
+     "ca": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump"
     }
    ]
   }
