@@ -1,0 +1,52 @@
+name: gen-narrative
+
+# 一天 6 次生成「今日链上叙事」标签（DeepSeek），结果写 data/narrative-ai.json
+# 北京时间 09:30 / 13:30 / 17:30 / 21:30 / 01:30 / 05:30  → UTC 01:30 05:30 09:30 13:30 17:30 21:30
+on:
+  schedule:
+    - cron: '30 1,5,9,13,17,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gen-narrative
+  cancel-in-progress: false
+
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout data branch
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: out
+
+      - name: Checkout main (for the script)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: repo
+
+      - name: Generate narratives
+        working-directory: out
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: node ../repo/scripts/gen-narrative.mjs
+
+      - name: Commit and push
+        working-directory: out
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/narrative-ai.json
+          if git diff --staged --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore(narrative): $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin data || true
+          git push origin HEAD:data || { sleep 5; git pull --rebase origin data; git push origin HEAD:data; }
