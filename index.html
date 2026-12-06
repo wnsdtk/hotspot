@@ -1906,18 +1906,21 @@ function htmlBinDigest(){
   return h+'</div>';
 }
 
+
+/* 叙事引擎：本地规则 → 编辑风格标签（无 API、零成本） */
 var NARR_RULES=[
-  ['中文土狗', /[\u4e00-\u9fa5]/],
-  ['动物 Meme', /dog|cat|frog|pepe|doge|shib|bear|bull|monkey|熊|猫|狗|蛙|兔|猪|羊|马/i],
-  ['量子抗性', /quantum|量子|qday|pqc|post.?quantum/i],
-  ['AI Agent', /\bai\b|agent|gpt|neural|llm|robot/i],
-  ['币安生态', /binance|\bbnb\b|\bcz\b|heyi|alpha|pancake/i],
-  ['龙/神话', /dragon|phoenix|龙|凤|麒麟|unicorn|god/i],
-  ['人物/事件', /trump|elon|musk|总统|选举|马斯克|特朗普/i],
-  ['RWA/股票', /stock|rwa|tokeniz|nvda|tesla|googl|apple|sp500/i],
-  ['Solana 系', /sol|solana|jup|raydium|bonk|pump/i],
-  ['黑天鹅/崩盘', /black|swan|黑天鹅|crash|rug/i]
+  { key:'cn',    re:/[\u4e00-\u9fa5]/,                                          big:'中文土狗集体狂欢',      small:'中文盘小规模试水' },
+  { key:'animal',re:/dog|cat|frog|pepe|doge|shib|bear|bull|monkey|hamster|熊|猫|狗|蛙|兔|猪|羊|鸭|鸡/i, big:'动物系全面接力', small:'零星动物梗' },
+  { key:'quantum',re:/quantum|量子|qday|pqc|post.?quantum/i,                     big:'量子抗性叙事爆发',      small:'量子概念试探' },
+  { key:'ai',    re:/\bai\b|agent|gpt|neural|llm|robot|bot/i,                    big:'AI Agent 叙事回归',     small:'AI 概念零星' },
+  { key:'bnb',   re:/binance|\bbnb\b|\bcz\b|heyi|alpha|pancake|four\.meme/i,     big:'币安生态联动发酵',      small:'币安盘零星异动' },
+  { key:'myth',  re:/dragon|phoenix|unicorn|god|king|龙|凤|麒麟|神|仙|魔王|灭霸/i,  big:'神话题材轮动',          small:'神话梗小打小闹' },
+  { key:'person',re:/trump|elon|musk|biden|总统|选举|马斯克|特朗普|cz/i,            big:'人物币事件驱动',        small:'人物梗零星' },
+  { key:'stock', re:/stock|rwa|tokeniz|nvda|tesla|googl|apple|sp500|美股/i,        big:'美股映射盘活跃',        small:'美股概念零星' },
+  { key:'sol',   re:/sol|solana|jup|bonk|pump/i,                                 big:'Solana 新盘潮持续',     small:'Solana 零星新盘' },
+  { key:'dark',  re:/black|swan|rug|crash|dead|黑天鹅|崩盘|归零/i,                  big:'黑天鹅事件扰动',        small:'负面题材偶发' }
 ];
+
 function fmtVol(v){
   v=Number(v)||0;
   if(v>=1e9)return (v/1e9).toFixed(1)+'B';
@@ -1925,45 +1928,75 @@ function fmtVol(v){
   if(v>=1e3)return (v/1e3).toFixed(1)+'K';
   return v.toFixed(0);
 }
-function buildNarratives(){
+
+function buildPoolNarr(){
   var pool=[];
-  // 1) 各链热门（有 24h 成交量）
   var t=S.data.trending;
   if(t&&t.chains){
     Object.keys(t.chains).forEach(function(ch){
       (t.chains[ch]||[]).forEach(function(x){
         if(!x||!x.symbol)return;
-        pool.push({symbol:x.symbol,name:x.name||'',vol:Number(x.vol24)||0,chain:ch,ca:x.ca,chg:x.chg24});
+        pool.push({symbol:String(x.symbol).replace(/^\$/,''), name:x.name||'',
+                   vol:Number(x.vol24)||0, chain:ch, ca:x.ca});
       });
     });
   }
-  // 2) 战壕（有市值/成交量，但可能没有 vol24，用 vol_1h*24 估算）
   [['bsc','BSC'],['sol','Solana'],['rb','Robinhood']].forEach(function(p){
     var d=S.data[p[0]];
     if(!d||!Array.isArray(d.tokens))return;
     d.tokens.forEach(function(x){
       if(!x||!x.symbol)return;
-      pool.push({symbol:x.symbol,name:x.name||'',vol:(Number(x.vol_1h)||0)*24,
-                 chain:p[1],ca:x.ca,chg:null});
+      pool.push({symbol:String(x.symbol).replace(/^\$/,''), name:x.name||'',
+                 vol:(Number(x.vol_1h)||0)*24, chain:p[1], ca:x.ca});
     });
   });
+  return pool;
+}
 
+function buildNarratives(){
+  var pool=buildPoolNarr();
+  if(!pool.length) return [];
   var buckets=[];
-  NARR_RULES.forEach(function(rule){
-    var hit=pool.filter(function(x){ return rule[1].test(x.symbol+' '+x.name); });
+  NARR_RULES.forEach(function(r){
+    var hit=pool.filter(function(x){ return r.re.test(x.symbol+' '+x.name); });
     if(!hit.length) return;
-    hit.sort(function(a,b){ return b.vol-a.vol; });
+    hit.sort(function(x,y){ return y.vol-x.vol; });
     var seen={}, toks=[];
     for(var i=0;i<hit.length && toks.length<3;i++){
-      var k=(hit[i].symbol||'').toUpperCase();
+      var k=hit[i].symbol.toUpperCase();
       if(seen[k])continue; seen[k]=1;
-      toks.push({symbol:hit[i].symbol, chain:hit[i].chain, ca:hit[i].ca, vol:hit[i].vol});
+      toks.push(hit[i]);
     }
-    var total=hit.reduce(function(s,x){return s+x.vol;},0);
-    buckets.push({name:rule[0], count:hit.length, vol:total, toks:toks});
+    buckets.push({
+      name: hit.length>=6 ? r.big : r.small,
+      count: hit.length,
+      vol: hit.reduce(function(s,x){return s+x.vol;},0),
+      toks: toks
+    });
   });
-  buckets.sort(function(a,b){ return b.vol-a.vol; });
+  buckets.sort(function(x,y){ return y.vol-x.vol; });
   return buckets;
+}
+
+function htmlNarratives(){
+  var bs=buildNarratives();
+  var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('trench','本地实时聚合')+'</div>';
+  if(!bs.length) return h+'<div class="empty">数据加载中…</div></div>';
+  var max=bs[0].vol||1;
+  h+=bs.slice(0,6).map(function(bd){
+    var pct=Math.max(6,Math.round(bd.vol/max*100));
+    var toks=bd.toks.map(function(t){
+      var ch=String(t.chain||'').toLowerCase();
+      var key=(ch.indexOf('sol')===0)?'sol':(ch.indexOf('robin')===0||ch==='rb')?'rb':'bsc';
+      return '<a href="'+esc(debotUrl(key,t.ca))+'">'+esc(t.symbol)+'<i>'+fmtVol(t.vol)+'</i></a>';
+    }).join('');
+    return '<div class="nrrow"><span class="nrname">'+esc(bd.name)+'</span>'
+      + '<span class="nrbar"><i style="width:'+pct+'%"></i></span>'
+      + '<span class="nrnum">'+bd.count+' 个</span></div>'
+      + '<div class="nrtok">'+toks+'</div>';
+  }).join('');
+  h+='<div class="nrhint">按各币 24 小时成交量聚合，标签由本地关键词规则生成（不调用 AI）。</div>';
+  return h+'</div>';
 }
 function htmlNarratives(){
   var bs=buildNarratives();
