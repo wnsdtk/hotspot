@@ -1730,7 +1730,7 @@ function sigData(d){
   return JSON.stringify(c);
 }
 var SECTIONS=[
-  {id:'sec-narr', sig:function(){return sigData(S.data.trending)+'|'+sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb);}, html:htmlNarratives},
+  {id:'sec-narr', sig:function(){return sigData(S.data.trending)+'|'+sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb);}, html:function(){return (window.__narrV2?window.__narrV2():htmlNarratives());}},
   {id:'sec-newtok', sig:function(){return sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb)+NT.chain+NT.days;}, html:htmlNewTok},
   {id:'sec-moves',   sig:function(){return sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb);}, html:htmlSmartMoves},
   {id:'sec-dy-trend',sig:function(){var d=S.data.douyin||{};return JSON.stringify(d.trending||[]).length+JSON.stringify(d.rising||[]).length+JSON.stringify((S.wb&&S.wb.data||[]).length);}, html:htmlDyTrend},
@@ -2935,5 +2935,40 @@ var AuthUI=(function(){
 <!-- ===== /会员系统 ===== -->
 
 
+
+<script>
+window.__narrV2=function(){
+  var ai=S.data.narrAi;
+  var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 12:00 / 20:00')+'</div>';
+  if(ai&&Array.isArray(ai.narratives)&&ai.narratives.length){
+    h+=ai.narratives.map(function(x){
+      var toks=(x.tokens||[]).map(function(t){
+        return '<a href="'+esc(debotUrl(t.chain||'bsc',t.ca||''))+'">'+esc(t.symbol)+'</a>';
+      }).join('');
+      return '<div class="nrrow" style="display:block"><div style="font-size:13.5px;font-weight:800;color:#14181f;margin-bottom:4px">'+esc(x.name)+'</div>'
+        +'<div class="tgpara" style="padding:0 0 6px">'+esc(x.desc||'')+'</div>'
+        +'<div class="nrtok" style="padding-bottom:2px">'+toks+'</div></div>';
+    }).join('');
+    h+='<div class="nrhint">由 DeepSeek 归纳（每天 12:00 / 20:00，仅统计 2 天内新币）。</div>';
+    return h+'</div>';
+  }
+  var bs=buildNarratives();
+  if(!bs.length) return h+'<div class="empty">数据加载中…</div></div>';
+  var max=bs[0].vol||1;
+  h+=bs.slice(0,6).map(function(bd){
+    var pct=Math.max(6,Math.round(bd.vol/max*100));
+    var toks=bd.toks.map(function(t){
+      var ch=String(t.chain||'').toLowerCase();
+      var key=(ch.indexOf('sol')===0)?'sol':(ch.indexOf('robin')===0||ch==='rb')?'rb':'bsc';
+      return '<a href="'+esc(debotUrl(key,t.ca))+'">'+esc(t.symbol)+'<i>'+fmtVol(t.vol)+'</i></a>';
+    }).join('');
+    return '<div class="nrrow"><span class="nrname">'+esc(bd.name)+'</span>'
+      + '<span class="nrbar"><i style="width:'+pct+'%"></i></span>'
+      + '<span class="nrnum">'+bd.count+' 个</span></div><div class="nrtok">'+toks+'</div>';
+  }).join('');
+  h+='<div class="nrhint">AI 结果生成中，当前显示本地规则聚类。</div>';
+  return h+'</div>';
+};
+</script>
 </body>
 </html>
