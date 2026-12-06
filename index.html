@@ -1930,30 +1930,37 @@ function fmtVol(v){
 }
 
 function buildPoolNarr(){
-  // 只看最近 N 天上线的新币（叙事看的是"这两天在玩什么"）
-  var maxMin=(typeof NARR_MAX_DAYS==='number'?NARR_MAX_DAYS:3)*1440;
-  var pool=[];
+  var maxDays=(typeof NARR_MAX_DAYS==='number'?NARR_MAX_DAYS:3);
+  var maxMs=maxDays*86400000;
+  var now=Date.now();
+  var pool=[], seen={};
+  function push(o){
+    var k=(o.symbol||'').toUpperCase()+'|'+o.chain;
+    if(!k||seen[k])return; seen[k]=1; pool.push(o);
+  }
+  // 1) 战壕里 3 天内的新币
   [['bsc','BSC'],['sol','Solana'],['rb','Robinhood']].forEach(function(p){
     var d=S.data[p[0]];
     if(!d||!Array.isArray(d.tokens))return;
     d.tokens.forEach(function(x){
       if(!x||!x.symbol)return;
-      var age=(typeof ntAgeMin==='function')?ntAgeMin(x.age_text):0;
-      if(age>maxMin) return;                       // 老币直接排除
-      pool.push({symbol:String(x.symbol).replace(/^\$/,''), name:x.name||'',
-                 vol:(Number(x.vol_1h)||0)*24, chain:p[1], ca:x.ca, age:age});
+      var age=(typeof ntAgeMin==='function')?ntAgeMin(x.age_text):1e9;
+      if(age>maxDays*1440) return;
+      push({symbol:String(x.symbol).replace(/^\$/,''),name:x.name||'',
+            vol:(Number(x.vol_1h)||0)*24,chain:p[1],ca:x.ca,age:age});
     });
   });
-  // 用热门池的 24h 量给同符号新币补量（仅补量，不新增老币）
+  // 2) 热门池里 3 天内创建的币（有 created 时间戳才纳入）
   var t=S.data.trending;
   if(t&&t.chains){
-    var bysym={};
-    pool.forEach(function(x){ bysym[x.symbol.toUpperCase()]=x; });
     Object.keys(t.chains).forEach(function(ch){
       (t.chains[ch]||[]).forEach(function(x){
         if(!x||!x.symbol)return;
-        var hit=bysym[String(x.symbol).toUpperCase()];
-        if(hit && (Number(x.vol24)||0)>hit.vol) hit.vol=Number(x.vol24)||0;
+        var created=Number(x.created);
+        if(!created||isNaN(created))return;
+        if(now-created>maxMs)return;
+        push({symbol:String(x.symbol).replace(/^\$/,''),name:x.name||'',
+              vol:Number(x.vol24)||0,chain:ch,ca:x.ca,age:Math.round((now-created)/60000)});
       });
     });
   }
@@ -2021,7 +2028,7 @@ function htmlNarratives(){
       + '<span class="nrnum">'+b.count+' 个</span></div>'
       + '<div class="nrtok">'+toks+'</div>';
   }).join('');
-  h+='<div class="nrhint">按各代币近 24 小时成交量聚合；规则来自名称/符号关键词，与 GMGN 的人工叙事分类不完全一致。</div>';
+  h+='<div class="nrhint">仅统计 3 天内上线的新币（按成交量排序），标签由本地关键词规则生成，不调用 AI。</div>';
   return h+'</div>';
 }
 
