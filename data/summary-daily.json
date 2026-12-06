@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:02:38.237331+08:00",
+  "generated_at": "2026-12-06T22:04:00.406059+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -46,25 +46,67 @@
           "hits": 3
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 8
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$クマ 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$Mousetronauts 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$PQSB 同名代币",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$EET",
+          "chain": "sol",
+          "ca": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+          "hits": 5
+        },
+        {
+          "symbol": "$Pinu",
+          "chain": "sol",
+          "ca": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+          "hits": 4
+        },
+        {
+          "symbol": "$クマ",
+          "chain": "sol",
+          "ca": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+          "hits": 4
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#$Mousetronauts 同名代币",
-      "coin_symbol": "$Mousetronauts",
-      "coin_ca": "A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$EET",
-      "coin_ca": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-      "coin_chain": "sol"
+      "text": "#BSC链新币最密集",
+      "coin_symbol": "$SpaceXCoin",
+      "coin_ca": "0xa5313f55a7bc4f630172836d5e1b9d74705286ea",
+      "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$TEST",
-      "coin_ca": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+      "coin_symbol": "$FLY",
+      "coin_ca": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
       "coin_chain": "sol"
     }
   ],
@@ -72,21 +114,15 @@
     "2026-12-06": {
       "tags": [
         {
-          "text": "#$Mousetronauts 同名代币",
-          "coin_symbol": "$Mousetronauts",
-          "coin_ca": "A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$EET",
-          "coin_ca": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-          "coin_chain": "sol"
+          "text": "#BSC链新币最密集",
+          "coin_symbol": "$SpaceXCoin",
+          "coin_ca": "0xa5313f55a7bc4f630172836d5e1b9d74705286ea",
+          "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$TEST",
-          "coin_ca": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+          "coin_symbol": "$FLY",
+          "coin_ca": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
           "coin_chain": "sol"
         }
       ],
@@ -112,7 +148,32 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 8
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$クマ 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$Mousetronauts 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$PQSB 同名代币",
+          "hits": 1
+        }
+      ]
     }
   }
 }
