@@ -1,125 +1,105 @@
 {
- "updated_at": "2026-12-07T12:52:42.366+08:00",
+ "updated_at": "2026-12-07T20:03:33.422+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "AMC叙事强势登陆",
-   "desc": "同名院线股meme化，Solana新盘53分钟冲上1500万量，资金抢筹情绪浓厚，带动BITCOINER等老币符号跟涨。",
+   "name": "SI巨鲸强势登陆",
+   "desc": "BSC老牌meme币SI单日吸金3600万美元，上线25小时即霸榜，资金持续涌入博弈二段行情。",
    "tokens": [
     {
-     "symbol": "AMC",
-     "chain": "sol",
-     "ca": "CDKMA1gJSA8yE24LbUwmwX7eJZtCs85Kv5pUC8Egpump"
-    },
-    {
-     "symbol": "BITCOINER",
-     "chain": "sol",
-     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
+     "symbol": "SI",
+     "chain": "bsc",
+     "ca": "0x7ce4fa3ea4a79cc88d400f1e0568e79ce1cce900"
     }
    ]
   },
   {
-   "name": "比特币仿盘集体狂欢",
-   "desc": "BITCOINER、BI、BOB三个比特币变体同日扎堆上线，短线资金在符号梗间快速轮动，博傻接力明显。",
+   "name": "Grok叙事双链点火",
+   "desc": "Grok University同时登陆BSC与Solana，两链合计近800万成交，AI概念接力点燃链上情绪。",
    "tokens": [
     {
-     "symbol": "BITCOINER",
-     "chain": "sol",
-     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
+     "symbol": "GU",
+     "chain": "bsc",
+     "ca": "0xc8aca1d26288e931c5f9fc4b417db2126b0a7777"
     },
     {
-     "symbol": "BI",
+     "symbol": "UNIVERSITY",
      "chain": "sol",
-     "ca": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump"
-    },
-    {
-     "symbol": "BOB",
-     "chain": "sol",
-     "ca": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz"
+     "ca": "EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump"
     }
    ]
   },
   {
-   "name": "萌宠系叙事接力点火",
-   "desc": "hoss、Suzy、SAT、PumpFrog轮番上量，猫狗青蛙多线开花，社区自发造梗，散户小额高频接盘。",
+   "name": "Ollie双链抢跑接力",
+   "desc": "同名Ollie在BSC与Solana同步上线，50分钟内双链合计570万量，抢跑资金快速轮动。",
    "tokens": [
     {
-     "symbol": "hoss",
-     "chain": "sol",
-     "ca": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump"
-    },
-    {
-     "symbol": "Suzy",
-     "chain": "sol",
-     "ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
-    },
-    {
-     "symbol": "SAT",
-     "chain": "sol",
-     "ca": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump"
+     "symbol": "Ollie",
+     "chain": "bsc",
+     "ca": "0x4e100865cdd6f5659b765dad11ffb24a670a7777"
     }
    ]
   },
   {
-   "name": "中文土狗集体狂欢",
-   "desc": "BSC端miao、美猴王、羊墩墩、羊太子扎堆，西游记与生肖梗齐飞，中文盘资金抱团短炒新符号。",
+   "name": "牛回中文盘集体狂欢",
+   "desc": "BSC中文土狗集中爆发，牛回53分钟冲420万量，一斩苍穹、币安先生跟涨接力。",
    "tokens": [
     {
-     "symbol": "miao",
+     "symbol": "牛回",
      "chain": "bsc",
-     "ca": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777"
+     "ca": "0x9f21dadac5ce53635340facc63c97abf73fc7777"
     },
     {
-     "symbol": "美猴王",
+     "symbol": "一斩苍穹",
      "chain": "bsc",
-     "ca": "0xbcff1e00b2d91e3d77168ea9fb89fc1aea9d7777"
+     "ca": "0x30db24e116de628da4b8ec6065a0d2ff82557777"
     },
     {
-     "symbol": "羊墩墩",
+     "symbol": "币安先生",
      "chain": "bsc",
-     "ca": "0xbee34cb59c8836295fcad4de90d6eb7770997777"
+     "ca": "0x7d94c57300e138814616edd181c2b6f6ff197777"
     }
    ]
   },
   {
-   "name": "概念怪盘叙事爆发",
-   "desc": "SCHROD、ai/dec、Cockroach以量子、AI减速、多周期蟑螂等抽象叙事吸金，赌新意资金轮动试水。",
+   "name": "艺术家叙事席卷Solana",
+   "desc": "Marcello上线35分钟即破460万量，Bobo、Blip紧随，艺术系meme成Solana新宠。",
    "tokens": [
     {
-     "symbol": "SCHROD",
+     "symbol": "Marcello",
      "chain": "sol",
-     "ca": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump"
+     "ca": "5WDqXjhatHiBkTwHVD3PsE9ZcBDJtsKvd5SUDL3Epump"
     },
     {
-     "symbol": "ai/dec",
+     "symbol": "Bobo",
      "chain": "sol",
-     "ca": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump"
+     "ca": "HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q"
     },
     {
-     "symbol": "Cockroach",
+     "symbol": "Blip",
      "chain": "sol",
-     "ca": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT"
+     "ca": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump"
     }
    ]
   },
   {
-   "name": "荒诞梗盘抢跑席卷",
-   "desc": "NYSE、T恤、1 share靠猎奇命名快速起量，7分钟新盘即上榜，赌徒资金专挑无厘头符号抢跑。",
+   "name": "SHITCOIN土狗接力狂欢",
+   "desc": "STC两小时吸金313万，LAURA、PumpFrog接力，Solana低市值土狗板块轮动升温。",
    "tokens": [
     {
-     "symbol": "NYSE",
+     "symbol": "STC",
      "chain": "sol",
-     "ca": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
+     "ca": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump"
     },
     {
-     "symbol": "T恤",
-     "chain": "bsc",
-     "ca": "0xf85e09c18e42dee95c75a5f25fcb521cd5787777"
+     "symbol": "LAURA",
+     "chain": "sol",
+     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
     },
     {
-     "symbol": "1",
-     "chain": "bsc",
-     "ca": "0xc924653a5e70fffee9f4ed2b1a99f9be952d7777"
+     "symbol": "PumpFrog",
+     "chain": "sol",
+     "ca": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump"
     }
    ]
   }
