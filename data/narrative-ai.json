@@ -1,125 +1,110 @@
 {
- "updated_at": "2026-12-07T00:56:06.266+08:00",
+ "updated_at": "2026-12-07T12:01:19.194+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘闪电抢跑",
-   "desc": "上线即爆量，Clavicular、GNOCCHI、Nasduck三只分钟级新币吸金超14M，资金在极短窗口内抢跑博弈。",
+   "name": "比特币叙事强势登陆",
+   "desc": "Solana链上比特币概念密集开盘，BITCOINER两小时冲上866万量领跑，BOB紧随其后，资金正围绕\"比特币\"符号做新一轮 meme 轮动。",
    "tokens": [
     {
-     "symbol": "Clavicular",
+     "symbol": "BITCOINER",
      "chain": "sol",
-     "ca": "GAWeYM4GnXRam7onRPD6R3ReoQz6S88Prt99YwNWpump"
+     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
     },
     {
-     "symbol": "GNOCCHI",
+     "symbol": "BOB",
      "chain": "sol",
-     "ca": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump"
-    },
-    {
-     "symbol": "Nasduck",
-     "chain": "sol",
-     "ca": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump"
+     "ca": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz"
     }
    ]
   },
   {
-   "name": "动物Meme集体狂欢",
-   "desc": "MOG、SIMBA、mimi等动物系老梗新盘接力上线，短线资金轮动扫货，情绪面主导成交。",
+   "name": "KOL叙事点火抢跑",
+   "desc": "名人/内容代币化叙事升温，KOLFILES上线50分钟即近340万量，LAURA接力老盘，资金抢跑\"人物IP上链\"这一波。",
    "tokens": [
     {
-     "symbol": "MOG",
+     "symbol": "KOLFILES",
      "chain": "sol",
-     "ca": "3DKwzMvpkkdtQLRBX8jQZCKUQxZrafddNm5w7Sr1SgRX"
+     "ca": "8AQaCre5qSeCoAwdGBmwLUrpAeEKS3FinrqBRv5Lpump"
     },
     {
-     "symbol": "SIMBA",
+     "symbol": "LAURA",
      "chain": "sol",
-     "ca": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump"
-    },
-    {
-     "symbol": "mimi",
-     "chain": "bsc",
-     "ca": "0x59931db399425ec1cc6f2e152ea56bce52d97777"
+     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
     }
    ]
   },
   {
-   "name": "量子叙事再度点火",
-   "desc": "Quanticular、QROLL、PQSB、QPM扎堆登场，量子概念被反复包装，小资金试盘但叙事热度不减。",
+   "name": "动物盘集体狂欢",
+   "desc": "猫狗蛙蟑螂齐上阵，PAWSE、GATOS、SAT、PumpFrog扎堆开盘，短线资金高频轮动，动物系仍是Solana最热土狗赛道。",
    "tokens": [
     {
-     "symbol": "Quanticular",
+     "symbol": "PAWSE",
      "chain": "sol",
-     "ca": "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr"
+     "ca": "6FYgwpYi7zJfft9M4R4xDZXJxB3zZxg7Leio8Z4Cpump"
     },
     {
-     "symbol": "QROLL",
+     "symbol": "GATOS",
      "chain": "sol",
-     "ca": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump"
+     "ca": "DqRAKKSUdKnmUHqCLA9Du973RcHQZdFZdwgQ4Pfkpump"
     },
     {
-     "symbol": "PQSB",
+     "symbol": "SAT",
      "chain": "sol",
-     "ca": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump"
+     "ca": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump"
     }
    ]
   },
   {
-   "name": "宗教Meme强势登陆",
-   "desc": "Jesus与羊太子借信仰符号造梗，ETH与BSC双链呼应，社区传播带动成交量放大。",
+   "name": "梗符号叙事爆发",
+   "desc": "纯符号/段子币集中点火，0xB00B5、NYSE以荒诞命名吸金，263万与95万量显示资金偏爱低门槛强传播的梗盘。",
    "tokens": [
     {
-     "symbol": "Jesus",
-     "chain": "bsc",
-     "ca": "0x99194c790dd6de7d959b98c919b884e995dbfd6f"
+     "symbol": "0xB00B5",
+     "chain": "sol",
+     "ca": "AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump"
     },
     {
-     "symbol": "羊太子",
-     "chain": "bsc",
-     "ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777"
+     "symbol": "NYSE",
+     "chain": "sol",
+     "ca": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
     }
    ]
   },
   {
-   "name": "亚洲叙事接力发酵",
-   "desc": "ALM、miao、月球币围绕亚洲身份与中文梗接力，BSC中文盘资金小幅试探性流入。",
+   "name": "中文盘强势接力",
+   "desc": "BSC中文叙事持续接力，美猴王、狂赌时代两小时内双双破50万量，西游记IP与赌场题材点燃中文土狗情绪。",
    "tokens": [
     {
-     "symbol": "ALM",
+     "symbol": "美猴王",
      "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
+     "ca": "0xbcff1e00b2d91e3d77168ea9fb89fc1aea9d7777"
     },
     {
-     "symbol": "miao",
+     "symbol": "狂赌时代",
      "chain": "bsc",
-     "ca": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777"
-    },
-    {
-     "symbol": "月球币",
-     "chain": "bsc",
-     "ca": "0x05fb75f4882501db15df080e483c673806fe7777"
+     "ca": "0x80a9a3b689065a9dc6fb3eb648ad09de8bf87777"
     }
    ]
   },
   {
-   "name": "测试概念席卷Solana",
-   "desc": "TEST、FEPE、BNUT以测试与实验为名快速上线，短线玩家博傻情绪浓，量能集中在Solana。",
+   "name": "思想叙事席卷链上",
+   "desc": "主义类概念币成新宠，ai/dec、s/acc、SCHROD围绕加速/减速叙事聚资，小众哲学梗正被资金包装成新故事。",
    "tokens": [
     {
-     "symbol": "TEST",
+     "symbol": "ai/dec",
      "chain": "sol",
-     "ca": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump"
+     "ca": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump"
     },
     {
-     "symbol": "FEPE",
+     "symbol": "s/acc",
      "chain": "sol",
-     "ca": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
+     "ca": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump"
     },
     {
-     "symbol": "BNUT",
+     "symbol": "SCHROD",
      "chain": "sol",
-     "ca": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump"
+     "ca": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump"
     }
    ]
   }
