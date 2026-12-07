@@ -1,48 +1,10 @@
 {
- "updated_at": "2026-12-07T20:03:33.422+08:00",
+ "updated_at": "2026-12-07T20:29:08.369+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "SI巨鲸强势登陆",
-   "desc": "BSC老牌meme币SI单日吸金3600万美元，上线25小时即霸榜，资金持续涌入博弈二段行情。",
-   "tokens": [
-    {
-     "symbol": "SI",
-     "chain": "bsc",
-     "ca": "0x7ce4fa3ea4a79cc88d400f1e0568e79ce1cce900"
-    }
-   ]
-  },
-  {
-   "name": "Grok叙事双链点火",
-   "desc": "Grok University同时登陆BSC与Solana，两链合计近800万成交，AI概念接力点燃链上情绪。",
-   "tokens": [
-    {
-     "symbol": "GU",
-     "chain": "bsc",
-     "ca": "0xc8aca1d26288e931c5f9fc4b417db2126b0a7777"
-    },
-    {
-     "symbol": "UNIVERSITY",
-     "chain": "sol",
-     "ca": "EzTjsGWNjnJe6DNBGkMFTqgKAzrp6skawWSgtR3gpump"
-    }
-   ]
-  },
-  {
-   "name": "Ollie双链抢跑接力",
-   "desc": "同名Ollie在BSC与Solana同步上线，50分钟内双链合计570万量，抢跑资金快速轮动。",
-   "tokens": [
-    {
-     "symbol": "Ollie",
-     "chain": "bsc",
-     "ca": "0x4e100865cdd6f5659b765dad11ffb24a670a7777"
-    }
-   ]
-  },
-  {
-   "name": "牛回中文盘集体狂欢",
-   "desc": "BSC中文土狗集中爆发，牛回53分钟冲420万量，一斩苍穹、币安先生跟涨接力。",
+   "name": "牛回叙事强势点火",
+   "desc": "BSC「牛回」上线1小时爆量6097K登顶，配合面面、龙井等中文盘同步拉升，资金抢跑牛市预期，短线情绪被彻底点燃。",
    "tokens": [
     {
      "symbol": "牛回",
@@ -50,20 +12,20 @@
      "ca": "0x9f21dadac5ce53635340facc63c97abf73fc7777"
     },
     {
-     "symbol": "一斩苍穹",
+     "symbol": "面面",
      "chain": "bsc",
-     "ca": "0x30db24e116de628da4b8ec6065a0d2ff82557777"
+     "ca": "0x539e393386197814602bd4f12709196fcd0e7777"
     },
     {
-     "symbol": "币安先生",
+     "symbol": "龙井",
      "chain": "bsc",
-     "ca": "0x7d94c57300e138814616edd181c2b6f6ff197777"
+     "ca": "0x16d2577987bc16e06ac9c56566393a5ffb557777"
     }
    ]
   },
   {
-   "name": "艺术家叙事席卷Solana",
-   "desc": "Marcello上线35分钟即破460万量，Bobo、Blip紧随，艺术系meme成Solana新宠。",
+   "name": "Solana艺术系集体狂欢",
+   "desc": "Marcello、Bobo、LAURA等艺术/人物叙事币扎堆上线，1小时内成交额均破千万级，Solana meme资金形成新一波抱团轮动。",
    "tokens": [
     {
      "symbol": "Marcello",
@@ -76,6 +38,27 @@
      "ca": "HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q"
     },
     {
+     "symbol": "LAURA",
+     "chain": "sol",
+     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
+    }
+   ]
+  },
+  {
+   "name": "Grok概念抢跑接力",
+   "desc": "BSC的GU（Grok University）上线1小时吸金2297K，与Solana的Ber、Blip形成AI+动物meme接力，资金在两条链间快速切换。",
+   "tokens": [
+    {
+     "symbol": "GU",
+     "chain": "bsc",
+     "ca": "0xc8aca1d26288e931c5f9fc4b417db2126b0a7777"
+    },
+    {
+     "symbol": "Ber",
+     "chain": "sol",
+     "ca": "8fUbkmDchyXydnwxUrAri4igjyXXrv2Hk8FbvcKMYX7z"
+    },
+    {
      "symbol": "Blip",
      "chain": "sol",
      "ca": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump"
@@ -83,8 +66,29 @@
    ]
   },
   {
-   "name": "SHITCOIN土狗接力狂欢",
-   "desc": "STC两小时吸金313万，LAURA、PumpFrog接力，Solana低市值土狗板块轮动升温。",
+   "name": "中文土狗军团席卷BSC",
+   "desc": "一斩苍穹、币安先生、华人的命也是命（CLM）等中文叙事密集上线，虽单币量不大但数量扎堆，BSC中文盘集体试盘抢跑。",
+   "tokens": [
+    {
+     "symbol": "一斩苍穹",
+     "chain": "bsc",
+     "ca": "0x30db24e116de628da4b8ec6065a0d2ff82557777"
+    },
+    {
+     "symbol": "币安先生",
+     "chain": "bsc",
+     "ca": "0x7d94c57300e138814616edd181c2b6f6ff197777"
+    },
+    {
+     "symbol": "CLM",
+     "chain": "bsc",
+     "ca": "0x5d51d49b976cf499ab36eea683e6724cb2a67777"
+    }
+   ]
+  },
+  {
+   "name": "SHITCOIN叙事爆发",
+   "desc": "Solana的STC（SHITCOIN）2小时冲上2273K，带动PumpFrog、Popdog等土狗系跟涨，低门槛meme资金再度活跃。",
    "tokens": [
     {
      "symbol": "STC",
@@ -92,14 +96,35 @@
      "ca": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump"
     },
     {
-     "symbol": "LAURA",
-     "chain": "sol",
-     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
-    },
-    {
      "symbol": "PumpFrog",
      "chain": "sol",
      "ca": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump"
+    },
+    {
+     "symbol": "Popdog",
+     "chain": "sol",
+     "ca": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump"
+    }
+   ]
+  },
+  {
+   "name": "BTC概念跨链轮动",
+   "desc": "Solana与Ethereum双链BITCOINER同步上线，叠加SCHROD、SEPE等科学家/哲学叙事，资金在BTC衍生概念上做跨链轮动。",
+   "tokens": [
+    {
+     "symbol": "BITCOINER",
+     "chain": "sol",
+     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
+    },
+    {
+     "symbol": "SCHROD",
+     "chain": "sol",
+     "ca": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump"
+    },
+    {
+     "symbol": "SEPE",
+     "chain": "bsc",
+     "ca": "0x13aa4e54c4dfe1f4040d9037645ed5920d863b95"
     }
    ]
   }
