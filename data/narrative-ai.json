@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T12:27:14.738+08:00",
+ "updated_at": "2026-12-07T12:52:42.366+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
    "name": "AMC叙事强势登陆",
-   "desc": "Solana上AMC上线27分钟即冲量12888K，BITCOINER三小时近亿跟涨，资金在极新盘里抢跑博弈。",
+   "desc": "同名院线股meme化，Solana新盘53分钟冲上1500万量，资金抢筹情绪浓厚，带动BITCOINER等老币符号跟涨。",
    "tokens": [
     {
      "symbol": "AMC",
@@ -19,76 +19,34 @@
    ]
   },
   {
-   "name": "量子概念集体狂欢",
-   "desc": "QI、qSOL、SCHROD密集上线，量子叙事在Solana形成小板块轮动，短线资金快速接力点火。",
+   "name": "比特币仿盘集体狂欢",
+   "desc": "BITCOINER、BI、BOB三个比特币变体同日扎堆上线，短线资金在符号梗间快速轮动，博傻接力明显。",
    "tokens": [
     {
-     "symbol": "QI",
+     "symbol": "BITCOINER",
      "chain": "sol",
-     "ca": "2zS42SkLq6a9qtcUAsnmWHimud5escYGbaWXktJjzV28"
+     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
     },
     {
-     "symbol": "qSOL",
+     "symbol": "BI",
      "chain": "sol",
-     "ca": "HxDb8VxvCdkkd7HUzSVcz99SniN98F5fPKMcuyGVpump"
+     "ca": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump"
     },
     {
-     "symbol": "SCHROD",
+     "symbol": "BOB",
      "chain": "sol",
-     "ca": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump"
+     "ca": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz"
     }
    ]
   },
   {
-   "name": "萌宠Meme接力爆发",
-   "desc": "PAWSE、SAT、PumpFrog接连放量，猫蛙猪轮番上场，Solana萌宠盘资金接力做多情绪浓。",
+   "name": "萌宠系叙事接力点火",
+   "desc": "hoss、Suzy、SAT、PumpFrog轮番上量，猫狗青蛙多线开花，社区自发造梗，散户小额高频接盘。",
    "tokens": [
     {
-     "symbol": "PAWSE",
+     "symbol": "hoss",
      "chain": "sol",
-     "ca": "6FYgwpYi7zJfft9M4R4xDZXJxB3zZxg7Leio8Z4Cpump"
-    },
-    {
-     "symbol": "SAT",
-     "chain": "sol",
-     "ca": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump"
-    },
-    {
-     "symbol": "PumpFrog",
-     "chain": "sol",
-     "ca": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump"
-    }
-   ]
-  },
-  {
-   "name": "中文土狗集体狂欢",
-   "desc": "BSC上美猴王、狂赌时代、羊太子等中文盘集中点火，西游记与赌场梗带动短线资金轮动。",
-   "tokens": [
-    {
-     "symbol": "美猴王",
-     "chain": "bsc",
-     "ca": "0xbcff1e00b2d91e3d77168ea9fb89fc1aea9d7777"
-    },
-    {
-     "symbol": "狂赌时代",
-     "chain": "bsc",
-     "ca": "0x80a9a3b689065a9dc6fb3eb648ad09de8bf87777"
-    },
-    {
-     "symbol": "羊太子",
-     "chain": "bsc",
-     "ca": "0x55f894413ffedef2343ed2946dd2a5eeaf227777"
-    }
-   ]
-  },
-  {
-   "name": "名人叙事席卷链上",
-   "desc": "LAURA与Suzy以人物梗吸量，NYSE玩交易所谐音，Solana名人盘靠话题度抢资金注意力。",
-   "tokens": [
-    {
-     "symbol": "LAURA",
-     "chain": "sol",
-     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
+     "ca": "4wxZv2bqMAefXkcFxwP9qpBynC1Ev8hyXuCpTsespump"
     },
     {
      "symbol": "Suzy",
@@ -96,30 +54,72 @@
      "ca": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump"
     },
     {
-     "symbol": "NYSE",
+     "symbol": "SAT",
      "chain": "sol",
-     "ca": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
+     "ca": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump"
     }
    ]
   },
   {
-   "name": "AI减速叙事点火",
-   "desc": "ai/dec以AI减速主义切入，Blep、Cockroach多周期梗跟风，小众概念盘试探性放量。",
+   "name": "中文土狗集体狂欢",
+   "desc": "BSC端miao、美猴王、羊墩墩、羊太子扎堆，西游记与生肖梗齐飞，中文盘资金抱团短炒新符号。",
    "tokens": [
+    {
+     "symbol": "miao",
+     "chain": "bsc",
+     "ca": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777"
+    },
+    {
+     "symbol": "美猴王",
+     "chain": "bsc",
+     "ca": "0xbcff1e00b2d91e3d77168ea9fb89fc1aea9d7777"
+    },
+    {
+     "symbol": "羊墩墩",
+     "chain": "bsc",
+     "ca": "0xbee34cb59c8836295fcad4de90d6eb7770997777"
+    }
+   ]
+  },
+  {
+   "name": "概念怪盘叙事爆发",
+   "desc": "SCHROD、ai/dec、Cockroach以量子、AI减速、多周期蟑螂等抽象叙事吸金，赌新意资金轮动试水。",
+   "tokens": [
+    {
+     "symbol": "SCHROD",
+     "chain": "sol",
+     "ca": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump"
+    },
     {
      "symbol": "ai/dec",
      "chain": "sol",
      "ca": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump"
     },
     {
-     "symbol": "Blep",
-     "chain": "bsc",
-     "ca": "0xcc14f3774769bc9c87e82fe8513c4a671ccc9468"
-    },
-    {
      "symbol": "Cockroach",
      "chain": "sol",
      "ca": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT"
+    }
+   ]
+  },
+  {
+   "name": "荒诞梗盘抢跑席卷",
+   "desc": "NYSE、T恤、1 share靠猎奇命名快速起量，7分钟新盘即上榜，赌徒资金专挑无厘头符号抢跑。",
+   "tokens": [
+    {
+     "symbol": "NYSE",
+     "chain": "sol",
+     "ca": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump"
+    },
+    {
+     "symbol": "T恤",
+     "chain": "bsc",
+     "ca": "0xf85e09c18e42dee95c75a5f25fcb521cd5787777"
+    },
+    {
+     "symbol": "1",
+     "chain": "bsc",
+     "ca": "0xc924653a5e70fffee9f4ed2b1a99f9be952d7777"
     }
    ]
   }
