@@ -1,179 +1,102 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T22:04:00.406059+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:01:47.639388+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
       "themes": [
         {
           "text": "#新币发行加速",
-          "hits": 10
+          "hits": 12
         },
         {
-          "text": "#动物Meme持续发酵",
-          "hits": 4
-        },
-        {
-          "text": "#$Blep 同名代币",
-          "hits": 3
-        },
-        {
-          "text": "#$ORANGE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$ObeseDog 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$Blep",
-          "chain": "sol",
-          "ca": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
-          "hits": 5
-        },
-        {
-          "symbol": "$EET",
-          "chain": "sol",
-          "ca": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-          "hits": 5
-        },
-        {
-          "symbol": "$ObeseDog",
-          "chain": "sol",
-          "ca": "AK6vLEkw1x9RHfwCpTXBeofzDX2QoLXfdcTh4SLDaggF",
-          "hits": 3
-        }
-      ]
-    },
-    "evening": {
-      "themes": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 8
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 8
-        },
-        {
-          "text": "#$クマ 同名代币",
+          "text": "#$Nasduck 同名代币",
           "hits": 2
         },
         {
-          "text": "#$Mousetronauts 同名代币",
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$SEPE 同名代币",
           "hits": 1
         },
         {
-          "text": "#$PQSB 同名代币",
+          "text": "#$Hare 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#BSC链新币最密集",
           "hits": 1
         }
       ],
       "coins": [
         {
-          "symbol": "$EET",
+          "symbol": "$Nasduck",
           "chain": "sol",
-          "ca": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-          "hits": 5
+          "ca": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump",
+          "hits": 3
         },
         {
-          "symbol": "$Pinu",
+          "symbol": "$LAURA",
           "chain": "sol",
-          "ca": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-          "hits": 4
+          "ca": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
+          "hits": 3
         },
         {
-          "symbol": "$クマ",
+          "symbol": "$BITCOINER",
           "chain": "sol",
-          "ca": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
-          "hits": 4
+          "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+          "hits": 3
         }
       ]
     }
   },
   "tags": [
     {
-      "text": "#BSC链新币最密集",
-      "coin_symbol": "$SpaceXCoin",
-      "coin_ca": "0xa5313f55a7bc4f630172836d5e1b9d74705286ea",
-      "coin_chain": "bsc"
-    },
-    {
       "text": "#新币发行加速",
-      "coin_symbol": "$FLY",
-      "coin_ca": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
+      "coin_symbol": "$BITCOINER",
+      "coin_ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
       "coin_chain": "sol"
     }
   ],
   "history": {
-    "2026-12-06": {
+    "2026-12-07": {
       "tags": [
         {
-          "text": "#BSC链新币最密集",
-          "coin_symbol": "$SpaceXCoin",
-          "coin_ca": "0xa5313f55a7bc4f630172836d5e1b9d74705286ea",
-          "coin_chain": "bsc"
-        },
-        {
           "text": "#新币发行加速",
-          "coin_symbol": "$FLY",
-          "coin_ca": "BYzzswhCGPdxyJxNSLKi1Ek11XFC7tzzpxaHgMZRkMvN",
+          "coin_symbol": "$BITCOINER",
+          "coin_ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
           "coin_chain": "sol"
         }
       ],
       "morning": [
         {
           "text": "#新币发行加速",
-          "hits": 10
+          "hits": 12
         },
         {
-          "text": "#动物Meme持续发酵",
-          "hits": 4
-        },
-        {
-          "text": "#$Blep 同名代币",
-          "hits": 3
-        },
-        {
-          "text": "#$ORANGE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$ObeseDog 同名代币",
-          "hits": 1
-        }
-      ],
-      "evening": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 8
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 8
-        },
-        {
-          "text": "#$クマ 同名代币",
+          "text": "#$Nasduck 同名代币",
           "hits": 2
         },
         {
-          "text": "#$Mousetronauts 同名代币",
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$SEPE 同名代币",
           "hits": 1
         },
         {
-          "text": "#$PQSB 同名代币",
+          "text": "#$Hare 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#BSC链新币最密集",
           "hits": 1
         }
-      ]
+      ],
+      "evening": []
     }
   }
 }
