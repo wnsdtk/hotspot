@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-07T20:54:57.390+08:00",
+ "updated_at": "2026-12-08T00:00:06.889+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "SI强势登陆BSC",
-   "desc": "SI以38493K量断层领跑，上线约26小时仍在吸金，BSC资金明显向头部单币集中，成为今日链上最大赌桌。",
+   "name": "SI巨鲸强势登陆",
+   "desc": "BSC上SI单日吸金4750万美元，压倒性领跑全场，资金集中度极高，成为今日链上最大磁极。",
    "tokens": [
     {
      "symbol": "SI",
@@ -14,92 +14,82 @@
    ]
   },
   {
-   "name": "BSC中文土狗集体狂欢",
-   "desc": "牛回、龙井、面面、miao齐上阵，牛回1小时冲3332K，中文情绪盘接力点火，短线资金快进快出。",
+   "name": "Poppy正义叙事爆发",
+   "desc": "Solana与BSC双链同步上线Justice For Poppy，44分钟冲上2744万量，跨链抢跑情绪点燃。",
    "tokens": [
     {
-     "symbol": "牛回",
-     "chain": "bsc",
-     "ca": "0x9f21dadac5ce53635340facc63c97abf73fc7777"
-    },
-    {
-     "symbol": "龙井",
-     "chain": "bsc",
-     "ca": "0x16d2577987bc16e06ac9c56566393a5ffb557777"
-    },
-    {
-     "symbol": "面面",
-     "chain": "bsc",
-     "ca": "0x0e3fde24702516925ae65253747095b3cf267777"
+     "symbol": "POPPY",
+     "chain": "sol",
+     "ca": "AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v"
     }
    ]
   },
   {
-   "name": "Solana新盘叙事爆发",
-   "desc": "4GACHA、WOJAKIFY、GEET上线即高量，meme+游戏化概念抢跑，Solana发射台资金轮动极快。",
+   "name": "日系萌宠接力狂欢",
+   "desc": "Gemma-Chan与Baby Lou等日系萌系Meme快速接力，短线资金在Solana新盘间高频轮动。",
+   "tokens": [
+    {
+     "symbol": "GEMMA",
+     "chain": "sol",
+     "ca": "GCSQfNM7KCGNEjXphpzwniAKjZcYNCJvw6QBZB6qpump"
+    },
+    {
+     "symbol": "LOU",
+     "chain": "sol",
+     "ca": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump"
+    }
+   ]
+  },
+  {
+   "name": "跨链土狗集体狂欢",
+   "desc": "Basalt、Pseudonymous、Xiaobai等新盘密集上线，Solana土狗板块成交量集体放大。",
+   "tokens": [
+    {
+     "symbol": "BASALT",
+     "chain": "sol",
+     "ca": "9AVbjg34nf2h9Kwt56Hr1qBzL6pnAgDZYtgewZ84MsRv"
+    },
+    {
+     "symbol": "Pseudonymous",
+     "chain": "sol",
+     "ca": "9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump"
+    },
+    {
+     "symbol": "Xiaobai",
+     "chain": "sol",
+     "ca": "8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF"
+    }
+   ]
+  },
+  {
+   "name": "量子概念点火BSC",
+   "desc": "BSC Quantum Bull与Grok University借量子与AI叙事点火，小额资金试探性涌入新概念盘。",
+   "tokens": [
+    {
+     "symbol": "qbull",
+     "chain": "bsc",
+     "ca": "0x2a51749808177a740655733138ecef12744b7777"
+    },
+    {
+     "symbol": "GU",
+     "chain": "bsc",
+     "ca": "0xc8aca1d26288e931c5f9fc4b417db2126b0a7777"
+    }
+   ]
+  },
+  {
+   "name": "抽卡Meme轮动接力",
+   "desc": "4Gacha与7GACHA同日上线BSC，抽卡玩法叙事接力，资金在同类玩法间快速轮动。",
    "tokens": [
     {
      "symbol": "4GACHA",
      "chain": "bsc",
-     "ca": "0x864767e487141ac314823e7e4bf8bd45927f4444"
+     "ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff"
     },
     {
-     "symbol": "WOJAKIFY",
-     "chain": "sol",
-     "ca": "FFtSPenYnfdi3ouSuQWRGmZxEmKkTvJpUKVrm1TknRgz"
-    },
-    {
-     "symbol": "GEET",
-     "chain": "sol",
-     "ca": "FzA7yeDHvN2vzm8P9QFMa2CwZHFzUvCrhoao5sR1pump"
-    }
-   ]
-  },
-  {
-   "name": "Bobo领衔Solana接力",
-   "desc": "Bobo、LAURA、PumpFrog维持中高量，老盘未冷新盘已至，Solana meme资金呈接力式轮动。",
-   "tokens": [
-    {
-     "symbol": "Bobo",
-     "chain": "sol",
-     "ca": "HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q"
-    },
-    {
-     "symbol": "LAURA",
-     "chain": "sol",
-     "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump"
-    },
-    {
-     "symbol": "PumpFrog",
-     "chain": "sol",
-     "ca": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump"
-    }
-   ]
-  },
-  {
-   "name": "BITCOINER双链点火",
-   "desc": "Solana与Ethereum同名BITCOINER同时上榜，比特币叙事被重新包装，跨链资金试探性抢跑。",
-   "tokens": [
-    {
-     "symbol": "BITCOINER",
-     "chain": "sol",
-     "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH"
-    }
-   ]
-  },
-  {
-   "name": "政治meme席卷BSC",
-   "desc": "ALM与CLM以身份政治标签吸量，ALM一天1437K领先，争议叙事带动社区自发传播与资金博弈。",
-   "tokens": [
-    {
-     "symbol": "ALM",
+     "symbol": "7GACHA",
      "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
-    },
-    {
-     "symbol": "CLM",
-     "chain": "bsc",
-     "ca": "0x5d51d49b976cf499ab36eea683e6724cb2a67777"
+     "ca": "0x3b0b97573cf1c2bf6300e3b86c4d2db7b2357777"
     }
    ]
   }
