@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-08T20:03:50.351+08:00",
+ "updated_at": "2026-12-08T20:29:40.962+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "URANUS强势登陆",
-   "desc": "Solana新盘URANUS上线1小时冲量近600万，带动yoshi、Monkeypox等超新盘跟风，短线资金抢跑链上土狗。",
+   "name": "Solana新盘闪电接力",
+   "desc": "URANUS、Monkeypox、KITTLE 上线即爆量，资金在分钟级新盘间高速轮动抢跑，Solana 发射台热度持续点火。",
    "tokens": [
     {
      "symbol": "URANUS",
@@ -12,25 +12,25 @@
      "ca": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF"
     },
     {
-     "symbol": "yoshi",
-     "chain": "sol",
-     "ca": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump"
-    },
-    {
      "symbol": "Monkeypox",
      "chain": "sol",
      "ca": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS"
+    },
+    {
+     "symbol": "KITTLE",
+     "chain": "sol",
+     "ca": "G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb"
     }
    ]
   },
   {
    "name": "正义叙事集体狂欢",
-   "desc": "为Arturo、Poppy、小黑伸张正义类Meme扎堆上线，情绪盘接力，Solana与BSC资金同步涌入。",
+   "desc": "ALM 双链齐发领跑，Poppy、小黑等为弱者发声类叙事扎堆涌现，情绪驱动资金快速聚集。",
    "tokens": [
     {
-     "symbol": "ARTURO",
-     "chain": "sol",
-     "ca": "261zaRS2v1vzSuXRHiTuo6XQrTvybQCWmfLZZmGNjxb1"
+     "symbol": "ALM",
+     "chain": "bsc",
+     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
     },
     {
      "symbol": "Poppy",
@@ -45,24 +45,8 @@
    ]
   },
   {
-   "name": "亚洲生命叙事爆发",
-   "desc": "ALM在BSC与Solana双链开花，BSC端2天量超300万，Solana端跟涨，亚洲主题Meme轮动。",
-   "tokens": [
-    {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
-    },
-    {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
-    }
-   ]
-  },
-  {
-   "name": "中文土狗席卷BSC",
-   "desc": "鲸来人生、无所吊谓、屎壳郎2027等中文盘密集上线，BSC短时成交量快速放大，土狗集体狂欢。",
+   "name": "中文土狗强势登陆",
+   "desc": "鲸来人生、无所吊谓、喵喵等中文盘集体放量，BSC 社区情绪回暖，短线资金抱团抢筹。",
    "tokens": [
     {
      "symbol": "鲸来人生",
@@ -75,20 +59,41 @@
      "ca": "0xa84605c92845e40e1e6ba470e89ab5f5e9f67777"
     },
     {
-     "symbol": "屎壳郎 2027",
+     "symbol": "喵喵",
      "chain": "bsc",
-     "ca": "0x63a473ad8dd371fac0e2f8f3f3743464e2817777"
+     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
     }
    ]
   },
   {
-   "name": "圣诞老人接力点火",
-   "desc": "SANTAHAT、Flokimas延续圣诞Meme热度，Solana链上资金接力炒作节日概念，短线轮动明显。",
+   "name": "中本聪系叙事爆发",
+   "desc": "SATINU 领涨，SATOSHI 跟随接力，中本聪概念再被资金点燃，Solana 上形成板块联动。",
    "tokens": [
     {
-     "symbol": "SANTAHAT",
+     "symbol": "SATINU",
      "chain": "sol",
-     "ca": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru"
+     "ca": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump"
+    },
+    {
+     "symbol": "SATOSHI",
+     "chain": "sol",
+     "ca": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"
+    }
+   ]
+  },
+  {
+   "name": "动物萌宠轮动席卷",
+   "desc": "Pikku、Penguin、Flokimas 等萌宠盘轮番异动，Santa 系与企鹅系接力，散户资金持续扩散。",
+   "tokens": [
+    {
+     "symbol": "Pikku",
+     "chain": "sol",
+     "ca": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump"
+    },
+    {
+     "symbol": "Penguin",
+     "chain": "sol",
+     "ca": "FX8E29aaUNuY6yvHLEtAvR2DhzfY7RGZhqmpE8Aipump"
     },
     {
      "symbol": "Flokimas",
@@ -98,23 +103,18 @@
    ]
   },
   {
-   "name": "BTC概念抢跑轮动",
-   "desc": "SATINU、Bitcoiner、SATOSHI等比特币叙事Meme在Solana与ETH同步抢跑，资金押注减半后概念扩散。",
+   "name": "ETH老盘叙事点火",
+   "desc": "Bitcoiner、NIO 在以太坊上放量试探，老链新盘借比特币与车企叙事吸引资金回流。",
    "tokens": [
-    {
-     "symbol": "SATINU",
-     "chain": "sol",
-     "ca": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump"
-    },
     {
      "symbol": "Bitcoiner",
      "chain": "bsc",
      "ca": "0x754c34166adcbe77686ce744b5884252c3e35d3a"
     },
     {
-     "symbol": "SATOSHI",
-     "chain": "sol",
-     "ca": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"
+     "symbol": "NIO",
+     "chain": "bsc",
+     "ca": "0x3dfd2a5dc611ba33b0f9ef2465d9eec4f86f74f1"
     }
    ]
   }
