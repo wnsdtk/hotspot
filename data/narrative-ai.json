@@ -1,31 +1,10 @@
 {
- "updated_at": "2026-12-08T20:29:40.962+08:00",
+ "updated_at": "2026-12-09T00:01:31.051+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘闪电接力",
-   "desc": "URANUS、Monkeypox、KITTLE 上线即爆量，资金在分钟级新盘间高速轮动抢跑，Solana 发射台热度持续点火。",
-   "tokens": [
-    {
-     "symbol": "URANUS",
-     "chain": "sol",
-     "ca": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF"
-    },
-    {
-     "symbol": "Monkeypox",
-     "chain": "sol",
-     "ca": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS"
-    },
-    {
-     "symbol": "KITTLE",
-     "chain": "sol",
-     "ca": "G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb"
-    }
-   ]
-  },
-  {
-   "name": "正义叙事集体狂欢",
-   "desc": "ALM 双链齐发领跑，Poppy、小黑等为弱者发声类叙事扎堆涌现，情绪驱动资金快速聚集。",
+   "name": "亚裔平权叙事爆发",
+   "desc": "ALM与TAAF双盘接力，亚裔平权概念在BSC集中点火，资金从ALM向TAAF轮动，情绪盘快速涌入。",
    "tokens": [
     {
      "symbol": "ALM",
@@ -33,41 +12,57 @@
      "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
     },
     {
-     "symbol": "Poppy",
-     "chain": "sol",
-     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
-    },
-    {
-     "symbol": "小黑",
+     "symbol": "TAAF",
      "chain": "bsc",
-     "ca": "0x32d9ebd6ed6d3ff0b061fdf33c26e1e8d09e7777"
+     "ca": "0x9aade463cad4581fafcf887eb792b6d8a6587777"
     }
    ]
   },
   {
-   "name": "中文土狗强势登陆",
-   "desc": "鲸来人生、无所吊谓、喵喵等中文盘集体放量，BSC 社区情绪回暖，短线资金抱团抢筹。",
+   "name": "Solana土狗集体狂欢",
+   "desc": "Shitcoin上线2小时量能直冲8642K，KIT、快速致富同步抢跑，Solana新盘资金高频轮动接力。",
    "tokens": [
     {
-     "symbol": "鲸来人生",
-     "chain": "bsc",
-     "ca": "0xcbe1d071ac706644bd5982bf5237686d16c27777"
+     "symbol": "Shitcoin",
+     "chain": "sol",
+     "ca": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump"
     },
     {
-     "symbol": "无所吊谓",
+     "symbol": "KIT",
      "chain": "bsc",
-     "ca": "0xa84605c92845e40e1e6ba470e89ab5f5e9f67777"
+     "ca": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777"
     },
     {
-     "symbol": "喵喵",
+     "symbol": "快速致富",
      "chain": "bsc",
-     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
+     "ca": "0x96fa1c8ffc69cf05dddac9124d9deab336e47777"
     }
    ]
   },
   {
-   "name": "中本聪系叙事爆发",
-   "desc": "SATINU 领涨，SATOSHI 跟随接力，中本聪概念再被资金点燃，Solana 上形成板块联动。",
+   "name": "量子概念强势登陆",
+   "desc": "Quant与PQM、QMSPAD多链共振，后量子叙事从Solana蔓延至Robinhood，资金抢跑量子安全赛道。",
+   "tokens": [
+    {
+     "symbol": "Quant",
+     "chain": "sol",
+     "ca": "5WYzAzZmAvoiCGksnspDcYKWDtKZYdw2yj1ERCukrMux"
+    },
+    {
+     "symbol": "PQM",
+     "chain": "sol",
+     "ca": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c"
+    },
+    {
+     "symbol": "QMSPAD",
+     "chain": "rb",
+     "ca": "0x9dde2bdaa732f715f6678b16917c93f3ead57020"
+    }
+   ]
+  },
+  {
+   "name": "中本聪系接力点火",
+   "desc": "SATINU、SATOSHIT、SIRIUS围绕中本聪与比特币猫叙事接力，老盘新盘交替点火，资金反复扫货。",
    "tokens": [
     {
      "symbol": "SATINU",
@@ -75,46 +70,51 @@
      "ca": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump"
     },
     {
-     "symbol": "SATOSHI",
+     "symbol": "SATOSHIT",
      "chain": "sol",
-     "ca": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"
+     "ca": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump"
+    },
+    {
+     "symbol": "SIRIUS",
+     "chain": "rb",
+     "ca": "0x354534ca672904ea1eb40dfe085c84e52ef47330"
     }
    ]
   },
   {
-   "name": "动物萌宠轮动席卷",
-   "desc": "Pikku、Penguin、Flokimas 等萌宠盘轮番异动，Santa 系与企鹅系接力，散户资金持续扩散。",
+   "name": "动物正义运动席卷",
+   "desc": "Poppy与KITTLE以动物正义为旗帜席卷Solana，伤心青蛙同步在BSC点火，情绪盘抱团接力。",
    "tokens": [
     {
-     "symbol": "Pikku",
+     "symbol": "Poppy",
      "chain": "sol",
-     "ca": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump"
+     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
     },
     {
-     "symbol": "Penguin",
+     "symbol": "KITTLE",
      "chain": "sol",
-     "ca": "FX8E29aaUNuY6yvHLEtAvR2DhzfY7RGZhqmpE8Aipump"
+     "ca": "G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb"
     },
     {
-     "symbol": "Flokimas",
-     "chain": "sol",
-     "ca": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump"
+     "symbol": "伤心青蛙",
+     "chain": "bsc",
+     "ca": "0x67f3d4460dde21304a6c06d4f7bb7c2ed00b7777"
     }
    ]
   },
   {
-   "name": "ETH老盘叙事点火",
-   "desc": "Bitcoiner、NIO 在以太坊上放量试探，老链新盘借比特币与车企叙事吸引资金回流。",
+   "name": "退休金融梗抢跑",
+   "desc": "401k与NEURALESE上线半小时即爆量，退休金与神经叙事在Solana抢跑，短线资金高频博弈。",
    "tokens": [
     {
-     "symbol": "Bitcoiner",
-     "chain": "bsc",
-     "ca": "0x754c34166adcbe77686ce744b5884252c3e35d3a"
+     "symbol": "401k",
+     "chain": "sol",
+     "ca": "8Ee3wD9Pht1TMQHofHkkgjF1vNpdZ51N3qYxhuD9DHM9"
     },
     {
-     "symbol": "NIO",
-     "chain": "bsc",
-     "ca": "0x3dfd2a5dc611ba33b0f9ef2465d9eec4f86f74f1"
+     "symbol": "NEURALESE",
+     "chain": "sol",
+     "ca": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK"
     }
    ]
   }
