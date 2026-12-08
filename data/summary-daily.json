@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:02:47.426788+08:00",
+  "generated_at": "2026-12-08T22:02:47.762117+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,26 +50,64 @@
           "hits": 2
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#$ALM 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$平安幸福 同名代币",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$ALM",
+          "chain": "bsc",
+          "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
+          "hits": 8
+        },
+        {
+          "symbol": "$Samantha",
+          "chain": "sol",
+          "ca": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump",
+          "hits": 1
+        },
+        {
+          "symbol": "$CATE",
+          "chain": "bsc",
+          "ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777",
+          "hits": 1
+        }
+      ]
     }
   },
   "tags": [
     {
       "text": "#动物Meme持续发酵",
-      "coin_symbol": "$Samantha",
-      "coin_ca": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump",
+      "coin_symbol": "$SPACEDOG",
+      "coin_ca": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
       "coin_chain": "sol"
-    },
-    {
-      "text": "#BSC链新币最密集",
-      "coin_symbol": "$CATE",
-      "coin_ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777",
-      "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$(.)(.)",
-      "coin_ca": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump",
-      "coin_chain": "sol"
+      "coin_symbol": "$点将令",
+      "coin_ca": "0xb4f083ef59d38634614fbcd3e4907e661d47ffff",
+      "coin_chain": "bsc"
     }
   ],
   "history": {
@@ -77,21 +115,15 @@
       "tags": [
         {
           "text": "#动物Meme持续发酵",
-          "coin_symbol": "$Samantha",
-          "coin_ca": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump",
+          "coin_symbol": "$SPACEDOG",
+          "coin_ca": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump",
           "coin_chain": "sol"
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "coin_symbol": "$CATE",
-          "coin_ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777",
-          "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$(.)(.)",
-          "coin_ca": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump",
-          "coin_chain": "sol"
+          "coin_symbol": "$点将令",
+          "coin_ca": "0xb4f083ef59d38634614fbcd3e4907e661d47ffff",
+          "coin_chain": "bsc"
         }
       ],
       "morning": [
@@ -120,7 +152,28 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 9
+        },
+        {
+          "text": "#$ALM 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 2
+        },
+        {
+          "text": "#$平安幸福 同名代币",
+          "hits": 1
+        }
+      ]
     }
   }
 }
