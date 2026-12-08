@@ -1,68 +1,89 @@
 {
- "updated_at": "2026-12-08T12:53:40.434+08:00",
+ "updated_at": "2026-12-08T20:03:50.351+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新狗强势登陆",
-   "desc": "GRINDOOR开盘半小时冲上2.2M量，Animates、JIM紧随，热钱在Solana新盘间快速轮动抢跑。",
+   "name": "URANUS强势登陆",
+   "desc": "Solana新盘URANUS上线1小时冲量近600万，带动yoshi、Monkeypox等超新盘跟风，短线资金抢跑链上土狗。",
    "tokens": [
     {
-     "symbol": "GRINDOOR",
+     "symbol": "URANUS",
      "chain": "sol",
-     "ca": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump"
+     "ca": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF"
     },
     {
-     "symbol": "Animates",
+     "symbol": "yoshi",
      "chain": "sol",
-     "ca": "6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump"
+     "ca": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump"
     },
     {
-     "symbol": "JIM",
+     "symbol": "Monkeypox",
      "chain": "sol",
-     "ca": "JCqu3iEgJmpyFuTg8pkWVK5HJe3RK9rrEgAgTNK2pump"
+     "ca": "CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS"
     }
    ]
   },
   {
-   "name": "量化叙事突然点火",
-   "desc": "The Quant以Levent符号上线1小时吸金5.3M，量化概念被资金当作新故事点火，跟风盘涌入。",
+   "name": "正义叙事集体狂欢",
+   "desc": "为Arturo、Poppy、小黑伸张正义类Meme扎堆上线，情绪盘接力，Solana与BSC资金同步涌入。",
    "tokens": [
     {
-     "symbol": "Levent",
+     "symbol": "ARTURO",
      "chain": "sol",
-     "ca": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP"
+     "ca": "261zaRS2v1vzSuXRHiTuo6XQrTvybQCWmfLZZmGNjxb1"
     },
     {
-     "symbol": "TERELAC",
+     "symbol": "Poppy",
      "chain": "sol",
-     "ca": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump"
+     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
+    },
+    {
+     "symbol": "小黑",
+     "chain": "bsc",
+     "ca": "0x32d9ebd6ed6d3ff0b061fdf33c26e1e8d09e7777"
     }
    ]
   },
   {
-   "name": "BSC中文犬集体狂欢",
-   "desc": "黑犬默、喵喵、哈基仙人扎堆上量，中文土狗情绪回暖，短线资金在BSC中文盘间接力。",
+   "name": "亚洲生命叙事爆发",
+   "desc": "ALM在BSC与Solana双链开花，BSC端2天量超300万，Solana端跟涨，亚洲主题Meme轮动。",
    "tokens": [
     {
-     "symbol": "默",
+     "symbol": "ALM",
      "chain": "bsc",
-     "ca": "0x7b2e6d5e4cbe8660bb180c2ee43a916f73087777"
+     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
     },
     {
-     "symbol": "喵喵",
+     "symbol": "ALM",
      "chain": "bsc",
-     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
-    },
-    {
-     "symbol": "哈基仙人",
-     "chain": "bsc",
-     "ca": "0xe469fbad03e211e04a81d9a856e6bf72440e7777"
+     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
     }
    ]
   },
   {
-   "name": "圣诞Meme提前抢跑",
-   "desc": "SANTAHAT与Flokimas借圣诞题材提前布局，节日叙事被资金抢跑，Solana节日盘小幅放量。",
+   "name": "中文土狗席卷BSC",
+   "desc": "鲸来人生、无所吊谓、屎壳郎2027等中文盘密集上线，BSC短时成交量快速放大，土狗集体狂欢。",
+   "tokens": [
+    {
+     "symbol": "鲸来人生",
+     "chain": "bsc",
+     "ca": "0xcbe1d071ac706644bd5982bf5237686d16c27777"
+    },
+    {
+     "symbol": "无所吊谓",
+     "chain": "bsc",
+     "ca": "0xa84605c92845e40e1e6ba470e89ab5f5e9f67777"
+    },
+    {
+     "symbol": "屎壳郎 2027",
+     "chain": "bsc",
+     "ca": "0x63a473ad8dd371fac0e2f8f3f3743464e2817777"
+    }
+   ]
+  },
+  {
+   "name": "圣诞老人接力点火",
+   "desc": "SANTAHAT、Flokimas延续圣诞Meme热度，Solana链上资金接力炒作节日概念，短线轮动明显。",
    "tokens": [
     {
      "symbol": "SANTAHAT",
@@ -77,39 +98,23 @@
    ]
   },
   {
-   "name": "以太老盘叙事接力",
-   "desc": "AMC、SEPE、Bitcoiner在以太侧持续放量，老牌叙事盘接力吸金，资金从Solana回流ETH。",
+   "name": "BTC概念抢跑轮动",
+   "desc": "SATINU、Bitcoiner、SATOSHI等比特币叙事Meme在Solana与ETH同步抢跑，资金押注减半后概念扩散。",
    "tokens": [
     {
-     "symbol": "AMC",
-     "chain": "bsc",
-     "ca": "0xe474ba2162830566c3016ffc622988f8d8911235"
-    },
-    {
-     "symbol": "SEPE",
-     "chain": "bsc",
-     "ca": "0x13aa4e54c4dfe1f4040d9037645ed5920d863b95"
+     "symbol": "SATINU",
+     "chain": "sol",
+     "ca": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump"
     },
     {
      "symbol": "Bitcoiner",
      "chain": "bsc",
      "ca": "0x754c34166adcbe77686ce744b5884252c3e35d3a"
-    }
-   ]
-  },
-  {
-   "name": "正义叙事席卷链上",
-   "desc": "Justice For Poppy以741K量领跑情绪盘，ALM同挂社会议题标签，正义类Meme被资金集体追捧。",
-   "tokens": [
-    {
-     "symbol": "Poppy",
-     "chain": "sol",
-     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
     },
     {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
+     "symbol": "SATOSHI",
+     "chain": "sol",
+     "ca": "D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH"
     }
    ]
   }
