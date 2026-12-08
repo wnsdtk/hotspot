@@ -1,95 +1,125 @@
 {
- "updated_at": "2026-12-08T00:00:06.889+08:00",
+ "updated_at": "2026-12-08T12:02:12.234+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "SI巨鲸强势登陆",
-   "desc": "BSC上SI单日吸金4750万美元，压倒性领跑全场，资金集中度极高，成为今日链上最大磁极。",
+   "name": "Solana新盘强势登陆",
+   "desc": "Solana 新发币种集中爆发，TITS 上线29分钟即冲到6135K量，MEME、DOGUE、NORMAL 紧随其后，短线资金在超新盘间快速轮动抢筹。",
    "tokens": [
     {
-     "symbol": "SI",
-     "chain": "bsc",
-     "ca": "0x7ce4fa3ea4a79cc88d400f1e0568e79ce1cce900"
+     "symbol": "TITS",
+     "chain": "",
+     "ca": ""
+    },
+    {
+     "symbol": "MEME",
+     "chain": "sol",
+     "ca": "6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump"
+    },
+    {
+     "symbol": "DOGUE",
+     "chain": "",
+     "ca": ""
     }
    ]
   },
   {
-   "name": "Poppy正义叙事爆发",
-   "desc": "Solana与BSC双链同步上线Justice For Poppy，44分钟冲上2744万量，跨链抢跑情绪点燃。",
+   "name": "喵喵家族接力点火",
+   "desc": "喵喵主题跨链接力，BSC 喵喵9小时2357K领跑，Solana MIAOMIAO 同名跟涨，CATE 猫概念48分钟进场，资金沿猫系叙事扩散。",
    "tokens": [
     {
-     "symbol": "POPPY",
+     "symbol": "喵喵",
+     "chain": "bsc",
+     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
+    },
+    {
+     "symbol": "MIAOMIAO",
      "chain": "sol",
-     "ca": "AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v"
+     "ca": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw"
+    },
+    {
+     "symbol": "CATE",
+     "chain": "bsc",
+     "ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777"
     }
    ]
   },
   {
-   "name": "日系萌宠接力狂欢",
-   "desc": "Gemma-Chan与Baby Lou等日系萌系Meme快速接力，短线资金在Solana新盘间高频轮动。",
+   "name": "土狗动物园集体狂欢",
+   "desc": "BSC 土狗系动物叙事集体躁动，屎壳郎4小时1785K、哈基仙人964K、虾猫176K 同步放量，散户资金在低市值动物盘间高频切换。",
    "tokens": [
     {
-     "symbol": "GEMMA",
-     "chain": "sol",
-     "ca": "GCSQfNM7KCGNEjXphpzwniAKjZcYNCJvw6QBZB6qpump"
+     "symbol": "屎壳郎",
+     "chain": "bsc",
+     "ca": "0x792a8226cfba102a5262fc4c5f31b1aa47fe7777"
     },
     {
-     "symbol": "LOU",
-     "chain": "sol",
-     "ca": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump"
+     "symbol": "哈基仙人",
+     "chain": "bsc",
+     "ca": "0xe469fbad03e211e04a81d9a856e6bf72440e7777"
+    },
+    {
+     "symbol": "虾猫",
+     "chain": "bsc",
+     "ca": "0xf562689620d6aa2395676801ff6de0c5df7b7777"
     }
    ]
   },
   {
-   "name": "跨链土狗集体狂欢",
-   "desc": "Basalt、Pseudonymous、Xiaobai等新盘密集上线，Solana土狗板块成交量集体放大。",
+   "name": "正义叙事席卷Solana",
+   "desc": "以 Poppy 为核心的正义/纪念叙事发酵，12小时1121K 带动 Santa Hat、Floki Santa 等节日变体跟风，情绪盘接力推高成交量。",
    "tokens": [
     {
-     "symbol": "BASALT",
+     "symbol": "Poppy",
      "chain": "sol",
-     "ca": "9AVbjg34nf2h9Kwt56Hr1qBzL6pnAgDZYtgewZ84MsRv"
+     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
     },
     {
-     "symbol": "Pseudonymous",
+     "symbol": "SANTAHAT",
      "chain": "sol",
-     "ca": "9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump"
+     "ca": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru"
     },
     {
-     "symbol": "Xiaobai",
+     "symbol": "Flokimas",
      "chain": "sol",
-     "ca": "8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF"
+     "ca": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump"
     }
    ]
   },
   {
-   "name": "量子概念点火BSC",
-   "desc": "BSC Quantum Bull与Grok University借量子与AI叙事点火，小额资金试探性涌入新概念盘。",
+   "name": "以太老盘叙事爆发",
+   "desc": "以太坊侧老币种重新点火，SEPE、AMC 均上线约25小时仍维持千万级量，Bitcoiner 双链同名共振，资金在 ETH 复古盘间轮动。",
    "tokens": [
     {
-     "symbol": "qbull",
+     "symbol": "SEPE",
      "chain": "bsc",
-     "ca": "0x2a51749808177a740655733138ecef12744b7777"
+     "ca": "0x13aa4e54c4dfe1f4040d9037645ed5920d863b95"
     },
     {
-     "symbol": "GU",
+     "symbol": "AMC",
      "chain": "bsc",
-     "ca": "0xc8aca1d26288e931c5f9fc4b417db2126b0a7777"
+     "ca": "0xe474ba2162830566c3016ffc622988f8d8911235"
+    },
+    {
+     "symbol": "Bitcoiner",
+     "chain": "bsc",
+     "ca": "0x754c34166adcbe77686ce744b5884252c3e35d3a"
     }
    ]
   },
   {
-   "name": "抽卡Meme轮动接力",
-   "desc": "4Gacha与7GACHA同日上线BSC，抽卡玩法叙事接力，资金在同类玩法间快速轮动。",
+   "name": "量子概念抢跑BSC",
+   "desc": "量子叙事在 BSC 抢跑，量子雪球1小时539K 领涨，以太 QTH 同步试水，资金押注量子+合约概念的新一轮炒作。",
    "tokens": [
     {
-     "symbol": "4GACHA",
+     "symbol": "量子雪球",
      "chain": "bsc",
-     "ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff"
+     "ca": "0x16dd5499de917b88cd861630ce1ba8a0148b7777"
     },
     {
-     "symbol": "7GACHA",
+     "symbol": "QTH",
      "chain": "bsc",
-     "ca": "0x3b0b97573cf1c2bf6300e3b86c4d2db7b2357777"
+     "ca": "0xD1845A294F6a2F702cA3d1778c76FC4254EE9F51"
     }
    ]
   }
