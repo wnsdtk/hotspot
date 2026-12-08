@@ -1,31 +1,31 @@
 {
- "updated_at": "2026-12-08T12:02:12.234+08:00",
+ "updated_at": "2026-12-08T12:28:02.715+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘强势登陆",
-   "desc": "Solana 新发币种集中爆发，TITS 上线29分钟即冲到6135K量，MEME、DOGUE、NORMAL 紧随其后，短线资金在超新盘间快速轮动抢筹。",
+   "name": "Solana新盘闪电抢跑",
+   "desc": "上线不到1小时的新盘被资金闪电扫货，TITS、Levent、NORMAL三盘分钟级放量，抢跑情绪极浓。",
    "tokens": [
     {
-     "symbol": "TITS",
-     "chain": "",
-     "ca": ""
-    },
-    {
-     "symbol": "MEME",
+     "symbol": "(.)(.)",
      "chain": "sol",
-     "ca": "6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump"
+     "ca": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump"
     },
     {
-     "symbol": "DOGUE",
-     "chain": "",
-     "ca": ""
+     "symbol": "Levent",
+     "chain": "sol",
+     "ca": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP"
+    },
+    {
+     "symbol": "NORMAL",
+     "chain": "sol",
+     "ca": "9zBU4GGk6rWqYihpGWXv388mmQrFEMjZVZkzhpTxpump"
     }
    ]
   },
   {
-   "name": "喵喵家族接力点火",
-   "desc": "喵喵主题跨链接力，BSC 喵喵9小时2357K领跑，Solana MIAOMIAO 同名跟涨，CATE 猫概念48分钟进场，资金沿猫系叙事扩散。",
+   "name": "喵星Meme集体狂欢",
+   "desc": "BSC与Solana双链喵系Meme同步点火，喵喵9小时吸金2564K，MIAOMIAO跟风接力，猫叙事全面开花。",
    "tokens": [
     {
      "symbol": "喵喵",
@@ -38,42 +38,16 @@
      "ca": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw"
     },
     {
-     "symbol": "CATE",
-     "chain": "bsc",
-     "ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777"
-    }
-   ]
-  },
-  {
-   "name": "土狗动物园集体狂欢",
-   "desc": "BSC 土狗系动物叙事集体躁动，屎壳郎4小时1785K、哈基仙人964K、虾猫176K 同步放量，散户资金在低市值动物盘间高频切换。",
-   "tokens": [
-    {
-     "symbol": "屎壳郎",
-     "chain": "bsc",
-     "ca": "0x792a8226cfba102a5262fc4c5f31b1aa47fe7777"
-    },
-    {
-     "symbol": "哈基仙人",
-     "chain": "bsc",
-     "ca": "0xe469fbad03e211e04a81d9a856e6bf72440e7777"
-    },
-    {
-     "symbol": "虾猫",
-     "chain": "bsc",
-     "ca": "0xf562689620d6aa2395676801ff6de0c5df7b7777"
-    }
-   ]
-  },
-  {
-   "name": "正义叙事席卷Solana",
-   "desc": "以 Poppy 为核心的正义/纪念叙事发酵，12小时1121K 带动 Santa Hat、Floki Santa 等节日变体跟风，情绪盘接力推高成交量。",
-   "tokens": [
-    {
-     "symbol": "Poppy",
+     "symbol": "JIM",
      "chain": "sol",
-     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
-    },
+     "ca": "JCqu3iEgJmpyFuTg8pkWVK5HJe3RK9rrEgAgTNK2pump"
+    }
+   ]
+  },
+  {
+   "name": "圣诞帽叙事强势登陆",
+   "desc": "Santa主题盘扎堆上线，SANTAHAT与Flokimas接力造势，节日Meme资金轮动明显。",
+   "tokens": [
     {
      "symbol": "SANTAHAT",
      "chain": "sol",
@@ -83,33 +57,59 @@
      "symbol": "Flokimas",
      "chain": "sol",
      "ca": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump"
+    },
+    {
+     "symbol": "GRINDOOR",
+     "chain": "sol",
+     "ca": "14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump"
     }
    ]
   },
   {
-   "name": "以太老盘叙事爆发",
-   "desc": "以太坊侧老币种重新点火，SEPE、AMC 均上线约25小时仍维持千万级量，Bitcoiner 双链同名共振，资金在 ETH 复古盘间轮动。",
+   "name": "正义动物叙事爆发",
+   "desc": "以动物维权为名的Meme集中点火，Poppy与ballhog资金快进快出，情绪盘特征鲜明。",
    "tokens": [
     {
-     "symbol": "SEPE",
-     "chain": "bsc",
-     "ca": "0x13aa4e54c4dfe1f4040d9037645ed5920d863b95"
+     "symbol": "Poppy",
+     "chain": "sol",
+     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
     },
     {
-     "symbol": "AMC",
-     "chain": "bsc",
-     "ca": "0xe474ba2162830566c3016ffc622988f8d8911235"
+     "symbol": "ballhog",
+     "chain": "sol",
+     "ca": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump"
     },
     {
-     "symbol": "Bitcoiner",
-     "chain": "bsc",
-     "ca": "0x754c34166adcbe77686ce744b5884252c3e35d3a"
+     "symbol": "BitJesus",
+     "chain": "sol",
+     "ca": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump"
     }
    ]
   },
   {
-   "name": "量子概念抢跑BSC",
-   "desc": "量子叙事在 BSC 抢跑，量子雪球1小时539K 领涨，以太 QTH 同步试水，资金押注量子+合约概念的新一轮炒作。",
+   "name": "BSC中文土狗接力",
+   "desc": "中文盘在BSC链上接力轮动，哈基仙人、茎鱼、默先后放量，土狗资金抱团取暖。",
+   "tokens": [
+    {
+     "symbol": "哈基仙人",
+     "chain": "bsc",
+     "ca": "0xe469fbad03e211e04a81d9a856e6bf72440e7777"
+    },
+    {
+     "symbol": "茎鱼",
+     "chain": "bsc",
+     "ca": "0x04828e8a325d1672a151b31f6de00ae9556d7777"
+    },
+    {
+     "symbol": "默",
+     "chain": "bsc",
+     "ca": "0x7b2e6d5e4cbe8660bb180c2ee43a916f73087777"
+    }
+   ]
+  },
+  {
+   "name": "量子概念叙事点火",
+   "desc": "量子主题多链同步试盘，量子雪球与QTH、Levent形成概念联动，资金小额试探后加速。",
    "tokens": [
     {
      "symbol": "量子雪球",
@@ -120,6 +120,11 @@
      "symbol": "QTH",
      "chain": "bsc",
      "ca": "0xD1845A294F6a2F702cA3d1778c76FC4254EE9F51"
+    },
+    {
+     "symbol": "Levent",
+     "chain": "sol",
+     "ca": "42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP"
     }
    ]
   }
