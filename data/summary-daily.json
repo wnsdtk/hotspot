@@ -1,96 +1,52 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T22:01:56.036282+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:02:47.426788+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
       "themes": [
         {
           "text": "#新币发行加速",
-          "hits": 12
+          "hits": 11
         },
         {
-          "text": "#$Nasduck 同名代币",
+          "text": "#$Poppy 同名代币",
           "hits": 2
+        },
+        {
+          "text": "#$sat 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$myCoin 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$MIAOMIAO 同名代币",
+          "hits": 1
         },
         {
           "text": "#动物Meme持续发酵",
-          "hits": 2
-        },
-        {
-          "text": "#$SEPE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$Hare 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#BSC链新币最密集",
           "hits": 1
         }
       ],
       "coins": [
         {
-          "symbol": "$Nasduck",
+          "symbol": "$Poppy",
           "chain": "sol",
-          "ca": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump",
+          "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
           "hits": 3
         },
         {
-          "symbol": "$LAURA",
+          "symbol": "$SANTAHAT",
           "chain": "sol",
-          "ca": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
+          "ca": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
           "hits": 3
         },
         {
-          "symbol": "$BITCOINER",
+          "symbol": "$MIAOMIAO",
           "chain": "sol",
-          "ca": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
-          "hits": 3
-        }
-      ]
-    },
-    "evening": {
-      "themes": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 8
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 2
-        },
-        {
-          "text": "#$DOGETTE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$Ollie 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$面面",
-          "chain": "bsc",
-          "ca": "0x0e3fde24702516925ae65253747095b3cf267777",
-          "hits": 5
-        },
-        {
-          "symbol": "$SAT",
-          "chain": "sol",
-          "ca": "8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump",
-          "hits": 3
-        },
-        {
-          "symbol": "$龙井",
-          "chain": "bsc",
-          "ca": "0x16d2577987bc16e06ac9c56566393a5ffb557777",
+          "ca": "BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw",
           "hits": 2
         }
       ]
@@ -99,93 +55,72 @@
   "tags": [
     {
       "text": "#动物Meme持续发酵",
-      "coin_symbol": "$面面",
-      "coin_ca": "0x0e3fde24702516925ae65253747095b3cf267777",
-      "coin_chain": "bsc"
+      "coin_symbol": "$Samantha",
+      "coin_ca": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump",
+      "coin_chain": "sol"
     },
     {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$4GACHA",
-      "coin_ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff",
+      "coin_symbol": "$CATE",
+      "coin_ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$4GACHA",
-      "coin_ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff",
-      "coin_chain": "bsc"
+      "coin_symbol": "$(.)(.)",
+      "coin_ca": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump",
+      "coin_chain": "sol"
     }
   ],
   "history": {
-    "2026-12-07": {
+    "2026-12-08": {
       "tags": [
         {
           "text": "#动物Meme持续发酵",
-          "coin_symbol": "$面面",
-          "coin_ca": "0x0e3fde24702516925ae65253747095b3cf267777",
-          "coin_chain": "bsc"
+          "coin_symbol": "$Samantha",
+          "coin_ca": "BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump",
+          "coin_chain": "sol"
         },
         {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$4GACHA",
-          "coin_ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff",
+          "coin_symbol": "$CATE",
+          "coin_ca": "0xb7c59f1fc793626124b0749d1afc839b401d7777",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$4GACHA",
-          "coin_ca": "0x274d884deb465da1edc0f9fa6fa01cebeda6ffff",
-          "coin_chain": "bsc"
+          "coin_symbol": "$(.)(.)",
+          "coin_ca": "F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump",
+          "coin_chain": "sol"
         }
       ],
       "morning": [
         {
           "text": "#新币发行加速",
-          "hits": 12
+          "hits": 11
         },
         {
-          "text": "#$Nasduck 同名代币",
+          "text": "#$Poppy 同名代币",
           "hits": 2
+        },
+        {
+          "text": "#$sat 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$myCoin 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$MIAOMIAO 同名代币",
+          "hits": 1
         },
         {
           "text": "#动物Meme持续发酵",
-          "hits": 2
-        },
-        {
-          "text": "#$SEPE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$Hare 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#BSC链新币最密集",
           "hits": 1
         }
       ],
-      "evening": [
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 8
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 2
-        },
-        {
-          "text": "#$DOGETTE 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$Ollie 同名代币",
-          "hits": 1
-        }
-      ]
+      "evening": []
     }
   }
 }
