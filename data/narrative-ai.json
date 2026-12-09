@@ -1,10 +1,31 @@
 {
- "updated_at": "2026-12-09T12:02:07.864+08:00",
+ "updated_at": "2026-12-09T12:28:29.125+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "JACKY叙事强势登陆",
-   "desc": "BSC上We Are All Jacky三版同名盘同步开盘，JACKY五十分钟吸金近600万美元，WAJ、WAJAK跟风接力，资金正围绕同一叙事快速轮动。",
+   "name": "中本聪叙事引爆",
+   "desc": "SATOSHI两小时吸金530万登顶，Billy紧随其后，Solana链上围绕中本聪身份猜想与神秘文件展开抢筹，资金极速轮动。",
+   "tokens": [
+    {
+     "symbol": "SATOSHI",
+     "chain": "sol",
+     "ca": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm"
+    },
+    {
+     "symbol": "Billy",
+     "chain": "sol",
+     "ca": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump"
+    },
+    {
+     "symbol": "RUMORS",
+     "chain": "sol",
+     "ca": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
+    }
+   ]
+  },
+  {
+   "name": "Jacky军团强势登陆",
+   "desc": "BSC上JACKY一小时冲到448万，WAJ、梁杰才同题材接力，We Are All Jacky口号带动中文社区集体涌入。",
    "tokens": [
     {
      "symbol": "JACKY",
@@ -17,78 +38,36 @@
      "ca": "0x180f2d19914fd8fb22e124e2658634d102ad7777"
     },
     {
-     "symbol": "WAJAK",
+     "symbol": "梁杰才",
      "chain": "bsc",
-     "ca": "0x51fd0ff418265216444e9223277d144f82d37777"
+     "ca": "0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE"
     }
    ]
   },
   {
-   "name": "母鸡meme集体狂欢",
-   "desc": "BSC母鸡一小时成交量突破550万美元，配合喵喵等中文盘轮动，土狗情绪被重新点燃，短线资金抢跑新开盘。",
+   "name": "中文土狗集体狂欢",
+   "desc": "我们都是梁杰财、母鸡、仰天吐舌密集上线，BSC中文盘半小时级发车，短线资金快进快出博弈情绪。",
    "tokens": [
+    {
+     "symbol": "我们都是梁杰财",
+     "chain": "bsc",
+     "ca": "0x78d388d12c02c9eabdf5679564032b685ec37777"
+    },
     {
      "symbol": "母鸡",
      "chain": "bsc",
      "ca": "0x532f8139d09113ef13f32d2f1947888c238c7777"
     },
     {
-     "symbol": "喵喵",
+     "symbol": "仰天吐舌",
      "chain": "bsc",
-     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
-    },
-    {
-     "symbol": "我们都是梁杰财",
-     "chain": "bsc",
-     "ca": "0x78d388d12c02c9eabdf5679564032b685ec37777"
+     "ca": "0x6e866f27536b12905cb4a7d1cc71fd4532ec7777"
     }
    ]
   },
   {
-   "name": "Solana新盘抢跑潮",
-   "desc": "topblast、Billy、MAME半小时内密集上线，合计成交量超800万美元，资金在极短窗口内快速切换，抢跑新币成今日主旋律。",
-   "tokens": [
-    {
-     "symbol": "topblast",
-     "chain": "sol",
-     "ca": "5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump"
-    },
-    {
-     "symbol": "Billy",
-     "chain": "sol",
-     "ca": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump"
-    },
-    {
-     "symbol": "MAME",
-     "chain": "sol",
-     "ca": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4"
-    }
-   ]
-  },
-  {
-   "name": "RUMORS传闻点火",
-   "desc": "Hearing Rumors六小时成交3240万美元领跑Solana，传闻型meme带动NERUON、MAXX等AI叙事跟涨，资金沿话题链扩散。",
-   "tokens": [
-    {
-     "symbol": "RUMORS",
-     "chain": "sol",
-     "ca": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
-    },
-    {
-     "symbol": "NERUON",
-     "chain": "sol",
-     "ca": "3E3mvb6eCgJHuQSp6iZJ1nejivQJDr3cU7QhSmtG9VPa"
-    },
-    {
-     "symbol": "MAXX",
-     "chain": "sol",
-     "ca": "GZvd6jMBvatTv3hadFZwxkvwQqoZK2W8taB9ifke65rm"
-    }
-   ]
-  },
-  {
-   "name": "Clownflare双链接力",
-   "desc": "Clownflare在Solana与BSC同步上线，两边合计成交超260万美元，小丑叙事跨链接力，成为今日跨链meme样板。",
+   "name": "Clownflare双链点火",
+   "desc": "Solana与BSC同步上线Clownflare，两链合计近260万量，跨链同名盘互相导流，小丑叙事开始发酵。",
    "tokens": [
     {
      "symbol": "Clownflare",
@@ -96,26 +75,32 @@
      "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
     },
     {
-     "symbol": "Schitköyn",
+     "symbol": "Clownflare",
      "chain": "sol",
-     "ca": "8i5c4Bch4hoQWJ8rTyJ9CzdkQ8Q5h9819W6gKKQ3JmNw"
-    },
-    {
-     "symbol": "Shitcoin",
-     "chain": "sol",
-     "ca": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump"
+     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
     }
    ]
   },
   {
-   "name": "ALM正义叙事席卷",
-   "desc": "Asian Lives Matter在BSC与以太坊双链布局，BSC侧22小时成交1469万美元，正义口号类meme正被资金当作新叙事载体。",
+   "name": "ALM叙事接力轮动",
+   "desc": "Asian Lives Matter在BSC与ETH双链布局，BSC端154万领跑，以太端跟涨，政治口号类Meme资金持续轮动。",
    "tokens": [
     {
      "symbol": "ALM",
      "chain": "bsc",
      "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
     },
+    {
+     "symbol": "ALM",
+     "chain": "bsc",
+     "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
+    }
+   ]
+  },
+  {
+   "name": "以太老盘抢跑回暖",
+   "desc": "CLAUDIA、MEOWL、PQPEPE等ETH新币陆续放量，虽单币不足百万级，但多盘齐发显示以太Meme资金抢跑回补。",
+   "tokens": [
     {
      "symbol": "CLAUDIA",
      "chain": "bsc",
@@ -125,6 +110,11 @@
      "symbol": "MEOWL",
      "chain": "bsc",
      "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
+    },
+    {
+     "symbol": "PQPEPE",
+     "chain": "bsc",
+     "ca": "0xcd755eb974e0f4aa4d675e69d2ea750079ac6284"
     }
    ]
   }
