@@ -1730,7 +1730,7 @@ function sigData(d){
   return JSON.stringify(c);
 }
 var SECTIONS=[
-  {id:'sec-narr', sig:function(){return sigData(S.data.trending)+'|'+sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb);}, html:function(){return (window.__narrV2?window.__narrV2():htmlNarratives());}},
+  {id:'sec-narr', sig:function(){return sigData(S.data.trending)+'|'+sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb)+'|'+((S.data.narrAi&&S.data.narrAi.updated_at)||'');}, html:function(){return (window.__narrV2?window.__narrV2():htmlNarratives());}},
   {id:'sec-newtok', sig:function(){return sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb)+NT.chain+NT.days;}, html:htmlNewTok},
   {id:'sec-moves',   sig:function(){return sigData(S.data.bsc)+sigData(S.data.sol)+sigData(S.data.rb);}, html:htmlSmartMoves},
   {id:'sec-dy-trend',sig:function(){var d=S.data.douyin||{};return JSON.stringify(d.trending||[]).length+JSON.stringify(d.rising||[]).length+JSON.stringify((S.wb&&S.wb.data||[]).length);}, html:htmlDyTrend},
