@@ -1,120 +1,130 @@
 {
- "updated_at": "2026-12-09T00:01:31.051+08:00",
+ "updated_at": "2026-12-09T12:02:07.864+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "亚裔平权叙事爆发",
-   "desc": "ALM与TAAF双盘接力，亚裔平权概念在BSC集中点火，资金从ALM向TAAF轮动，情绪盘快速涌入。",
+   "name": "JACKY叙事强势登陆",
+   "desc": "BSC上We Are All Jacky三版同名盘同步开盘，JACKY五十分钟吸金近600万美元，WAJ、WAJAK跟风接力，资金正围绕同一叙事快速轮动。",
    "tokens": [
     {
-     "symbol": "ALM",
+     "symbol": "JACKY",
      "chain": "bsc",
-     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777"
+     "ca": "0x48c6bc89fa3eed1171be50afc883104ff7d37777"
     },
     {
-     "symbol": "TAAF",
+     "symbol": "WAJ",
      "chain": "bsc",
-     "ca": "0x9aade463cad4581fafcf887eb792b6d8a6587777"
+     "ca": "0x180f2d19914fd8fb22e124e2658634d102ad7777"
+    },
+    {
+     "symbol": "WAJAK",
+     "chain": "bsc",
+     "ca": "0x51fd0ff418265216444e9223277d144f82d37777"
     }
    ]
   },
   {
-   "name": "Solana土狗集体狂欢",
-   "desc": "Shitcoin上线2小时量能直冲8642K，KIT、快速致富同步抢跑，Solana新盘资金高频轮动接力。",
+   "name": "母鸡meme集体狂欢",
+   "desc": "BSC母鸡一小时成交量突破550万美元，配合喵喵等中文盘轮动，土狗情绪被重新点燃，短线资金抢跑新开盘。",
    "tokens": [
+    {
+     "symbol": "母鸡",
+     "chain": "bsc",
+     "ca": "0x532f8139d09113ef13f32d2f1947888c238c7777"
+    },
+    {
+     "symbol": "喵喵",
+     "chain": "bsc",
+     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
+    },
+    {
+     "symbol": "我们都是梁杰财",
+     "chain": "bsc",
+     "ca": "0x78d388d12c02c9eabdf5679564032b685ec37777"
+    }
+   ]
+  },
+  {
+   "name": "Solana新盘抢跑潮",
+   "desc": "topblast、Billy、MAME半小时内密集上线，合计成交量超800万美元，资金在极短窗口内快速切换，抢跑新币成今日主旋律。",
+   "tokens": [
+    {
+     "symbol": "topblast",
+     "chain": "sol",
+     "ca": "5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump"
+    },
+    {
+     "symbol": "Billy",
+     "chain": "sol",
+     "ca": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump"
+    },
+    {
+     "symbol": "MAME",
+     "chain": "sol",
+     "ca": "BgtYCNc1ffUjerJZYn88VWQCASizEEF2tspBitGLT1y4"
+    }
+   ]
+  },
+  {
+   "name": "RUMORS传闻点火",
+   "desc": "Hearing Rumors六小时成交3240万美元领跑Solana，传闻型meme带动NERUON、MAXX等AI叙事跟涨，资金沿话题链扩散。",
+   "tokens": [
+    {
+     "symbol": "RUMORS",
+     "chain": "sol",
+     "ca": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
+    },
+    {
+     "symbol": "NERUON",
+     "chain": "sol",
+     "ca": "3E3mvb6eCgJHuQSp6iZJ1nejivQJDr3cU7QhSmtG9VPa"
+    },
+    {
+     "symbol": "MAXX",
+     "chain": "sol",
+     "ca": "GZvd6jMBvatTv3hadFZwxkvwQqoZK2W8taB9ifke65rm"
+    }
+   ]
+  },
+  {
+   "name": "Clownflare双链接力",
+   "desc": "Clownflare在Solana与BSC同步上线，两边合计成交超260万美元，小丑叙事跨链接力，成为今日跨链meme样板。",
+   "tokens": [
+    {
+     "symbol": "Clownflare",
+     "chain": "sol",
+     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
+    },
+    {
+     "symbol": "Schitköyn",
+     "chain": "sol",
+     "ca": "8i5c4Bch4hoQWJ8rTyJ9CzdkQ8Q5h9819W6gKKQ3JmNw"
+    },
     {
      "symbol": "Shitcoin",
      "chain": "sol",
      "ca": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump"
-    },
+    }
+   ]
+  },
+  {
+   "name": "ALM正义叙事席卷",
+   "desc": "Asian Lives Matter在BSC与以太坊双链布局，BSC侧22小时成交1469万美元，正义口号类meme正被资金当作新叙事载体。",
+   "tokens": [
     {
-     "symbol": "KIT",
+     "symbol": "ALM",
      "chain": "bsc",
-     "ca": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777"
+     "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
     },
     {
-     "symbol": "快速致富",
+     "symbol": "CLAUDIA",
      "chain": "bsc",
-     "ca": "0x96fa1c8ffc69cf05dddac9124d9deab336e47777"
-    }
-   ]
-  },
-  {
-   "name": "量子概念强势登陆",
-   "desc": "Quant与PQM、QMSPAD多链共振，后量子叙事从Solana蔓延至Robinhood，资金抢跑量子安全赛道。",
-   "tokens": [
-    {
-     "symbol": "Quant",
-     "chain": "sol",
-     "ca": "5WYzAzZmAvoiCGksnspDcYKWDtKZYdw2yj1ERCukrMux"
+     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
     },
     {
-     "symbol": "PQM",
-     "chain": "sol",
-     "ca": "3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c"
-    },
-    {
-     "symbol": "QMSPAD",
-     "chain": "rb",
-     "ca": "0x9dde2bdaa732f715f6678b16917c93f3ead57020"
-    }
-   ]
-  },
-  {
-   "name": "中本聪系接力点火",
-   "desc": "SATINU、SATOSHIT、SIRIUS围绕中本聪与比特币猫叙事接力，老盘新盘交替点火，资金反复扫货。",
-   "tokens": [
-    {
-     "symbol": "SATINU",
-     "chain": "sol",
-     "ca": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump"
-    },
-    {
-     "symbol": "SATOSHIT",
-     "chain": "sol",
-     "ca": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump"
-    },
-    {
-     "symbol": "SIRIUS",
-     "chain": "rb",
-     "ca": "0x354534ca672904ea1eb40dfe085c84e52ef47330"
-    }
-   ]
-  },
-  {
-   "name": "动物正义运动席卷",
-   "desc": "Poppy与KITTLE以动物正义为旗帜席卷Solana，伤心青蛙同步在BSC点火，情绪盘抱团接力。",
-   "tokens": [
-    {
-     "symbol": "Poppy",
-     "chain": "sol",
-     "ca": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
-    },
-    {
-     "symbol": "KITTLE",
-     "chain": "sol",
-     "ca": "G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb"
-    },
-    {
-     "symbol": "伤心青蛙",
+     "symbol": "MEOWL",
      "chain": "bsc",
-     "ca": "0x67f3d4460dde21304a6c06d4f7bb7c2ed00b7777"
-    }
-   ]
-  },
-  {
-   "name": "退休金融梗抢跑",
-   "desc": "401k与NEURALESE上线半小时即爆量，退休金与神经叙事在Solana抢跑，短线资金高频博弈。",
-   "tokens": [
-    {
-     "symbol": "401k",
-     "chain": "sol",
-     "ca": "8Ee3wD9Pht1TMQHofHkkgjF1vNpdZ51N3qYxhuD9DHM9"
-    },
-    {
-     "symbol": "NEURALESE",
-     "chain": "sol",
-     "ca": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK"
+     "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
     }
    ]
   }
