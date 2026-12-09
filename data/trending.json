@@ -1,15 +1,26 @@
 {
- "updated_at": "2026-12-09T23:01:58.952+08:00",
+ "updated_at": "2026-12-09T23:33:04.267+08:00",
  "chains": {
   "BSC": [
+   {
+    "symbol": "STRN",
+    "name": "STRN / USDT 0.007%",
+    "ca": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+    "price": 0.13270683902885,
+    "chg24": -56.944,
+    "vol24": 26646369.7876583,
+    "mcap": 3444386.46782037,
+    "url": "",
+    "created": 1796775261000
+   },
    {
     "symbol": "FIGHT",
     "name": "FIGHT / USDT 0.007%",
     "ca": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-    "price": 0.0272951295572522,
-    "chg24": 16.727,
-    "vol24": 24134552.5007342,
-    "mcap": 28816160.1987643,
+    "price": 0.0277430985885636,
+    "chg24": 17.006,
+    "vol24": 24575780.3865106,
+    "mcap": 29240541.6390084,
     "url": "",
     "created": 1769058345000
    },
@@ -17,10 +28,10 @@
     "symbol": "RIVER",
     "name": "RIVER / USDT 0.007%",
     "ca": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-    "price": 0.680737875462794,
-    "chg24": -2.917,
-    "vol24": 11433383.5471274,
-    "mcap": 30807698.2912799,
+    "price": 0.672255409466942,
+    "chg24": -5.877,
+    "vol24": 10894662.7165832,
+    "mcap": 30411518.1443568,
     "url": "",
     "created": 1758522933000
    },
@@ -28,10 +39,10 @@
     "symbol": "STAR",
     "name": "STAR / USDT 0.01%",
     "ca": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
-    "price": 0.0350035831108304,
-    "chg24": 10.515,
-    "vol24": 7284578.67341423,
-    "mcap": 6492842.59281144,
+    "price": 0.0356319471343441,
+    "chg24": 8.679,
+    "vol24": 7271107.22369889,
+    "mcap": 6566664.4792502,
     "url": "",
     "created": 1757052575000
    },
@@ -39,10 +50,10 @@
     "symbol": "ALM",
     "name": "ALM / FXIon",
     "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
-    "price": 0.00111670889262313,
-    "chg24": -55.332,
-    "vol24": 2644019.74775863,
-    "mcap": 1109335.878,
+    "price": 0.00103370587459561,
+    "chg24": -59.83,
+    "vol24": 2614485.96446479,
+    "mcap": 1033705.875,
     "url": "",
     "created": 1796527871000
    },
@@ -50,23 +61,12 @@
     "symbol": "EVAA",
     "name": "EVAA / USDT 0.01%",
     "ca": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-    "price": 0.442648204637778,
-    "chg24": -9.473,
-    "vol24": 1664237.45317033,
-    "mcap": 13263403.8073863,
+    "price": 0.442302384824604,
+    "chg24": -6.677,
+    "vol24": 1538583.97811352,
+    "mcap": 13269071.5183754,
     "url": "",
     "created": 1759395829000
-   },
-   {
-    "symbol": "RATS",
-    "name": "RATS",
-    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
-    "price": 1.645e-9,
-    "chg24": 1314,
-    "vol24": 435956.97,
-    "mcap": 692390,
-    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-    "created": 1796724237000
    }
   ],
   "Solana": [
@@ -74,10 +74,10 @@
     "symbol": "Clownflare",
     "name": "Clownflare",
     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
-    "price": 0.00008168,
-    "chg24": 189,
-    "vol24": 2698322.52,
-    "mcap": 81676,
+    "price": 0.00007963,
+    "chg24": 182,
+    "vol24": 2703827.61,
+    "mcap": 79618,
     "url": "https://dexscreener.com/solana/5msqz2pe2hzhcdtkywgzftmyfrujcow1scbugbfjychz",
     "created": 1796772772000
    },
@@ -85,10 +85,10 @@
     "symbol": "ForeFork",
     "name": "ForeFork",
     "ca": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
-    "price": 0.000001837,
-    "chg24": -92.61,
-    "vol24": 1135590.56,
-    "mcap": 1835,
+    "price": 0.000001814,
+    "chg24": -92.7,
+    "vol24": 1135603.43,
+    "mcap": 1812,
     "url": "https://dexscreener.com/solana/f3gmbo1cuaxfhucveik1mnvukviygfrhycchkrgvadum",
     "created": 1796794945000
    },
@@ -97,9 +97,9 @@
     "name": "Retail",
     "ca": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
     "price": 0.00001056,
-    "chg24": -56.1,
-    "vol24": 1124990.36,
-    "mcap": 10544,
+    "chg24": -56.09,
+    "vol24": 1126003.55,
+    "mcap": 10547,
     "url": "https://dexscreener.com/solana/b1zsdpkdmf6pzktapxshqsekrekbpcpxcsn565cxemfe",
     "created": 1796790442000
    },
@@ -107,69 +107,91 @@
     "symbol": "LIANG",
     "name": "Justice for Liang Jie Cai",
     "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-    "price": 0.0002126,
-    "chg24": -49.82,
-    "vol24": 753927.68,
-    "mcap": 212609,
+    "price": 0.0001819,
+    "chg24": -58.37,
+    "vol24": 744701.66,
+    "mcap": 181910,
     "url": "https://dexscreener.com/solana/j7slumcedcfbzixsjs2lzxnmhsw7na4ywkevlqyvhqvi",
     "created": 1796260070000
-   },
-   {
-    "symbol": "Pumpball",
-    "name": "Pumpball",
-    "ca": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy",
-    "price": 0.00002955,
-    "chg24": 20.97,
-    "vol24": 617617.72,
-    "mcap": 29519,
-    "url": "https://dexscreener.com/solana/2m39qtcx4txp9czpuegdhjluynzxqzxq6nzksvzxg7qx",
-    "created": 1796817399000
-   },
-   {
-    "symbol": "UPDOG",
-    "name": "updog",
-    "ca": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
-    "price": 0.000001487,
-    "chg24": -94.05,
-    "vol24": 565037.22,
-    "mcap": 1487,
-    "url": "https://dexscreener.com/solana/exfxjrsnpggdgirzmhgcv4uec8bvpybocqy6gmo5zu2a",
-    "created": 1796816966000
-   },
-   {
-    "symbol": "FOLD",
-    "name": "The Fold",
-    "ca": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-    "price": 0.0002781,
-    "chg24": 62.79,
-    "vol24": 324902.62,
-    "mcap": 277711,
-    "url": "https://dexscreener.com/solana/7x13snkstbmhtwdgcsbhjhvnwwrkff3j1reqvrzvzh2y",
-    "created": 1796101262000
    },
    {
     "symbol": "QC",
     "name": "Quantum Cat",
     "ca": "9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh",
-    "price": 0.000005846,
-    "chg24": -76.32,
-    "vol24": 296293.25,
-    "mcap": 5837,
+    "price": 0.000003164,
+    "chg24": -87.18,
+    "vol24": 302247.27,
+    "mcap": 3160,
     "url": "https://dexscreener.com/solana/bm1fzzrmgy9rxx7s3kefimgq516kkg4j5rrx3vtebsxq",
     "created": 1796825505000
+   },
+   {
+    "symbol": "one",
+    "name": "One coin to unite the trenches",
+    "ca": "5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump",
+    "price": 0.000001268,
+    "chg24": -95.09,
+    "vol24": 281353.7,
+    "mcap": 1269,
+    "url": "https://dexscreener.com/solana/4fn6ar4xwykhyxtufczn1xqft3pxuzd47f3bqb6q3442",
+    "created": 1796825237000
+   },
+   {
+    "symbol": "LC",
+    "name": "LC SHIB",
+    "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+    "price": 0.001171,
+    "chg24": 71.23,
+    "vol24": 194095.49,
+    "mcap": 1171403,
+    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
+    "created": 1737933967000
+   },
+   {
+    "symbol": "chomik",
+    "name": "chomik",
+    "ca": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
+    "price": 0.0002207,
+    "chg24": 1823,
+    "vol24": 140742.11,
+    "mcap": 219984,
+    "url": "https://dexscreener.com/solana/eymcwokyn9g8quqtcckpprsxaezxkchws2obafufului",
+    "created": 1748382377000
    }
   ],
   "Ethereum": [
+   {
+    "symbol": "MEOWL",
+    "name": "MEOWL / ETH",
+    "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043",
+    "price": 0.00291986871049858,
+    "chg24": 1936.579,
+    "vol24": 2205684.93796562,
+    "mcap": 2913919.46016121,
+    "url": "",
+    "created": 1796715203000
+   },
    {
     "symbol": "CLAUDIA",
     "name": "CLAUDIA / ETH",
     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9",
     "price": 0.00524339434099459,
-    "chg24": 970.711,
-    "vol24": 1972789.86274445,
+    "chg24": 849.764,
+    "vol24": 1965058.30494572,
     "mcap": 5237281.12063553,
     "url": "",
     "created": 1796715419000
+   },
+   {
+    "symbol": "MEMECOIN",
+    "name": "Memecoin",
+    "ca": "0x498eBA8D81f2F9b144A836570f9B4621B0f11E7c",
+    "price": 0.0008935,
+    "chg24": 34389,
+    "vol24": 1948440.46,
+    "mcap": 893564,
+    "url": "https://dexscreener.com/ethereum/0xadff5d4f97a4a5c897429f4fc77090d246b5f0e7",
+    "created": 1796826755000
    },
    {
     "symbol": "ALM",
@@ -181,17 +203,6 @@
     "mcap": 1263676.17176053,
     "url": "",
     "created": 1796731295000
-   },
-   {
-    "symbol": "MEMECOIN",
-    "name": "Memecoin",
-    "ca": "0x498eBA8D81f2F9b144A836570f9B4621B0f11E7c",
-    "price": 0.0003681,
-    "chg24": 14110,
-    "vol24": 1169642.77,
-    "mcap": 368157,
-    "url": "https://dexscreener.com/ethereum/0xadff5d4f97a4a5c897429f4fc77090d246b5f0e7",
-    "created": 1796826755000
    },
    {
     "symbol": "PQPEPE",
@@ -214,17 +225,6 @@
     "mcap": 274150.798266648,
     "url": "",
     "created": 1796792591000
-   },
-   {
-    "symbol": "SAV",
-    "name": "Satoshi's Vision",
-    "ca": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d",
-    "price": 0.0004032,
-    "chg24": 171,
-    "vol24": 9082.44,
-    "mcap": 8469,
-    "url": "https://dexscreener.com/ethereum/0x1e9723a507093c2ef36a2e68afb0897e2d6094b3f4d3ebe62228f4f9e09e7003",
-    "created": 1796804315000
    }
   ]
  }
