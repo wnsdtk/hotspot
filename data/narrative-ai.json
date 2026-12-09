@@ -1,120 +1,130 @@
 {
- "updated_at": "2026-12-09T20:53:31.994+08:00",
+ "updated_at": "2026-12-09T22:59:17.636+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘集体狂欢",
-   "desc": "Pumpball与TWO上线不足1小时即冲上8M、7M量级，Kumar紧随其后，短线资金在Solana新发盘间高速轮动抢跑。",
+   "name": "量子猫咪跨链狂欢",
+   "desc": "QC同名叙事在BSC与Solana双链同步引爆，1小时内吸金超2亿美元，带动猫咪系meme全面跟涨。",
    "tokens": [
     {
-     "symbol": "Pumpball",
-     "chain": "sol",
-     "ca": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy"
+     "symbol": "QC",
+     "chain": "bsc",
+     "ca": "0xd86e4841a3f8c7baef2ffd69743b90aa18c97777"
     },
     {
-     "symbol": "TWO",
-     "chain": "sol",
-     "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"
-    },
-    {
-     "symbol": "Kumar",
-     "chain": "sol",
-     "ca": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi"
-    }
-   ]
-  },
-  {
-   "name": "BSC双星强势登陆",
-   "desc": "JENNY一小时吸金4.5M，STEPUP上线7分钟即破2M，BSC新盘情绪被点燃，资金追涨速度极快。",
-   "tokens": [
-    {
-     "symbol": "JENNY",
-     "chain": "bsc",
-     "ca": "0x549265bfdb191cef2af55806920b2e4e1c727777"
-    },
-    {
-     "symbol": "STEPUP",
-     "chain": "bsc",
-     "ca": "0xb3f85273d4ab9a253e6155c78603e8c821ff7777"
-    },
-    {
-     "symbol": "STEN",
-     "chain": "bsc",
-     "ca": "0xeabf8ef245a5fbdf26de5214d6d4c0349bcc7777"
-    }
-   ]
-  },
-  {
-   "name": "以太老盘叙事接力",
-   "desc": "MEOWL、CLAUDIA上线近30小时仍维持2M量级成交，ALM同步活跃，ETH侧资金在meme老盘间接力轮动。",
-   "tokens": [
-    {
-     "symbol": "MEOWL",
-     "chain": "bsc",
-     "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
-    },
-    {
-     "symbol": "CLAUDIA",
-     "chain": "bsc",
-     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
-    },
-    {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x557adae8f80af7cddc1bfe5c974bd73e380b3ac9"
-    }
-   ]
-  },
-  {
-   "name": "动物叙事席卷链上",
-   "desc": "SNACK、oi cat、UPDOG多链同步发酵，猫狗系meme集体点火，小资金分散扫货推高短线热度。",
-   "tokens": [
-    {
-     "symbol": "SNАCK",
-     "chain": "sol",
-     "ca": "CePk1aHNVRqxKbVMJbqU5cPFfTBZuca66HpmmKKrpump"
+     "symbol": "QCAT",
+     "chain": "rb",
+     "ca": "0xdb87ba68e08032d60412ebabade78bc2a9a21e18"
     },
     {
      "symbol": "oi",
      "chain": "bsc",
      "ca": "0x974c86470d3fa2815a0e0beb00afffaa45df7f01"
-    },
-    {
-     "symbol": "UPDOG",
-     "chain": "sol",
-     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
     }
    ]
   },
   {
-   "name": "正义叙事再度点火",
-   "desc": "JOSE、梁杰才以人物事件为梗，BSC与Solana双线点火，情绪盘短线资金借话题快速聚集。",
+   "name": "退休叙事强势登陆",
+   "desc": "401k主题横跨BSC与Robinhood双平台，年轻人用meme表达财务自由焦虑，资金快速接力。",
    "tokens": [
+    {
+     "symbol": "401k",
+     "chain": "bsc",
+     "ca": "0x12358bdacf48d9578663b00d11d9fae9b1aa7777"
+    },
+    {
+     "symbol": "MINI",
+     "chain": "rb",
+     "ca": "0xa4afb12733c241ffb75e54227ff38be5094f1e18"
+    },
+    {
+     "symbol": "GROBBLE",
+     "chain": "rb",
+     "ca": "0xfa33e95fa67deeb0098cd6052e0697c93aae1e18"
+    }
+   ]
+  },
+  {
+   "name": "亚洲叙事觉醒潮",
+   "desc": "ALM以亚洲身份认同为旗号，BSC与以太坊双链布局，情绪驱动型资金持续涌入。",
+   "tokens": [
+    {
+     "symbol": "ALM",
+     "chain": "bsc",
+     "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
+    },
     {
      "symbol": "JOSE",
      "chain": "sol",
      "ca": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ"
     },
     {
-     "symbol": "梁杰才",
-     "chain": "bsc",
-     "ca": "0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935"
+     "symbol": "RUMORS",
+     "chain": "sol",
+     "ca": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
     }
    ]
   },
   {
-   "name": "量子概念抢跑预热",
-   "desc": "quantum Inu以量子叙事在BSC试盘，配合SAV等老概念币零星异动，资金提前埋伏小市值标的。",
+   "name": "隐私朋克新风潮",
+   "desc": "PQC、PQPEPE等抗量子概念币扎堆上线，技术叙事包装下的meme资金抢跑布局。",
    "tokens": [
     {
-     "symbol": "七",
+     "symbol": "PQC",
+     "chain": "sol",
+     "ca": "F6ZhpH5NhAwQ7AAkGXZXe1CteRkqXLPoFnqKkdu3pump"
+    },
+    {
+     "symbol": "PQPEPE",
      "chain": "bsc",
-     "ca": "0x020205a095ba7230ceb99ea97f553faf2f8a7777"
+     "ca": "0xcd755eb974e0f4aa4d675e69d2ea750079ac6284"
     },
     {
      "symbol": "SAV",
      "chain": "bsc",
      "ca": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d"
+    }
+   ]
+  },
+  {
+   "name": "小丑热狗接力点火",
+   "desc": "Clownflare与HOTDOG等荒诞系meme轮番表演，Solana与BSC低市值板块情绪回暖。",
+   "tokens": [
+    {
+     "symbol": "Clownflare",
+     "chain": "sol",
+     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
+    },
+    {
+     "symbol": "HOTDOG",
+     "chain": "bsc",
+     "ca": "0x1c677efe58411f5bbdb634beccd52c59d4477777"
+    },
+    {
+     "symbol": "Pumpball",
+     "chain": "sol",
+     "ca": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy"
+    }
+   ]
+  },
+  {
+   "name": "团结战壕情绪觉醒",
+   "desc": "one以统一战壕为口号，Retail、UPDOG等社区币跟随，Solana散户叙事再度聚集。",
+   "tokens": [
+    {
+     "symbol": "one",
+     "chain": "sol",
+     "ca": "8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a"
+    },
+    {
+     "symbol": "Retail",
+     "chain": "sol",
+     "ca": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump"
+    },
+    {
+     "symbol": "UPDOG",
+     "chain": "sol",
+     "ca": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump"
     }
    ]
   }
