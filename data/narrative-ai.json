@@ -1,105 +1,54 @@
 {
- "updated_at": "2026-12-09T12:54:06.428+08:00",
+ "updated_at": "2026-12-09T20:02:18.877+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Retail散户叙事爆发",
-   "desc": "Solana新盘Retail开盘半小时冲上千万量，散户FOMO情绪集中点火，资金从BSC小盘向Solana头部新币轮动。",
+   "name": "梁杰才正义叙事爆发",
+   "desc": "BSC上Jacky Jie Cai Liang事件持续发酵，同名Meme与Justice for Liang Jie Cai接力上线，资金围绕人物叙事快速轮动。",
    "tokens": [
     {
-     "symbol": "Retail",
-     "chain": "sol",
-     "ca": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump"
+     "symbol": "Liang Rip.",
+     "chain": "bsc",
+     "ca": "0x925d057b69324412c34F2a1Ad000Aa2EE7ADeE0A"
     },
     {
-     "symbol": "SATOSHI",
-     "chain": "sol",
-     "ca": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm"
-    },
-    {
-     "symbol": "BUNKER",
-     "chain": "sol",
-     "ca": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL"
+     "symbol": "梁杰才",
+     "chain": "bsc",
+     "ca": "0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935"
     }
    ]
   },
   {
-   "name": "BSC中文土狗集体狂欢",
-   "desc": "0xPAD、JACKY、梁杰财系与仰天吐舌同小时扎堆上线，中文社区接力喊单，短线资金高频抢跑。",
+   "name": "团结中文盘集体狂欢",
+   "desc": "BSC「团结就是力量」双合约同秒上线，55分钟内涌入近9000K量，中文社区情绪盘集体抢跑。",
    "tokens": [
     {
-     "symbol": "0xPAD",
+     "symbol": "团结",
      "chain": "bsc",
-     "ca": "0xcd823370d9f1c05d78ff2e68fde5404695417777"
+     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
     },
     {
-     "symbol": "JACKY",
+     "symbol": "团结就是力量",
      "chain": "bsc",
-     "ca": "0x48c6bc89fa3eed1171be50afc883104ff7d37777"
-    },
-    {
-     "symbol": "我们都是梁杰财",
-     "chain": "bsc",
-     "ca": "0x78d388d12c02c9eabdf5679564032b685ec37777"
+     "ca": "0xec696538170bee3c60cf1cf873fea5a7326d7777"
     }
    ]
   },
   {
-   "name": "中本聪叙事强势登陆",
-   "desc": "The Satoshi Files三小时吸金三千万，借中本聪身份悬念做钩子，BUNKER同题材跟风接力。",
+   "name": "UPDOG多链强势登陆",
+   "desc": "Solana与Robinhood双链UPDOG同步上线40分钟，合计吸金超6600K，跨链Meme资金抢跑明显。",
    "tokens": [
     {
-     "symbol": "SATOSHI",
+     "symbol": "UPDOG",
      "chain": "sol",
-     "ca": "51zsXE3NGxnEyyTQFpARZ8EEPxpjQdKYKpibTLvk9Yhm"
-    },
-    {
-     "symbol": "BUNKER",
-     "chain": "sol",
-     "ca": "6Rgpv3aG2zyxM387N5Vg6HgtMw8A7GGEU8mMbBvy7ZvL"
-    },
-    {
-     "symbol": "RUMORS",
-     "chain": "sol",
-     "ca": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump"
+     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
     }
    ]
   },
   {
-   "name": "无厘头Meme集体狂欢",
-   "desc": "shit、母鸡、喵喵等荒诞命名盘集中点火，低市值高换手，纯情绪博弈资金快进快出。",
+   "name": "ALM叙事双链点火",
+   "desc": "Asian Lives Matter在BSC与以太坊双链布局，BSC侧4812K量领跑，社会议题Meme资金接力流入。",
    "tokens": [
-    {
-     "symbol": "shit",
-     "chain": "sol",
-     "ca": "6VECjQk9bReD5qcZrzhPMgU3Qho3SowKm5FZTFzUpump"
-    },
-    {
-     "symbol": "母鸡",
-     "chain": "bsc",
-     "ca": "0x532f8139d09113ef13f32d2f1947888c238c7777"
-    },
-    {
-     "symbol": "喵喵",
-     "chain": "bsc",
-     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
-    }
-   ]
-  },
-  {
-   "name": "以太老盘叙事轮动",
-   "desc": "CLAUDIA、MEOWL等上线超20小时的ETH盘重新放量，资金从Solana溢出后回补以太老叙事。",
-   "tokens": [
-    {
-     "symbol": "CLAUDIA",
-     "chain": "bsc",
-     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
-    },
-    {
-     "symbol": "MEOWL",
-     "chain": "bsc",
-     "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
-    },
     {
      "symbol": "ALM",
      "chain": "bsc",
@@ -108,23 +57,39 @@
    ]
   },
   {
-   "name": "小丑IP接力点火",
-   "desc": "Clownflare在Solana与BSC双链同步上线，小丑题材跨链接力，短线资金试探性建仓。",
+   "name": "Solana动物盘轮动接力",
+   "desc": "JOSE、Pumpball、COW等Solana新盘密集上线，动物与英雄叙事快速轮动，短线资金高频切换。",
    "tokens": [
     {
-     "symbol": "Clownflare",
+     "symbol": "JOSE",
      "chain": "sol",
-     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
+     "ca": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ"
     },
     {
-     "symbol": "Clownflare",
+     "symbol": "Pumpball",
      "chain": "sol",
-     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
+     "ca": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy"
     },
     {
-     "symbol": "MAXX",
+     "symbol": "COW",
      "chain": "sol",
-     "ca": "GZvd6jMBvatTv3hadFZwxkvwQqoZK2W8taB9ifke65rm"
+     "ca": "2we3QfTPcjLwxYXrJjEapFCGH7ZpY8QHix17gW5sw87F"
+    }
+   ]
+  },
+  {
+   "name": "以太坊老盘叙事回暖",
+   "desc": "MEOWL、CLAUDIA上线超1700分钟仍维持千万级量，以太坊侧Meme资金回流老叙事标的。",
+   "tokens": [
+    {
+     "symbol": "MEOWL",
+     "chain": "bsc",
+     "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
+    },
+    {
+     "symbol": "CLAUDIA",
+     "chain": "bsc",
+     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
     }
    ]
   }
