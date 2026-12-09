@@ -1,31 +1,10 @@
 {
- "updated_at": "2026-12-09T20:27:48.244+08:00",
+ "updated_at": "2026-12-09T20:53:31.994+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "梁家维权叙事爆发",
-   "desc": "Jacky Jie Cai Liang相关维权meme在BSC与Solana同步发酵，24h量超2400万美元，资金正围绕司法正义叙事快速聚集。",
-   "tokens": [
-    {
-     "symbol": "Liang Rip.",
-     "chain": "bsc",
-     "ca": "0x925d057b69324412c34F2a1Ad000Aa2EE7ADeE0A"
-    },
-    {
-     "symbol": "梁杰才",
-     "chain": "bsc",
-     "ca": "0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935"
-    },
-    {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
-    }
-   ]
-  },
-  {
-   "name": "Solana新盘抢跑接力",
-   "desc": "上线不足1小时的Pumpball、TWO、Kumar轮番放量，短线资金在Solana新盘间高速接力，抢跑情绪浓厚。",
+   "name": "Solana新盘集体狂欢",
+   "desc": "Pumpball与TWO上线不足1小时即冲上8M、7M量级，Kumar紧随其后，短线资金在Solana新发盘间高速轮动抢跑。",
    "tokens": [
     {
      "symbol": "Pumpball",
@@ -45,29 +24,8 @@
    ]
   },
   {
-   "name": "UPDOG三链集体狂欢",
-   "desc": "UPDOG同时登陆Solana、Robinhood、BSC三链，合计成交超480万美元，跨链同步点火引发社区集体狂欢。",
-   "tokens": [
-    {
-     "symbol": "UPDOG",
-     "chain": "sol",
-     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
-    },
-    {
-     "symbol": "UPDOG",
-     "chain": "sol",
-     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
-    },
-    {
-     "symbol": "UPDOG",
-     "chain": "sol",
-     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
-    }
-   ]
-  },
-  {
-   "name": "JENNY与JOSE接力点火",
-   "desc": "BSC的JENNY与Solana的JOSE短时内放量上攻，人物叙事接力点火，资金在两个新盘间快速轮动。",
+   "name": "BSC双星强势登陆",
+   "desc": "JENNY一小时吸金4.5M，STEPUP上线7分钟即破2M，BSC新盘情绪被点燃，资金追涨速度极快。",
    "tokens": [
     {
      "symbol": "JENNY",
@@ -75,31 +33,20 @@
      "ca": "0x549265bfdb191cef2af55806920b2e4e1c727777"
     },
     {
-     "symbol": "JOSE",
-     "chain": "sol",
-     "ca": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ"
-    }
-   ]
-  },
-  {
-   "name": "团结中文盘席卷BSC",
-   "desc": "“团结就是力量”以2476万美元量强势登陆BSC，中文社区情绪被点燃，资金向中文meme板块集中。",
-   "tokens": [
-    {
-     "symbol": "团结",
+     "symbol": "STEPUP",
      "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
+     "ca": "0xb3f85273d4ab9a253e6155c78603e8c821ff7777"
     },
     {
-     "symbol": "喵喵",
+     "symbol": "STEN",
      "chain": "bsc",
-     "ca": "0xd4bc80146ee610023876cbe642740b9b994b7777"
+     "ca": "0xeabf8ef245a5fbdf26de5214d6d4c0349bcc7777"
     }
    ]
   },
   {
-   "name": "以太老盘轮动回暖",
-   "desc": "MEOWL、CLAUDIA、PQPEPE等以太坊新币维持千万级成交，资金在以太老盘间轮动，叙事热度延续。",
+   "name": "以太老盘叙事接力",
+   "desc": "MEOWL、CLAUDIA上线近30小时仍维持2M量级成交，ALM同步活跃，ETH侧资金在meme老盘间接力轮动。",
    "tokens": [
     {
      "symbol": "MEOWL",
@@ -112,9 +59,62 @@
      "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
     },
     {
-     "symbol": "PQPEPE",
+     "symbol": "ALM",
      "chain": "bsc",
-     "ca": "0xcd755eb974e0f4aa4d675e69d2ea750079ac6284"
+     "ca": "0x557adae8f80af7cddc1bfe5c974bd73e380b3ac9"
+    }
+   ]
+  },
+  {
+   "name": "动物叙事席卷链上",
+   "desc": "SNACK、oi cat、UPDOG多链同步发酵，猫狗系meme集体点火，小资金分散扫货推高短线热度。",
+   "tokens": [
+    {
+     "symbol": "SNАCK",
+     "chain": "sol",
+     "ca": "CePk1aHNVRqxKbVMJbqU5cPFfTBZuca66HpmmKKrpump"
+    },
+    {
+     "symbol": "oi",
+     "chain": "bsc",
+     "ca": "0x974c86470d3fa2815a0e0beb00afffaa45df7f01"
+    },
+    {
+     "symbol": "UPDOG",
+     "chain": "sol",
+     "ca": "G8gNtpTjpfpa939LJvxzDpEJHjkLM3Wbe3DA4zJLn48U"
+    }
+   ]
+  },
+  {
+   "name": "正义叙事再度点火",
+   "desc": "JOSE、梁杰才以人物事件为梗，BSC与Solana双线点火，情绪盘短线资金借话题快速聚集。",
+   "tokens": [
+    {
+     "symbol": "JOSE",
+     "chain": "sol",
+     "ca": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ"
+    },
+    {
+     "symbol": "梁杰才",
+     "chain": "bsc",
+     "ca": "0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935"
+    }
+   ]
+  },
+  {
+   "name": "量子概念抢跑预热",
+   "desc": "quantum Inu以量子叙事在BSC试盘，配合SAV等老概念币零星异动，资金提前埋伏小市值标的。",
+   "tokens": [
+    {
+     "symbol": "七",
+     "chain": "bsc",
+     "ca": "0x020205a095ba7230ceb99ea97f553faf2f8a7777"
+    },
+    {
+     "symbol": "SAV",
+     "chain": "bsc",
+     "ca": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d"
     }
    ]
   }
