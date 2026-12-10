@@ -1,26 +1,68 @@
 {
- "updated_at": "2026-12-10T00:03:55.598+08:00",
+ "updated_at": "2026-12-10T12:00:26.123+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "量子安全新风潮",
-   "desc": "量子概念跨链接力，BSC的QSC与Solana的QC同步点火，资金在小盘题材间快速轮动。",
+   "name": "量子概念席卷Solana",
+   "desc": "Quantum系列在Solana集中爆发，QEPE、QOGE、QDOGE短时高频上线，资金快进快出抢跑叙事。",
    "tokens": [
     {
-     "symbol": "QSC",
-     "chain": "bsc",
-     "ca": "0xaa1141dbac42cecc6b30d67553a66fe5fdb47777"
+     "symbol": "QEPE",
+     "chain": "sol",
+     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
     },
     {
-     "symbol": "QC",
+     "symbol": "QOGE",
      "chain": "sol",
-     "ca": "9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh"
+     "ca": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump"
+    },
+    {
+     "symbol": "QDOGE",
+     "chain": "sol",
+     "ca": "9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump"
     }
    ]
   },
   {
-   "name": "亚洲叙事觉醒潮",
-   "desc": "亚洲主题在BSC与以太坊双链共振，ALM两地部署吸引资金持续承接。",
+   "name": "BSC妖币强势登陆",
+   "desc": "STRN以近9000万美元量级领跑全场，BSC新盘承接溢出资金，妖币情绪再度被点燃。",
+   "tokens": [
+    {
+     "symbol": "STRN",
+     "chain": "bsc",
+     "ca": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d"
+    },
+    {
+     "symbol": "GWA",
+     "chain": "bsc",
+     "ca": "0xb9fe6428932ab7c8f040fc7783fb5e0b33637777"
+    },
+    {
+     "symbol": "1",
+     "chain": "bsc",
+     "ca": "0xeb6817694618380c99a01bd0365fe33bd8447777"
+    }
+   ]
+  },
+  {
+   "name": "团结叙事情绪点火",
+   "desc": "同名中文meme双合约齐发，团结就是力量题材发酵，短线资金围绕情绪符号接力。",
+   "tokens": [
+    {
+     "symbol": "团结",
+     "chain": "bsc",
+     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
+    },
+    {
+     "symbol": "团结就是力量",
+     "chain": "bsc",
+     "ca": "0xec696538170bee3c60cf1cf873fea5a7326d7777"
+    }
+   ]
+  },
+  {
+   "name": "正义平权叙事接力",
+   "desc": "All Lives Matter与Asian Lives Matter同框出现，平权口号类meme在BSC上接力点火。",
    "tokens": [
     {
      "symbol": "ALM",
@@ -28,83 +70,51 @@
      "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
     },
     {
-     "symbol": "币安赢家",
+     "symbol": "ALL",
      "chain": "bsc",
-     "ca": "0x5ed7d0bde63c776f87a0f469e998e62e8bf27777"
+     "ca": "0x3b44c4e81e4ddee5183c495da20ed10c49e27777"
     }
    ]
   },
   {
-   "name": "退休叙事再点火",
-   "desc": "Robinhood与BSC同步押注退休自由题材，401k双链抢跑，情绪偏长期主义。",
+   "name": "狗狗系meme狂欢",
+   "desc": "Doge变体与宠物题材扎堆Solana，pet、BELG等小盘接力，群落情绪维持高热。",
    "tokens": [
     {
-     "symbol": "401k",
-     "chain": "rb",
-     "ca": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7"
+     "symbol": "pet",
+     "chain": "sol",
+     "ca": "VZZ4BZq7WLTAQE3tx9XykcPzY1QyHVEWyY2tZ5Rpump"
     },
     {
-     "symbol": "UEI",
-     "chain": "rb",
-     "ca": "0x9ddc4558213b7bd562af18cd9fe9805b4d3d1e18"
+     "symbol": "BELG",
+     "chain": "bsc",
+     "ca": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777"
+    },
+    {
+     "symbol": "QOGE",
+     "chain": "sol",
+     "ca": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump"
     }
    ]
   },
   {
-   "name": "猫咪梗狂欢季",
-   "desc": "猫系meme在以太坊与BSC密集上线，MEOWL、oi cat轮番吸筹，群落活跃度高。",
+   "name": "跨链老梗回锅潮",
+   "desc": "BTC、RATS、RUNES等老叙事符号重新上线，资金试盘意味浓，主打怀旧与低吸。",
    "tokens": [
     {
-     "symbol": "MEOWL",
+     "symbol": "BITCOIN",
+     "chain": "sol",
+     "ca": "EuY7PtoCrzjkuikJLUPZFU7YMZvQSrAqR3Ce3kZwmZkc"
+    },
+    {
+     "symbol": "RATS",
      "chain": "bsc",
-     "ca": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043"
+     "ca": "0x69c98386f337109d5e3afc734a8c07c4251f6666"
     },
     {
-     "symbol": "oi",
-     "chain": "bsc",
-     "ca": "0x974c86470d3fa2815a0e0beb00afffaa45df7f01"
-    },
-    {
-     "symbol": "CATE",
-     "chain": "bsc",
-     "ca": "0x8dd1e6f92851a81571a45b821256d4f8168180f2"
-    }
-   ]
-  },
-  {
-   "name": "鸭子跨链接力",
-   "desc": "Duckcoin在Solana与BSC双链同步上线，短线资金来回套利，热度快速扩散。",
-   "tokens": [
-    {
-     "symbol": "Duckcoin",
+     "symbol": "RUNES",
      "chain": "sol",
-     "ca": "7LWLaaBqgHxCAptAwwacvrM6Q3izpaxCd57sFS6xL6dd"
-    },
-    {
-     "symbol": "TopP",
-     "chain": "sol",
-     "ca": "6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK"
-    }
-   ]
-  },
-  {
-   "name": "怪诞叙事席卷",
-   "desc": "荒诞与猎奇题材在Solana集中爆发，Dog.exe、Clownflare等小盘币高频换手。",
-   "tokens": [
-    {
-     "symbol": "Dog.exe",
-     "chain": "sol",
-     "ca": "GzwziWqshjUokeGQ9GnhNmJ7Y5k1LSvh9sWTMyeJ32mf"
-    },
-    {
-     "symbol": "Clownflare",
-     "chain": "sol",
-     "ca": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump"
-    },
-    {
-     "symbol": "profit",
-     "chain": "sol",
-     "ca": "8XN1bXHwjp9D428viMgeR4JroJkfHBoWhMZLzZaHcUVC"
+     "ca": "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH"
     }
    ]
   }
