@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-10T12:26:07.215+08:00",
+ "updated_at": "2026-12-10T12:51:53.620+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "量子Meme全面爆发",
-   "desc": "Solana链上量子概念Meme集中上线，QEPE以2.7亿量领跑，资金快速轮动抢筹同名盘。",
+   "name": "量子Meme狂欢",
+   "desc": "量子概念Meme集中爆发，QEPE与QOGE短时吸金数千万，资金快速轮动抢跑。",
    "tokens": [
     {
      "symbol": "QEPE",
@@ -24,29 +24,8 @@
    ]
   },
   {
-   "name": "量子动物狂欢节",
-   "desc": "量子叙事外溢至动物系Meme，羊驼、狗狗多链齐发，短线资金追逐低市值新盘。",
-   "tokens": [
-    {
-     "symbol": "QALPACA",
-     "chain": "sol",
-     "ca": "4SDwQMMnnv9Wdc6XdszAvxY43cN9TS7QYWfUqgRDpump"
-    },
-    {
-     "symbol": "量子狗狗",
-     "chain": "bsc",
-     "ca": "0x87f016676d9cf1f0f2094538254537b757ad7777"
-    },
-    {
-     "symbol": "QBBA",
-     "chain": "bsc",
-     "ca": "0x4ae322c44121F95b8748DD02d42112c839C2D73c"
-    }
-   ]
-  },
-  {
-   "name": "Solana新盘抢跑潮",
-   "desc": "Solana新币密集上线，SHRINCS、Clavmas等高换手盘承接投机资金，抢跑情绪浓厚。",
+   "name": "Solana新盘接力",
+   "desc": "Solana新币密集上线，SHRINCS、NEBULA等接力拉盘，短线资金高频切换。",
    "tokens": [
     {
      "symbol": "SHRINCS",
@@ -54,20 +33,41 @@
      "ca": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump"
     },
     {
-     "symbol": "Clavmas",
+     "symbol": "NEBULA",
      "chain": "sol",
-     "ca": "E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump"
+     "ca": "66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump"
     },
     {
-     "symbol": "QUANTICULAR",
+     "symbol": "HOLD",
      "chain": "sol",
-     "ca": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump"
+     "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"
     }
    ]
   },
   {
-   "name": "团结叙事接力点火",
-   "desc": "BSC上“团结就是力量”同名双盘齐发，情绪型中文Meme接力，资金短线博弈。",
+   "name": "BSC妖星强势登陆",
+   "desc": "BSC新盘STEPUP、狗来短时放量，土狗情绪回暖，资金试探性点火。",
+   "tokens": [
+    {
+     "symbol": "STEPUP",
+     "chain": "bsc",
+     "ca": "0x643bf66f6363c917b559db6eff4ab472ffec7777"
+    },
+    {
+     "symbol": "狗来",
+     "chain": "bsc",
+     "ca": "0xbd10310d477159f52b5d59919dcfad7b1f6a7777"
+    },
+    {
+     "symbol": "QBC",
+     "chain": "bsc",
+     "ca": "0xa07aaae3200da168a29a36ba9d14dcb7b6ed7777"
+    }
+   ]
+  },
+  {
+   "name": "团结叙事觉醒潮",
+   "desc": "团结、ALM等社会议题币抱团出现，情绪驱动型资金小额试仓。",
    "tokens": [
     {
      "symbol": "团结",
@@ -78,38 +78,48 @@
      "symbol": "团结就是力量",
      "chain": "bsc",
      "ca": "0xec696538170bee3c60cf1cf873fea5a7326d7777"
-    }
-   ]
-  },
-  {
-   "name": "正义叙事再度点火",
-   "desc": "All Lives Matter系多链同步上线，ALM领涨，正义主题Meme再度吸引社区资金。",
-   "tokens": [
+    },
     {
      "symbol": "ALM",
      "chain": "bsc",
      "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
-    },
-    {
-     "symbol": "ALL",
-     "chain": "bsc",
-     "ca": "0x3b44c4e81e4ddee5183c495da20ed10c49e27777"
     }
    ]
   },
   {
-   "name": "狗系Meme强势登陆",
-   "desc": "BSC狗主题新盘密集登场，狗来、BELG等承接动物Meme热度，资金快速轮动。",
+   "name": "ETH老盘接力",
+   "desc": "以太坊侧CLAUDIA、CATE等老盘回温，资金低吸接力，节奏偏慢。",
    "tokens": [
     {
-     "symbol": "狗来",
+     "symbol": "CLAUDIA",
      "chain": "bsc",
-     "ca": "0xbd10310d477159f52b5d59919dcfad7b1f6a7777"
+     "ca": "0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9"
     },
+    {
+     "symbol": "CATE",
+     "chain": "bsc",
+     "ca": "0x8dd1e6f92851a81571a45b821256d4f8168180f2"
+    },
+    {
+     "symbol": "VEPE",
+     "chain": "bsc",
+     "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
+    }
+   ]
+  },
+  {
+   "name": "动物Meme新风潮",
+   "desc": "猫狗系Meme持续扩散，BELG、oi cat等小盘跟风，资金分散打野。",
+   "tokens": [
     {
      "symbol": "BELG",
      "chain": "bsc",
      "ca": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777"
+    },
+    {
+     "symbol": "oi",
+     "chain": "bsc",
+     "ca": "0x974c86470d3fa2815a0e0beb00afffaa45df7f01"
     },
     {
      "symbol": "Chihuahua",
