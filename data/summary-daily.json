@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T12:00:55.282176+08:00",
+  "generated_at": "2026-12-10T22:00:48.408730+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,25 +50,57 @@
           "hits": 3
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 9
+        },
+        {
+          "text": "#$AC 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$DEBTDOG 同名代币",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$QEPE",
+          "chain": "sol",
+          "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+          "hits": 9
+        },
+        {
+          "symbol": "$1",
+          "chain": "bsc",
+          "ca": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+          "hits": 4
+        },
+        {
+          "symbol": "$BAKE",
+          "chain": "bsc",
+          "ca": "0x5aa85056d1b0732b879ec549db676d9435c0ffff",
+          "hits": 4
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$QEPE",
-      "coin_ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#BSC链新币最密集",
-      "coin_symbol": "$GWA",
-      "coin_ca": "0xb9fe6428932ab7c8f040fc7783fb5e0b33637777",
-      "coin_chain": "bsc"
-    },
-    {
       "text": "#新币发行加速",
-      "coin_symbol": "$QOGE",
-      "coin_ca": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
+      "coin_symbol": "$0xTraction",
+      "coin_ca": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
       "coin_chain": "sol"
     }
   ],
@@ -76,21 +108,9 @@
     "2026-12-10": {
       "tags": [
         {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$QEPE",
-          "coin_ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "coin_symbol": "$GWA",
-          "coin_ca": "0xb9fe6428932ab7c8f040fc7783fb5e0b33637777",
-          "coin_chain": "bsc"
-        },
-        {
           "text": "#新币发行加速",
-          "coin_symbol": "$QOGE",
-          "coin_ca": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
+          "coin_symbol": "$0xTraction",
+          "coin_ca": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
           "coin_chain": "sol"
         }
       ],
@@ -120,7 +140,28 @@
           "hits": 2
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 9
+        },
+        {
+          "text": "#$AC 同名代币",
+          "hits": 1
+        },
+        {
+          "text": "#$DEBTDOG 同名代币",
+          "hits": 1
+        }
+      ]
     }
   }
 }
