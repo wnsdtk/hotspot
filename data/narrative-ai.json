@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-10T12:00:26.123+08:00",
+ "updated_at": "2026-12-10T12:26:07.215+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "量子概念席卷Solana",
-   "desc": "Quantum系列在Solana集中爆发，QEPE、QOGE、QDOGE短时高频上线，资金快进快出抢跑叙事。",
+   "name": "量子Meme全面爆发",
+   "desc": "Solana链上量子概念Meme集中上线，QEPE以2.7亿量领跑，资金快速轮动抢筹同名盘。",
    "tokens": [
     {
      "symbol": "QEPE",
@@ -24,29 +24,50 @@
    ]
   },
   {
-   "name": "BSC妖币强势登陆",
-   "desc": "STRN以近9000万美元量级领跑全场，BSC新盘承接溢出资金，妖币情绪再度被点燃。",
+   "name": "量子动物狂欢节",
+   "desc": "量子叙事外溢至动物系Meme，羊驼、狗狗多链齐发，短线资金追逐低市值新盘。",
    "tokens": [
     {
-     "symbol": "STRN",
-     "chain": "bsc",
-     "ca": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d"
+     "symbol": "QALPACA",
+     "chain": "sol",
+     "ca": "4SDwQMMnnv9Wdc6XdszAvxY43cN9TS7QYWfUqgRDpump"
     },
     {
-     "symbol": "GWA",
+     "symbol": "量子狗狗",
      "chain": "bsc",
-     "ca": "0xb9fe6428932ab7c8f040fc7783fb5e0b33637777"
+     "ca": "0x87f016676d9cf1f0f2094538254537b757ad7777"
     },
     {
-     "symbol": "1",
+     "symbol": "QBBA",
      "chain": "bsc",
-     "ca": "0xeb6817694618380c99a01bd0365fe33bd8447777"
+     "ca": "0x4ae322c44121F95b8748DD02d42112c839C2D73c"
     }
    ]
   },
   {
-   "name": "团结叙事情绪点火",
-   "desc": "同名中文meme双合约齐发，团结就是力量题材发酵，短线资金围绕情绪符号接力。",
+   "name": "Solana新盘抢跑潮",
+   "desc": "Solana新币密集上线，SHRINCS、Clavmas等高换手盘承接投机资金，抢跑情绪浓厚。",
+   "tokens": [
+    {
+     "symbol": "SHRINCS",
+     "chain": "sol",
+     "ca": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump"
+    },
+    {
+     "symbol": "Clavmas",
+     "chain": "sol",
+     "ca": "E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump"
+    },
+    {
+     "symbol": "QUANTICULAR",
+     "chain": "sol",
+     "ca": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump"
+    }
+   ]
+  },
+  {
+   "name": "团结叙事接力点火",
+   "desc": "BSC上“团结就是力量”同名双盘齐发，情绪型中文Meme接力，资金短线博弈。",
    "tokens": [
     {
      "symbol": "团结",
@@ -61,8 +82,8 @@
    ]
   },
   {
-   "name": "正义平权叙事接力",
-   "desc": "All Lives Matter与Asian Lives Matter同框出现，平权口号类meme在BSC上接力点火。",
+   "name": "正义叙事再度点火",
+   "desc": "All Lives Matter系多链同步上线，ALM领涨，正义主题Meme再度吸引社区资金。",
    "tokens": [
     {
      "symbol": "ALM",
@@ -77,13 +98,13 @@
    ]
   },
   {
-   "name": "狗狗系meme狂欢",
-   "desc": "Doge变体与宠物题材扎堆Solana，pet、BELG等小盘接力，群落情绪维持高热。",
+   "name": "狗系Meme强势登陆",
+   "desc": "BSC狗主题新盘密集登场，狗来、BELG等承接动物Meme热度，资金快速轮动。",
    "tokens": [
     {
-     "symbol": "pet",
-     "chain": "sol",
-     "ca": "VZZ4BZq7WLTAQE3tx9XykcPzY1QyHVEWyY2tZ5Rpump"
+     "symbol": "狗来",
+     "chain": "bsc",
+     "ca": "0xbd10310d477159f52b5d59919dcfad7b1f6a7777"
     },
     {
      "symbol": "BELG",
@@ -91,30 +112,9 @@
      "ca": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777"
     },
     {
-     "symbol": "QOGE",
-     "chain": "sol",
-     "ca": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump"
-    }
-   ]
-  },
-  {
-   "name": "跨链老梗回锅潮",
-   "desc": "BTC、RATS、RUNES等老叙事符号重新上线，资金试盘意味浓，主打怀旧与低吸。",
-   "tokens": [
-    {
-     "symbol": "BITCOIN",
-     "chain": "sol",
-     "ca": "EuY7PtoCrzjkuikJLUPZFU7YMZvQSrAqR3Ce3kZwmZkc"
-    },
-    {
-     "symbol": "RATS",
+     "symbol": "Chihuahua",
      "chain": "bsc",
-     "ca": "0x69c98386f337109d5e3afc734a8c07c4251f6666"
-    },
-    {
-     "symbol": "RUNES",
-     "chain": "sol",
-     "ca": "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH"
+     "ca": "0xaa9a4e82badac1be6ab98a94ac5ec65ee5427777"
     }
    ]
   }
