@@ -1,73 +1,10 @@
 {
- "updated_at": "2026-12-10T20:53:34.353+08:00",
+ "updated_at": "2026-12-11T00:00:06.860+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "狗系叙事强势登陆",
-   "desc": "狗哥单日吸金近800万，带动BSC与Solana狗系跟风盘，情绪从单点扩散到板块。",
-   "tokens": [
-    {
-     "symbol": "狗哥",
-     "chain": "bsc",
-     "ca": "0xa972b54d70dd704727087801cfe95b7ebeb07777"
-    },
-    {
-     "symbol": "BELG",
-     "chain": "bsc",
-     "ca": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777"
-    },
-    {
-     "symbol": "HYPNOTOAD",
-     "chain": "sol",
-     "ca": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"
-    }
-   ]
-  },
-  {
-   "name": "量子概念抢跑潮",
-   "desc": "量子前缀集中上线，QEPE、QCZ、QTC短时放量，资金在叙事标签上做快速轮动。",
-   "tokens": [
-    {
-     "symbol": "QEPE",
-     "chain": "sol",
-     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
-    },
-    {
-     "symbol": "QCZ",
-     "chain": "bsc",
-     "ca": "0x41c91663d850b799bcf64c2c86cf02b312e67777"
-    },
-    {
-     "symbol": "QTC",
-     "chain": "sol",
-     "ca": "9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump"
-    }
-   ]
-  },
-  {
-   "name": "陌生人社交点火",
-   "desc": "TWO与TWODRAWERS短时冲量，moots-chat跟涨，社交/关系类题材成Solana新热点。",
-   "tokens": [
-    {
-     "symbol": "TWO",
-     "chain": "sol",
-     "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"
-    },
-    {
-     "symbol": "TWODRAWERS",
-     "chain": "sol",
-     "ca": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ"
-    },
-    {
-     "symbol": "MOOTS",
-     "chain": "sol",
-     "ca": "5ToS6BfYcgAyEDXMDHzvSCAGuYqSCCedXW63gZFfpump"
-    }
-   ]
-  },
-  {
    "name": "亚洲叙事觉醒潮",
-   "desc": "ALM领涨亚洲主题，团结类meme接力，BSC上区域性情绪盘明显升温。",
+   "desc": "BSC上亚洲身份与情绪叙事接力点火，ALM以千万级量领跑，社区型meme资金正沿BSC外溢。",
    "tokens": [
     {
      "symbol": "ALM",
@@ -75,51 +12,109 @@
      "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
     },
     {
-     "symbol": "团结人生",
+     "symbol": "狗哥",
      "chain": "bsc",
-     "ca": "0x83f2223aaf8a01e433eaed48dd424cb0e8b37777"
+     "ca": "0xa972b54d70dd704727087801cfe95b7ebeb07777"
     },
     {
      "symbol": "团结",
      "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
+     "ca": "0x24b9d420319700563434031e3c7a91587b6cffff"
     }
    ]
   },
   {
-   "name": "猫咪meme接力狂欢",
-   "desc": "暴走猫咪与CATE分占BSC、ETH，猫咪题材低量试盘，社区自传播特征明显。",
+   "name": "Solana新盘狂欢",
+   "desc": "Solana短时上线密集，TWO、durio等新符号快速吸金，抢跑资金偏好分钟级新盘博弈。",
    "tokens": [
     {
-     "symbol": "暴走猫咪",
-     "chain": "bsc",
-     "ca": "0x3deb7f7a2c3b462e49effebe07d55f91dc3e7777"
+     "symbol": "TWO",
+     "chain": "sol",
+     "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"
     },
     {
-     "symbol": "CATE",
-     "chain": "bsc",
-     "ca": "0x8dd1e6f92851a81571a45b821256d4f8168180f2"
+     "symbol": "durio",
+     "chain": "sol",
+     "ca": "6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump"
+    },
+    {
+     "symbol": "Calypso",
+     "chain": "sol",
+     "ca": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump"
     }
    ]
   },
   {
-   "name": "Solana妖币席卷",
-   "desc": "Snowball、HOLD、HYPNOTOAD密集上线即放量，Solana短周期打新资金持续活跃。",
+   "name": "量子青蛙新风潮",
+   "desc": "量子+Pepe复合题材在Solana与以太同步发酵，QEPE、VEPE形成跨链呼应，资金试探性建仓。",
    "tokens": [
     {
-     "symbol": "Snowball",
+     "symbol": "QEPE",
      "chain": "sol",
-     "ca": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump"
+     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+    },
+    {
+     "symbol": "VEPE",
+     "chain": "bsc",
+     "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
+    }
+   ]
+  },
+  {
+   "name": "暴富一次情绪点火",
+   "desc": "“只富一次”类口号叙事集体抢跑，1与RICH短时高量，情绪型资金追逐谐音与口号符号。",
+   "tokens": [
+    {
+     "symbol": "1",
+     "chain": "sol",
+     "ca": "DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump"
+    },
+    {
+     "symbol": "RICH",
+     "chain": "sol",
+     "ca": "3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump"
     },
     {
      "symbol": "HOLD",
      "chain": "sol",
      "ca": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump"
+    }
+   ]
+  },
+  {
+   "name": "比特币宝宝接力",
+   "desc": "BTC衍生meme在Solana延续热度，BABYBTC上线即放量，小市值资金接力主流符号变体。",
+   "tokens": [
+    {
+     "symbol": "BABYBTC",
+     "chain": "sol",
+     "ca": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH"
     },
     {
-     "symbol": "HYPNOTOAD",
+     "symbol": "QBIT",
+     "chain": "rb",
+     "ca": "0xbfaa1484eaaa31413065d62d3837da6c30af9725"
+    }
+   ]
+  },
+  {
+   "name": "吉祥物叙事登陆",
+   "desc": "春晚吉祥物与动物系meme在BSC冒头，祥祥、BELG小量试盘，本土情绪题材开始抢跑。",
+   "tokens": [
+    {
+     "symbol": "祥祥",
+     "chain": "bsc",
+     "ca": "0xaccaf988e4d2fdfcb43d6794ecf10b4c8ca77777"
+    },
+    {
+     "symbol": "BELG",
+     "chain": "bsc",
+     "ca": "0xEb07E5468B38fBa7f59eD714378D51c0f5077777"
+    },
+    {
+     "symbol": "Manipulator",
      "chain": "sol",
-     "ca": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH"
+     "ca": "7XYVFu9eqWUSB8GDcgYHTJTPYfXbbfVxtStRfawSpump"
     }
    ]
   }
