@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T20:03:30.818+08:00",
+ "updated_at": "2026-12-11T20:29:14.660+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "多链双生叙事觉醒潮",
-   "desc": "同名双生项目在多链同步开盘，BSC主池承接大额资金，Solana侧跟风补涨，跨链叙事又被搬上台面。",
+   "name": "跨链双生叙事席卷",
+   "desc": "同名TWO双链同时上量，BSC端成交领跑、Solana端接力，资金在做跨链联动。",
    "tokens": [
     {
      "symbol": "TWO",
@@ -12,15 +12,15 @@
      "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
     },
     {
-     "symbol": "パンチ",
-     "chain": "sol",
-     "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
+     "symbol": "TWO",
+     "chain": "bsc",
+     "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
     }
    ]
   },
   {
    "name": "动物正义情绪点火",
-   "desc": "以动物保护与纪念为主题的Meme集中上线，资金借情绪快速涌入，短线换手极高。",
+   "desc": "以动物保护与悼念为情绪锚，Solana端短时涌入大量买盘，题材共鸣强。",
    "tokens": [
     {
      "symbol": "パンチ",
@@ -40,24 +40,29 @@
    ]
   },
   {
-   "name": "预测市场吉祥物狂欢",
-   "desc": "预测类平台的吉祥物与周边Meme接力登场，BSC新盘频繁，资金在同类题材间快速轮动。",
+   "name": "Meme吉祥物狂欢",
+   "desc": "山羊、猫咪、青蛙类吉祥物币密集上线，BSC与Solana小盘轮动抢筹。",
    "tokens": [
     {
-     "symbol": "JELLY",
+     "symbol": "GOATIE",
      "chain": "bsc",
-     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
+     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
     },
     {
-     "symbol": "pipi",
+     "symbol": "气泡小猫",
      "chain": "bsc",
-     "ca": "0xdecf738644537610605e1750824d0b26b6e87777"
+     "ca": "0x023deabd8b3b5f80c56463302cfbe51ca1b27777"
+    },
+    {
+     "symbol": "MOONCAT",
+     "chain": "sol",
+     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
     }
    ]
   },
   {
-   "name": "量子青蛙新风潮",
-   "desc": "量子概念叠加Pepe系Meme再度被翻炒，Solana新盘抢跑明显，小资金试错为主。",
+   "name": "量子概念新风潮",
+   "desc": "量子叙事从老币扩散到新盘，Solana与BSC同步出现相关标的，资金试水。",
    "tokens": [
     {
      "symbol": "QLINK",
@@ -77,39 +82,34 @@
    ]
   },
   {
-   "name": "猫咪萌系接力",
-   "desc": "猫咪题材持续接力，BSC与Solana同步出现新猫盘，社区传播带动短线买盘。",
+   "name": "AI币叙事再觉醒",
+   "desc": "AI主题新币短时放量，Solana端承接主要资金，属于题材惯性接力。",
    "tokens": [
     {
-     "symbol": "MOONCAT",
+     "symbol": "AICOIN",
      "chain": "sol",
-     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+     "ca": "257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump"
     },
     {
-     "symbol": "气泡小猫",
-     "chain": "bsc",
-     "ca": "0x023deabd8b3b5f80c56463302cfbe51ca1b27777"
-    },
-    {
-     "symbol": "GOATIE",
-     "chain": "bsc",
-     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
+     "symbol": "CLAWDE",
+     "chain": "rb",
+     "ca": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18"
     }
    ]
   },
   {
-   "name": "节日行情抢跑",
-   "desc": "圣诞与节日预期被提前定价，相关概念盘小量上线，资金以埋伏和抢跑为主。",
+   "name": "俄语群落强势登陆",
+   "desc": "俄语系命名币在BSC集中冒头，成交量快速抬升，群落自嗨特征明显。",
    "tokens": [
     {
-     "symbol": "SantaRally",
+     "symbol": "Пампух",
      "chain": "bsc",
-     "ca": "0xFdF89ccDC11Bd647846C9ce0A7801d3582BB7777"
+     "ca": "0x32e7ef8608b51db0acd08959543a7521839f7777"
     },
     {
-     "symbol": "CALYPSO",
-     "chain": "rb",
-     "ca": "0xb1d3ea3466d3b0598d2f7a308840965a3b771e18"
+     "symbol": "AYKANYSH",
+     "chain": "bsc",
+     "ca": "0xc91f0754b0ce6ca48665501b03d9127cfcaa7777"
     }
    ]
   }
