@@ -1,37 +1,32 @@
 {
- "updated_at": "2026-12-11T12:01:43.559+08:00",
+ "updated_at": "2026-12-11T12:37:45.005+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana猫咪狂欢",
-   "desc": "MOONCAT两小时吸金近1500万，Minechy、Sasha等猫系Meme集体抢跑，资金正围绕猫咪叙事高频轮动。",
+   "name": "Solana新币抢跑潮",
+   "desc": "Solana 短时密集上线，资金快速轮动抢跑，分钟级新盘承接主要成交量。",
    "tokens": [
     {
-     "symbol": "MOONCAT",
+     "symbol": "Neurafarm",
      "chain": "sol",
-     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+     "ca": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump"
     },
     {
-     "symbol": "Minechy",
+     "symbol": "7",
      "chain": "sol",
-     "ca": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump"
+     "ca": "B98pj8dr5A11kZMZhyFwVP4uoKhUwKEXBxWVBPgbpump"
     },
     {
-     "symbol": "Sasha",
+     "symbol": "ONE",
      "chain": "sol",
-     "ca": "7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh"
+     "ca": "CSpPAqVDooTHV4f1PGBFQ2qUV4J2We5QButSshfKpump"
     }
    ]
   },
   {
-   "name": "量子Meme新风潮",
-   "desc": "QEPE、QLAUDIA、QWOJAK扎堆上线，量子概念被套进Pepe与Wojak模板，小资金试水情绪浓厚。",
+   "name": "量子概念狂欢",
+   "desc": "量子前缀 meme 扎堆出现，资金围绕同一叙事多点开花，形成群落效应。",
    "tokens": [
-    {
-     "symbol": "QEPE",
-     "chain": "sol",
-     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
-    },
     {
      "symbol": "QLAUDIA",
      "chain": "sol",
@@ -41,65 +36,54 @@
      "symbol": "QWOJAK",
      "chain": "sol",
      "ca": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump"
+    },
+    {
+     "symbol": "QEPE",
+     "chain": "sol",
+     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
     }
    ]
   },
   {
-   "name": "BSC土狗接力点火",
-   "desc": "筷子、绿头鱼、波比短时密集上线，BSC中文Meme群落在低量级里接力点火，博彩情绪明显。",
+   "name": "猫咪叙事再接力",
+   "desc": "猫系 meme 在 Solana 与 BSC 同步发酵，资金接力推高短线热度。",
    "tokens": [
+    {
+     "symbol": "MOONCAT",
+     "chain": "sol",
+     "ca": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a"
+    },
+    {
+     "symbol": "PUMPCHAN",
+     "chain": "sol",
+     "ca": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump"
+    }
+   ]
+  },
+  {
+   "name": "中国情绪强势登陆",
+   "desc": "中文叙事币集中冒头，情绪驱动明显，BSC 上出现群体性跟风盘。",
+   "tokens": [
+    {
+     "symbol": "中国第一",
+     "chain": "bsc",
+     "ca": "0x0172bb48936fcc6eec6f039fe04f5e281e297777"
+    },
     {
      "symbol": "筷子",
      "chain": "bsc",
      "ca": "0x2de973b1d2ca6829e3c5da73ac3898809bf67777"
     },
     {
-     "symbol": "绿头鱼",
+     "symbol": "团结",
      "chain": "bsc",
-     "ca": "0x37f2cf72eed3a6f39663e1f4af649d96dd0e7777"
-    },
-    {
-     "symbol": "波比",
-     "chain": "bsc",
-     "ca": "0x9bcc9df5e9320e74cd02db6bf0a1b152811d7777"
-    }
-   ]
-  },
-  {
-   "name": "信仰叙事再觉醒",
-   "desc": "BELIEVE与OPENFACE主打信念与面孔题材，Solana新盘用情绪标签聚拢早期筹码，成交快速放大。",
-   "tokens": [
-    {
-     "symbol": "BELIEVE",
-     "chain": "sol",
-     "ca": "CPVFQw2sXnQ3w1H4vjXpkbGC6ZXY45FeZu3rHj3XSyui"
-    },
-    {
-     "symbol": "OPENFACE",
-     "chain": "sol",
-     "ca": "6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump"
-    }
-   ]
-  },
-  {
-   "name": "Pepe衍生抢跑潮",
-   "desc": "VEPE、BITPE延续Pepe变体路线，以太与Solana双链并行，资金在经典IP衍生上抢先手。",
-   "tokens": [
-    {
-     "symbol": "VEPE",
-     "chain": "bsc",
-     "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
-    },
-    {
-     "symbol": "BITPE",
-     "chain": "sol",
-     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
+     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
     }
    ]
   },
   {
    "name": "亚洲叙事觉醒潮",
-   "desc": "ALM、AYKANYSH、团结等亚洲与团结主题在BSC冒头，量能偏小但群落标签清晰，情绪试探性升温。",
+   "desc": "亚洲主题标签获资金关注，BSC 与 Robinhood 侧同步出现试探性买盘。",
    "tokens": [
     {
      "symbol": "ALM",
@@ -112,9 +96,25 @@
      "ca": "0xf1968bea106e7f7411994fe00e37de08af747777"
     },
     {
-     "symbol": "团结",
-     "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
+     "symbol": "CALYPSO",
+     "chain": "rb",
+     "ca": "0xb1d3ea3466d3b0598d2f7a308840965a3b771e18"
+    }
+   ]
+  },
+  {
+   "name": "比特币衍生新风潮",
+   "desc": "以比特币为母题的衍生 meme 持续吸金，资金偏好熟悉符号的变体。",
+   "tokens": [
+    {
+     "symbol": "BITPE",
+     "chain": "sol",
+     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
+    },
+    {
+     "symbol": "CLAVTOSHI",
+     "chain": "sol",
+     "ca": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump"
     }
    ]
   }
