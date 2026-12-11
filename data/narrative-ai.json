@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-11T20:29:14.660+08:00",
+ "updated_at": "2026-12-11T20:55:01.943+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "跨链双生叙事席卷",
-   "desc": "同名TWO双链同时上量，BSC端成交领跑、Solana端接力，资金在做跨链联动。",
+   "name": "跨链双生叙事",
+   "desc": "同名代币在BSC与Solana双链同步上线，BSC侧成交量碾压Solana侧，资金明显向低费链倾斜。",
    "tokens": [
     {
      "symbol": "TWO",
@@ -12,15 +12,15 @@
      "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
     },
     {
-     "symbol": "TWO",
-     "chain": "bsc",
-     "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
+     "symbol": "BITPE",
+     "chain": "sol",
+     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
     }
    ]
   },
   {
-   "name": "动物正义情绪点火",
-   "desc": "以动物保护与悼念为情绪锚，Solana端短时涌入大量买盘，题材共鸣强。",
+   "name": "正义叙事再点火",
+   "desc": "围绕动物受害事件的正义主题币接连涌现，パンチ系多链开花，情绪驱动短线资金快速接力。",
    "tokens": [
     {
      "symbol": "パンチ",
@@ -28,88 +28,98 @@
      "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
     },
     {
-     "symbol": "PETA",
+     "symbol": "Punch",
      "chain": "sol",
-     "ca": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump"
+     "ca": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
     },
     {
      "symbol": "Punch",
-     "chain": "bsc",
-     "ca": "0xf5033e7c6b8ec3823b1f5443ec874bc488c87777"
+     "chain": "sol",
+     "ca": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
     }
    ]
   },
   {
-   "name": "Meme吉祥物狂欢",
-   "desc": "山羊、猫咪、青蛙类吉祥物币密集上线，BSC与Solana小盘轮动抢筹。",
+   "name": "青蛙系复古回潮",
+   "desc": "Pepe衍生与量子概念青蛙扎堆上线，老meme换新皮，资金试探性抢跑小市值标的。",
    "tokens": [
-    {
-     "symbol": "GOATIE",
-     "chain": "bsc",
-     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
-    },
-    {
-     "symbol": "气泡小猫",
-     "chain": "bsc",
-     "ca": "0x023deabd8b3b5f80c56463302cfbe51ca1b27777"
-    },
-    {
-     "symbol": "MOONCAT",
-     "chain": "sol",
-     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
-    }
-   ]
-  },
-  {
-   "name": "量子概念新风潮",
-   "desc": "量子叙事从老币扩散到新盘，Solana与BSC同步出现相关标的，资金试水。",
-   "tokens": [
-    {
-     "symbol": "QLINK",
-     "chain": "sol",
-     "ca": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump"
-    },
     {
      "symbol": "QEPE",
      "chain": "sol",
      "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
     },
     {
-     "symbol": "QARC",
+     "symbol": "VEPE",
      "chain": "bsc",
-     "ca": "0x06533a0F294677fF00d0f3e27DC5836EEfb77777"
+     "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
+    },
+    {
+     "symbol": "페페",
+     "chain": "bsc",
+     "ca": "0xb6472745825F13306cbFFe56bD1552626f027777"
     }
    ]
   },
   {
-   "name": "AI币叙事再觉醒",
-   "desc": "AI主题新币短时放量，Solana端承接主要资金，属于题材惯性接力。",
+   "name": "AI提示词新风潮",
+   "desc": "AI Agent与提示词概念币集中冒头，Calypso系跨链联动，叙事围绕智能体人格化展开。",
    "tokens": [
     {
-     "symbol": "AICOIN",
+     "symbol": "xQc",
      "chain": "sol",
-     "ca": "257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump"
+     "ca": "258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump"
     },
     {
-     "symbol": "CLAWDE",
-     "chain": "rb",
-     "ca": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18"
+     "symbol": "Calypso",
+     "chain": "sol",
+     "ca": "AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump"
+    },
+    {
+     "symbol": "Calypso",
+     "chain": "sol",
+     "ca": "AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump"
     }
    ]
   },
   {
-   "name": "俄语群落强势登陆",
-   "desc": "俄语系命名币在BSC集中冒头，成交量快速抬升，群落自嗨特征明显。",
+   "name": "猫咪萌宠狂欢",
+   "desc": "猫主题meme与预测类萌宠币同步走热，社区型资金偏好低门槛、高传播性的动物叙事。",
    "tokens": [
     {
-     "symbol": "Пампух",
-     "chain": "bsc",
-     "ca": "0x32e7ef8608b51db0acd08959543a7521839f7777"
+     "symbol": "MOONCAT",
+     "chain": "sol",
+     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
     },
     {
-     "symbol": "AYKANYSH",
+     "symbol": "JELLY",
      "chain": "bsc",
-     "ca": "0xc91f0754b0ce6ca48665501b03d9127cfcaa7777"
+     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
+    },
+    {
+     "symbol": "pipi",
+     "chain": "bsc",
+     "ca": "0xdecf738644537610605e1750824d0b26b6e87777"
+    }
+   ]
+  },
+  {
+   "name": "韩语群落觉醒潮",
+   "desc": "韩文符号与韩系meme密集登陆Solana，本土社群情绪外溢，短线成交量快速放大。",
+   "tokens": [
+    {
+     "symbol": "짤코인",
+     "chain": "sol",
+     "ca": "8ZsGYxQAMK3LgTGiGQEhdRrjA4Mn5a76ZB1HEcXupump"
+    },
+    {
+     "symbol": "GOATIE",
+     "chain": "bsc",
+     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
+    },
+    {
+     "symbol": "GOAT",
+     "chain": "sol",
+     "ca": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump"
     }
    ]
   }
