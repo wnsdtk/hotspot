@@ -1,10 +1,14 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T22:00:48.408730+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:02:05.799448+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
       "themes": [
+        {
+          "text": "#$ALM 聪明钱扎堆",
+          "hits": 12
+        },
         {
           "text": "#新币发行加速",
           "hits": 12
@@ -14,23 +18,25 @@
           "hits": 8
         },
         {
-          "text": "#$1 同名代币",
-          "hits": 4
+          "text": "#BSC链新币最密集",
+          "hits": 3
         },
         {
-          "text": "#$401k 同名代币",
+          "text": "#$MOONCAT 同名代币",
           "hits": 2
         },
         {
-          "text": "#$HOLD 同名代币",
-          "hits": 2
-        },
-        {
-          "text": "#$QEPE 同名代币",
-          "hits": 2
+          "text": "#$ClearST 同名代币",
+          "hits": 1
         }
       ],
       "coins": [
+        {
+          "symbol": "$ALM",
+          "chain": "bsc",
+          "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
+          "hits": 12
+        },
         {
           "symbol": "$QEPE",
           "chain": "sol",
@@ -38,83 +44,61 @@
           "hits": 7
         },
         {
-          "symbol": "$1",
+          "symbol": "$MOONCAT",
           "chain": "sol",
-          "ca": "AevQraDZtzR9LWxZcmJMiKGqHHWW9JMbfy4ihqpNpump",
-          "hits": 4
-        },
-        {
-          "symbol": "$CAT",
-          "chain": "sol",
-          "ca": "9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat",
-          "hits": 3
-        }
-      ]
-    },
-    "evening": {
-      "themes": [
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 10
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 9
-        },
-        {
-          "text": "#$AC 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$DEBTDOG 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$QEPE",
-          "chain": "sol",
-          "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-          "hits": 9
-        },
-        {
-          "symbol": "$1",
-          "chain": "bsc",
-          "ca": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
-          "hits": 4
-        },
-        {
-          "symbol": "$BAKE",
-          "chain": "bsc",
-          "ca": "0x5aa85056d1b0732b879ec549db676d9435c0ffff",
-          "hits": 4
+          "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+          "hits": 5
         }
       ]
     }
   },
   "tags": [
     {
+      "text": "#$MOONCAT 同名代币",
+      "coin_symbol": "$MOONCAT",
+      "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "coin_chain": "sol"
+    },
+    {
+      "text": "#动物Meme持续发酵",
+      "coin_symbol": "$MOONCAT",
+      "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "coin_chain": "sol"
+    },
+    {
       "text": "#新币发行加速",
-      "coin_symbol": "$0xTraction",
-      "coin_ca": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+      "coin_symbol": "$Minechy",
+      "coin_ca": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump",
       "coin_chain": "sol"
     }
   ],
   "history": {
-    "2026-12-10": {
+    "2026-12-11": {
       "tags": [
         {
+          "text": "#$MOONCAT 同名代币",
+          "coin_symbol": "$MOONCAT",
+          "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+          "coin_chain": "sol"
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "coin_symbol": "$MOONCAT",
+          "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+          "coin_chain": "sol"
+        },
+        {
           "text": "#新币发行加速",
-          "coin_symbol": "$0xTraction",
-          "coin_ca": "8cwGRCNTL6FDUsyJ4UQLsrQdqk9fxv6TUSjALUVbpump",
+          "coin_symbol": "$Minechy",
+          "coin_ca": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump",
           "coin_chain": "sol"
         }
       ],
       "morning": [
+        {
+          "text": "#$ALM 聪明钱扎堆",
+          "hits": 12
+        },
         {
           "text": "#新币发行加速",
           "hits": 12
@@ -124,44 +108,19 @@
           "hits": 8
         },
         {
-          "text": "#$1 同名代币",
-          "hits": 4
+          "text": "#BSC链新币最密集",
+          "hits": 3
         },
         {
-          "text": "#$401k 同名代币",
+          "text": "#$MOONCAT 同名代币",
           "hits": 2
         },
         {
-          "text": "#$HOLD 同名代币",
-          "hits": 2
-        },
-        {
-          "text": "#$QEPE 同名代币",
-          "hits": 2
+          "text": "#$ClearST 同名代币",
+          "hits": 1
         }
       ],
-      "evening": [
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 10
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 9
-        },
-        {
-          "text": "#$AC 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$DEBTDOG 同名代币",
-          "hits": 1
-        }
-      ]
+      "evening": []
     }
   }
 }
