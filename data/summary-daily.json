@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T12:02:05.799448+08:00",
+  "generated_at": "2026-12-11T22:01:54.572113+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
@@ -50,25 +50,67 @@
           "hits": 5
         }
       ]
+    },
+    "evening": {
+      "themes": [
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$Punch 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#$MOONCAT 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$7 同名代币",
+          "hits": 1
+        }
+      ],
+      "coins": [
+        {
+          "symbol": "$QEPE",
+          "chain": "sol",
+          "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+          "hits": 7
+        },
+        {
+          "symbol": "$MOONCAT",
+          "chain": "sol",
+          "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+          "hits": 5
+        },
+        {
+          "symbol": "$パンチ",
+          "chain": "sol",
+          "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+          "hits": 3
+        }
+      ]
     }
   },
   "tags": [
     {
-      "text": "#$MOONCAT 同名代币",
-      "coin_symbol": "$MOONCAT",
-      "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-      "coin_chain": "sol"
-    },
-    {
-      "text": "#动物Meme持续发酵",
-      "coin_symbol": "$MOONCAT",
-      "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-      "coin_chain": "sol"
+      "text": "#BSC链新币最密集",
+      "coin_symbol": "$WWMI",
+      "coin_ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777",
+      "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$Minechy",
-      "coin_ca": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump",
+      "coin_symbol": "$Pnut",
+      "coin_ca": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
       "coin_chain": "sol"
     }
   ],
@@ -76,21 +118,15 @@
     "2026-12-11": {
       "tags": [
         {
-          "text": "#$MOONCAT 同名代币",
-          "coin_symbol": "$MOONCAT",
-          "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#动物Meme持续发酵",
-          "coin_symbol": "$MOONCAT",
-          "coin_ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-          "coin_chain": "sol"
+          "text": "#BSC链新币最密集",
+          "coin_symbol": "$WWMI",
+          "coin_ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777",
+          "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$Minechy",
-          "coin_ca": "38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump",
+          "coin_symbol": "$Pnut",
+          "coin_ca": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
           "coin_chain": "sol"
         }
       ],
@@ -120,7 +156,32 @@
           "hits": 1
         }
       ],
-      "evening": []
+      "evening": [
+        {
+          "text": "#动物Meme持续发酵",
+          "hits": 10
+        },
+        {
+          "text": "#新币发行加速",
+          "hits": 10
+        },
+        {
+          "text": "#BSC链新币最密集",
+          "hits": 8
+        },
+        {
+          "text": "#$Punch 同名代币",
+          "hits": 3
+        },
+        {
+          "text": "#$MOONCAT 同名代币",
+          "hits": 2
+        },
+        {
+          "text": "#$7 同名代币",
+          "hits": 1
+        }
+      ]
     }
   }
 }
