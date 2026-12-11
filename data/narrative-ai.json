@@ -1,26 +1,31 @@
 {
- "updated_at": "2026-12-11T20:55:01.943+08:00",
+ "updated_at": "2026-12-12T00:00:33.336+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "跨链双生叙事",
-   "desc": "同名代币在BSC与Solana双链同步上线，BSC侧成交量碾压Solana侧，资金明显向低费链倾斜。",
+   "name": "Solana新币狂欢",
+   "desc": "Solana 仍是新币主战场，BULLISH、Wobbling 等上线即爆量，短线资金高频抢跑。",
    "tokens": [
     {
-     "symbol": "TWO",
-     "chain": "bsc",
-     "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
+     "symbol": "BULLISH",
+     "chain": "sol",
+     "ca": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump"
     },
     {
-     "symbol": "BITPE",
+     "symbol": "Wobbling",
      "chain": "sol",
-     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
+     "ca": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump"
+    },
+    {
+     "symbol": "LACY",
+     "chain": "sol",
+     "ca": "9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump"
     }
    ]
   },
   {
    "name": "正义叙事再点火",
-   "desc": "围绕动物受害事件的正义主题币接连涌现，パンチ系多链开花，情绪驱动短线资金快速接力。",
+   "desc": "围绕 Punch 的正义/纪念题材多链接力，Solana 与 BSC 同步发酵，情绪盘快速聚集。",
    "tokens": [
     {
      "symbol": "パンチ",
@@ -28,62 +33,62 @@
      "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
     },
     {
-     "symbol": "Punch",
+     "symbol": "PUNCH",
      "chain": "sol",
-     "ca": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
+     "ca": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"
     },
     {
-     "symbol": "Punch",
+     "symbol": "PUNCH",
      "chain": "sol",
-     "ca": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
+     "ca": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"
     }
    ]
   },
   {
-   "name": "青蛙系复古回潮",
-   "desc": "Pepe衍生与量子概念青蛙扎堆上线，老meme换新皮，资金试探性抢跑小市值标的。",
+   "name": "比特币概念新风潮",
+   "desc": "BTC 衍生叙事在 Solana 与 BSC 双线登陆，BWBF、BITPE 承接比特币话题资金。",
    "tokens": [
     {
-     "symbol": "QEPE",
+     "symbol": "BWBF",
+     "chain": "bsc",
+     "ca": "0x7379ca5f97b23fd05a7e7ffd85e5de075ea97777"
+    },
+    {
+     "symbol": "BITPE",
      "chain": "sol",
-     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
     },
     {
      "symbol": "VEPE",
      "chain": "bsc",
      "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
-    },
-    {
-     "symbol": "페페",
-     "chain": "bsc",
-     "ca": "0xb6472745825F13306cbFFe56bD1552626f027777"
     }
    ]
   },
   {
-   "name": "AI提示词新风潮",
-   "desc": "AI Agent与提示词概念币集中冒头，Calypso系跨链联动，叙事围绕智能体人格化展开。",
+   "name": "BSC 妖星强势登陆",
+   "desc": "BSC 新盘密集上线，PIXIU、Shippy 等小市值高换手，短线资金快进快出。",
    "tokens": [
     {
-     "symbol": "xQc",
-     "chain": "sol",
-     "ca": "258Aex5rd2F7jHpyuVJbvsVd8gFprLftDSv7gM3spump"
+     "symbol": "PIXIU",
+     "chain": "bsc",
+     "ca": "0x49f4ffb32ca03aeec564b4d808515133fcd77777"
     },
     {
-     "symbol": "Calypso",
-     "chain": "sol",
-     "ca": "AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump"
+     "symbol": "Shippy",
+     "chain": "bsc",
+     "ca": "0x95af0bb31966c4a4654c3ef95cc7e2f22a6b4444"
     },
     {
-     "symbol": "Calypso",
-     "chain": "sol",
-     "ca": "AdW4qU98pBxMYfSvrRAuLGdim6jgamnqqaM77JH1pump"
+     "symbol": "JELLY",
+     "chain": "bsc",
+     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
     }
    ]
   },
   {
-   "name": "猫咪萌宠狂欢",
-   "desc": "猫主题meme与预测类萌宠币同步走热，社区型资金偏好低门槛、高传播性的动物叙事。",
+   "name": "猫咪萌宠接力潮",
+   "desc": "猫与萌宠题材持续接力，MOONCAT、GOATIE 承接社区情绪与 meme 资金。",
    "tokens": [
     {
      "symbol": "MOONCAT",
@@ -91,35 +96,35 @@
      "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
     },
     {
-     "symbol": "JELLY",
+     "symbol": "GOATIE",
      "chain": "bsc",
-     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
+     "ca": "0xc0AA11F02d371510CFf1e09FFB5fB1da5ffe7777"
     },
     {
-     "symbol": "pipi",
+     "symbol": "FROG",
      "chain": "bsc",
-     "ca": "0xdecf738644537610605e1750824d0b26b6e87777"
+     "ca": "0x84d29ebf1ee69fc79031cb308f11d3fd3be4ffff"
     }
    ]
   },
   {
-   "name": "韩语群落觉醒潮",
-   "desc": "韩文符号与韩系meme密集登陆Solana，本土社群情绪外溢，短线成交量快速放大。",
+   "name": "社群口号觉醒潮",
+   "desc": "口号型社区币抬头，团结、WWMI 等以情绪凝聚资金，传播驱动明显。",
    "tokens": [
     {
-     "symbol": "짤코인",
-     "chain": "sol",
-     "ca": "8ZsGYxQAMK3LgTGiGQEhdRrjA4Mn5a76ZB1HEcXupump"
-    },
-    {
-     "symbol": "GOATIE",
+     "symbol": "团结",
      "chain": "bsc",
-     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
+     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
     },
     {
-     "symbol": "GOAT",
+     "symbol": "WWMI",
+     "chain": "bsc",
+     "ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777"
+    },
+    {
+     "symbol": "BAGWORK",
      "chain": "sol",
-     "ca": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump"
+     "ca": "C98x8g2JPacmJMStXdhUyXgcB9f17Pk1Ku8cMTTBpump"
     }
    ]
   }
