@@ -1,120 +1,115 @@
 {
- "updated_at": "2026-12-11T12:37:45.005+08:00",
+ "updated_at": "2026-12-11T20:03:30.818+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新币抢跑潮",
-   "desc": "Solana 短时密集上线，资金快速轮动抢跑，分钟级新盘承接主要成交量。",
+   "name": "多链双生叙事觉醒潮",
+   "desc": "同名双生项目在多链同步开盘，BSC主池承接大额资金，Solana侧跟风补涨，跨链叙事又被搬上台面。",
    "tokens": [
     {
-     "symbol": "Neurafarm",
-     "chain": "sol",
-     "ca": "FQUKnCHrV7rrwwG42buwQSeqNTTta5dbeMaHpvtApump"
+     "symbol": "TWO",
+     "chain": "bsc",
+     "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C"
     },
     {
-     "symbol": "7",
+     "symbol": "パンチ",
      "chain": "sol",
-     "ca": "B98pj8dr5A11kZMZhyFwVP4uoKhUwKEXBxWVBPgbpump"
-    },
-    {
-     "symbol": "ONE",
-     "chain": "sol",
-     "ca": "CSpPAqVDooTHV4f1PGBFQ2qUV4J2We5QButSshfKpump"
+     "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
     }
    ]
   },
   {
-   "name": "量子概念狂欢",
-   "desc": "量子前缀 meme 扎堆出现，资金围绕同一叙事多点开花，形成群落效应。",
+   "name": "动物正义情绪点火",
+   "desc": "以动物保护与纪念为主题的Meme集中上线，资金借情绪快速涌入，短线换手极高。",
    "tokens": [
     {
-     "symbol": "QLAUDIA",
+     "symbol": "パンチ",
      "chain": "sol",
-     "ca": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump"
+     "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
     },
     {
-     "symbol": "QWOJAK",
+     "symbol": "PETA",
      "chain": "sol",
-     "ca": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump"
+     "ca": "KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump"
+    },
+    {
+     "symbol": "Punch",
+     "chain": "bsc",
+     "ca": "0xf5033e7c6b8ec3823b1f5443ec874bc488c87777"
+    }
+   ]
+  },
+  {
+   "name": "预测市场吉祥物狂欢",
+   "desc": "预测类平台的吉祥物与周边Meme接力登场，BSC新盘频繁，资金在同类题材间快速轮动。",
+   "tokens": [
+    {
+     "symbol": "JELLY",
+     "chain": "bsc",
+     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
+    },
+    {
+     "symbol": "pipi",
+     "chain": "bsc",
+     "ca": "0xdecf738644537610605e1750824d0b26b6e87777"
+    }
+   ]
+  },
+  {
+   "name": "量子青蛙新风潮",
+   "desc": "量子概念叠加Pepe系Meme再度被翻炒，Solana新盘抢跑明显，小资金试错为主。",
+   "tokens": [
+    {
+     "symbol": "QLINK",
+     "chain": "sol",
+     "ca": "E6TPTgpWvi4yFrpKEkPZgPhhKhpSz3BAGAF7GTPTpump"
     },
     {
      "symbol": "QEPE",
      "chain": "sol",
      "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+    },
+    {
+     "symbol": "QARC",
+     "chain": "bsc",
+     "ca": "0x06533a0F294677fF00d0f3e27DC5836EEfb77777"
     }
    ]
   },
   {
-   "name": "猫咪叙事再接力",
-   "desc": "猫系 meme 在 Solana 与 BSC 同步发酵，资金接力推高短线热度。",
+   "name": "猫咪萌系接力",
+   "desc": "猫咪题材持续接力，BSC与Solana同步出现新猫盘，社区传播带动短线买盘。",
    "tokens": [
     {
      "symbol": "MOONCAT",
      "chain": "sol",
-     "ca": "4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a"
+     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
     },
     {
-     "symbol": "PUMPCHAN",
-     "chain": "sol",
-     "ca": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump"
+     "symbol": "气泡小猫",
+     "chain": "bsc",
+     "ca": "0x023deabd8b3b5f80c56463302cfbe51ca1b27777"
+    },
+    {
+     "symbol": "GOATIE",
+     "chain": "bsc",
+     "ca": "0xc0aa11f02d371510cff1e09ffb5fb1da5ffe7777"
     }
    ]
   },
   {
-   "name": "中国情绪强势登陆",
-   "desc": "中文叙事币集中冒头，情绪驱动明显，BSC 上出现群体性跟风盘。",
+   "name": "节日行情抢跑",
+   "desc": "圣诞与节日预期被提前定价，相关概念盘小量上线，资金以埋伏和抢跑为主。",
    "tokens": [
     {
-     "symbol": "中国第一",
+     "symbol": "SantaRally",
      "chain": "bsc",
-     "ca": "0x0172bb48936fcc6eec6f039fe04f5e281e297777"
-    },
-    {
-     "symbol": "筷子",
-     "chain": "bsc",
-     "ca": "0x2de973b1d2ca6829e3c5da73ac3898809bf67777"
-    },
-    {
-     "symbol": "团结",
-     "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
-    }
-   ]
-  },
-  {
-   "name": "亚洲叙事觉醒潮",
-   "desc": "亚洲主题标签获资金关注，BSC 与 Robinhood 侧同步出现试探性买盘。",
-   "tokens": [
-    {
-     "symbol": "ALM",
-     "chain": "bsc",
-     "ca": "0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff"
-    },
-    {
-     "symbol": "AYKANYSH",
-     "chain": "bsc",
-     "ca": "0xf1968bea106e7f7411994fe00e37de08af747777"
+     "ca": "0xFdF89ccDC11Bd647846C9ce0A7801d3582BB7777"
     },
     {
      "symbol": "CALYPSO",
      "chain": "rb",
      "ca": "0xb1d3ea3466d3b0598d2f7a308840965a3b771e18"
-    }
-   ]
-  },
-  {
-   "name": "比特币衍生新风潮",
-   "desc": "以比特币为母题的衍生 meme 持续吸金，资金偏好熟悉符号的变体。",
-   "tokens": [
-    {
-     "symbol": "BITPE",
-     "chain": "sol",
-     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
-    },
-    {
-     "symbol": "CLAVTOSHI",
-     "chain": "sol",
-     "ca": "DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump"
     }
    ]
   }
