@@ -1,130 +1,110 @@
 {
- "updated_at": "2026-12-12T00:00:33.336+08:00",
+ "updated_at": "2026-12-12T12:04:54.866+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新币狂欢",
-   "desc": "Solana 仍是新币主战场，BULLISH、Wobbling 等上线即爆量，短线资金高频抢跑。",
+   "name": "BSC预言机强势登陆",
+   "desc": "BSC 上 predict 以 4300 万美元量级断层领跑，资金围绕预测/预言机题材集中下注，带动 BSC 新盘情绪回暖。",
    "tokens": [
     {
-     "symbol": "BULLISH",
-     "chain": "sol",
-     "ca": "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump"
-    },
-    {
-     "symbol": "Wobbling",
-     "chain": "sol",
-     "ca": "3RrPuMA5mhw1jc1PeX6YeKpVyeEhswCk3mEcutFjpump"
-    },
-    {
-     "symbol": "LACY",
-     "chain": "sol",
-     "ca": "9BPpWmh7mNjqBkXxApYGg8fswoDcCogzicSHyKivpump"
+     "symbol": "predict",
+     "chain": "bsc",
+     "ca": "0x8888cef3923385c7f90ade66d09f41fb16668888"
     }
    ]
   },
   {
-   "name": "正义叙事再点火",
-   "desc": "围绕 Punch 的正义/纪念题材多链接力，Solana 与 BSC 同步发酵，情绪盘快速聚集。",
+   "name": "Solana土狗极速狂欢",
+   "desc": "Solana 新盘上线即爆量，分钟级轮动加剧，资金在超早期叙事里高频博弈，情绪极度亢奋。",
    "tokens": [
     {
-     "symbol": "パンチ",
+     "symbol": "ashvane",
      "chain": "sol",
-     "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump"
+     "ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump"
     },
     {
-     "symbol": "PUNCH",
+     "symbol": "doge64",
      "chain": "sol",
-     "ca": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"
+     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
     },
     {
-     "symbol": "PUNCH",
+     "symbol": "Fog",
      "chain": "sol",
-     "ca": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc"
+     "ca": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW"
     }
    ]
   },
   {
-   "name": "比特币概念新风潮",
-   "desc": "BTC 衍生叙事在 Solana 与 BSC 双线登陆，BWBF、BITPE 承接比特币话题资金。",
+   "name": "Calypso叙事多链接力",
+   "desc": "Calypso 同名题材在 Solana、BSC、Robinhood 三链接力上线，资金呈跨链扩散式布局。",
    "tokens": [
     {
-     "symbol": "BWBF",
-     "chain": "bsc",
-     "ca": "0x7379ca5f97b23fd05a7e7ffd85e5de075ea97777"
-    },
-    {
-     "symbol": "BITPE",
+     "symbol": "CALYPSO",
      "chain": "sol",
-     "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump"
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     },
     {
-     "symbol": "VEPE",
-     "chain": "bsc",
-     "ca": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5"
-    }
-   ]
-  },
-  {
-   "name": "BSC 妖星强势登陆",
-   "desc": "BSC 新盘密集上线，PIXIU、Shippy 等小市值高换手，短线资金快进快出。",
-   "tokens": [
-    {
-     "symbol": "PIXIU",
-     "chain": "bsc",
-     "ca": "0x49f4ffb32ca03aeec564b4d808515133fcd77777"
-    },
-    {
-     "symbol": "Shippy",
-     "chain": "bsc",
-     "ca": "0x95af0bb31966c4a4654c3ef95cc7e2f22a6b4444"
-    },
-    {
-     "symbol": "JELLY",
-     "chain": "bsc",
-     "ca": "0xc7d32f34f68ec3eef386c1c923001ce992d47777"
-    }
-   ]
-  },
-  {
-   "name": "猫咪萌宠接力潮",
-   "desc": "猫与萌宠题材持续接力，MOONCAT、GOATIE 承接社区情绪与 meme 资金。",
-   "tokens": [
-    {
-     "symbol": "MOONCAT",
+     "symbol": "Calypsius",
      "chain": "sol",
-     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
-    },
-    {
-     "symbol": "GOATIE",
-     "chain": "bsc",
-     "ca": "0xc0AA11F02d371510CFf1e09FFB5fB1da5ffe7777"
-    },
-    {
-     "symbol": "FROG",
-     "chain": "bsc",
-     "ca": "0x84d29ebf1ee69fc79031cb308f11d3fd3be4ffff"
+     "ca": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump"
     }
    ]
   },
   {
-   "name": "社群口号觉醒潮",
-   "desc": "口号型社区币抬头，团结、WWMI 等以情绪凝聚资金，传播驱动明显。",
+   "name": "特朗普叙事再点火",
+   "desc": "Trump 系题材持续吸金，账户、节日等衍生玩法轮番登场，政治情绪仍是 Solana 的流量入口。",
    "tokens": [
+    {
+     "symbol": "TA",
+     "chain": "sol",
+     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
+    },
+    {
+     "symbol": "TRUMPMAS",
+     "chain": "sol",
+     "ca": "A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump"
+    },
+    {
+     "symbol": "ELON",
+     "chain": "sol",
+     "ca": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump"
+    }
+   ]
+  },
+  {
+   "name": "中文Meme觉醒潮",
+   "desc": "BSC 上中文符号与情绪梗密集上线，悟空、上车、团结等题材承接本地社群资金。",
+   "tokens": [
+    {
+     "symbol": "悟空",
+     "chain": "bsc",
+     "ca": "0x0ab913e1282818b70a5576f463f7a3b178537777"
+    },
+    {
+     "symbol": "上车",
+     "chain": "bsc",
+     "ca": "0x708832e065280a90b9466a1960eb098c69bf7777"
+    },
     {
      "symbol": "团结",
      "chain": "bsc",
      "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
-    },
+    }
+   ]
+  },
+  {
+   "name": "量子青蛙新风潮",
+   "desc": "量子+Pepe 的混搭叙事在 Solana 老盘上仍有残余资金，怀旧 Meme 与新概念嫁接。",
+   "tokens": [
     {
-     "symbol": "WWMI",
-     "chain": "bsc",
-     "ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777"
-    },
-    {
-     "symbol": "BAGWORK",
+     "symbol": "QEPE",
      "chain": "sol",
-     "ca": "C98x8g2JPacmJMStXdhUyXgcB9f17Pk1Ku8cMTTBpump"
+     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+    },
+    {
+     "symbol": "MoonPepe",
+     "chain": "sol",
+     "ca": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump"
     }
    ]
   }

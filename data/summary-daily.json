@@ -1,187 +1,138 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T22:01:54.572113+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:00:07.842902+08:00",
   "source": "tag-log",
   "periods": {
     "morning": {
       "themes": [
         {
-          "text": "#$ALM 聪明钱扎堆",
-          "hits": 12
-        },
-        {
           "text": "#新币发行加速",
           "hits": 12
         },
         {
           "text": "#动物Meme持续发酵",
-          "hits": 8
+          "hits": 11
+        },
+        {
+          "text": "#$CALYPSO 同名代币",
+          "hits": 7
         },
         {
           "text": "#BSC链新币最密集",
-          "hits": 3
+          "hits": 6
         },
         {
-          "text": "#$MOONCAT 同名代币",
+          "text": "#$柴犬 同名代币",
           "hits": 2
         },
         {
-          "text": "#$ClearST 同名代币",
-          "hits": 1
+          "text": "#$ELON 马斯克提及发酵",
+          "hits": 2
         }
       ],
       "coins": [
         {
-          "symbol": "$ALM",
-          "chain": "bsc",
-          "ca": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
-          "hits": 12
+          "symbol": "$CALYPSO",
+          "chain": "sol",
+          "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+          "hits": 9
         },
         {
           "symbol": "$QEPE",
           "chain": "sol",
           "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-          "hits": 7
+          "hits": 6
         },
         {
           "symbol": "$MOONCAT",
           "chain": "sol",
           "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
           "hits": 5
-        }
-      ]
-    },
-    "evening": {
-      "themes": [
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 10
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 8
-        },
-        {
-          "text": "#$Punch 同名代币",
-          "hits": 3
-        },
-        {
-          "text": "#$MOONCAT 同名代币",
-          "hits": 2
-        },
-        {
-          "text": "#$7 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$QEPE",
-          "chain": "sol",
-          "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-          "hits": 7
-        },
-        {
-          "symbol": "$MOONCAT",
-          "chain": "sol",
-          "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-          "hits": 5
-        },
-        {
-          "symbol": "$パンチ",
-          "chain": "sol",
-          "ca": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
-          "hits": 3
         }
       ]
     }
   },
   "tags": [
     {
+      "text": "#$CALYPSO 同名代币",
+      "coin_symbol": "$CALYPSO",
+      "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+      "coin_chain": "sol"
+    },
+    {
+      "text": "#动物Meme持续发酵",
+      "coin_symbol": "$QEPE",
+      "coin_ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "coin_chain": "sol"
+    },
+    {
       "text": "#BSC链新币最密集",
-      "coin_symbol": "$WWMI",
-      "coin_ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777",
+      "coin_symbol": "$¥",
+      "coin_ca": "0xb2bba46decec8e29df0e605be9760bf0d8c07777",
       "coin_chain": "bsc"
     },
     {
       "text": "#新币发行加速",
-      "coin_symbol": "$Pnut",
-      "coin_ca": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
+      "coin_symbol": "$ashvane",
+      "coin_ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump",
       "coin_chain": "sol"
     }
   ],
   "history": {
-    "2026-12-11": {
+    "2026-12-12": {
       "tags": [
         {
+          "text": "#$CALYPSO 同名代币",
+          "coin_symbol": "$CALYPSO",
+          "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+          "coin_chain": "sol"
+        },
+        {
+          "text": "#动物Meme持续发酵",
+          "coin_symbol": "$QEPE",
+          "coin_ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+          "coin_chain": "sol"
+        },
+        {
           "text": "#BSC链新币最密集",
-          "coin_symbol": "$WWMI",
-          "coin_ca": "0xf9fd79ce4efc6a4e6e42c17d0b56388288077777",
+          "coin_symbol": "$¥",
+          "coin_ca": "0xb2bba46decec8e29df0e605be9760bf0d8c07777",
           "coin_chain": "bsc"
         },
         {
           "text": "#新币发行加速",
-          "coin_symbol": "$Pnut",
-          "coin_ca": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
+          "coin_symbol": "$ashvane",
+          "coin_ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump",
           "coin_chain": "sol"
         }
       ],
       "morning": [
         {
-          "text": "#$ALM 聪明钱扎堆",
-          "hits": 12
-        },
-        {
           "text": "#新币发行加速",
           "hits": 12
         },
         {
           "text": "#动物Meme持续发酵",
-          "hits": 8
+          "hits": 11
+        },
+        {
+          "text": "#$CALYPSO 同名代币",
+          "hits": 7
         },
         {
           "text": "#BSC链新币最密集",
-          "hits": 3
+          "hits": 6
         },
         {
-          "text": "#$MOONCAT 同名代币",
+          "text": "#$柴犬 同名代币",
           "hits": 2
         },
         {
-          "text": "#$ClearST 同名代币",
-          "hits": 1
+          "text": "#$ELON 马斯克提及发酵",
+          "hits": 2
         }
       ],
-      "evening": [
-        {
-          "text": "#动物Meme持续发酵",
-          "hits": 10
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 10
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 8
-        },
-        {
-          "text": "#$Punch 同名代币",
-          "hits": 3
-        },
-        {
-          "text": "#$MOONCAT 同名代币",
-          "hits": 2
-        },
-        {
-          "text": "#$7 同名代币",
-          "hits": 1
-        }
-      ]
+      "evening": []
     }
   }
 }
