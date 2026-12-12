@@ -1,31 +1,21 @@
 {
- "updated_at": "2026-12-12T12:30:36.261+08:00",
+ "updated_at": "2026-12-12T12:55:49.678+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "预测叙事强势登陆",
-   "desc": "BSC 上预测类标的单日吸金超 4300 万美元，资金押注信息差与事件博弈，带动 Solana 同名情绪跟风。",
+   "name": "预测市场新风潮",
+   "desc": "BSC 预测题材突然放量，predict 单币 24h 量超 4300 万美元，资金正押注链上预测赛道。",
    "tokens": [
     {
      "symbol": "predict",
      "chain": "bsc",
      "ca": "0x8888cef3923385c7f90ade66d09f41fb16668888"
-    },
-    {
-     "symbol": "ASTRA",
-     "chain": "sol",
-     "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
-    },
-    {
-     "symbol": "Fog",
-     "chain": "sol",
-     "ca": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW"
     }
    ]
   },
   {
    "name": "Solana 新盘狂欢",
-   "desc": "Solana 一小时新币密集开盘，ASTRA、ashvane、doge64 等成交迅速放大，短线资金抢跑情绪浓。",
+   "desc": "Solana 新币密集上线，ASTRA、0tx 开盘即爆量，短线资金抢跑情绪浓厚。",
    "tokens": [
     {
      "symbol": "ASTRA",
@@ -33,20 +23,41 @@
      "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
     },
     {
-     "symbol": "ashvane",
+     "symbol": "0tx",
      "chain": "sol",
-     "ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump"
+     "ca": "otxoogouW8tB3jG2U7xwPpjXNEWGiv35NKyYmotdUQJ"
     },
     {
-     "symbol": "doge64",
+     "symbol": "FEES",
      "chain": "sol",
-     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
+     "ca": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump"
+    }
+   ]
+  },
+  {
+   "name": "抽象叙事再度点火",
+   "desc": "无厘头与长串符号币轮番登场，Fog、bnbxrpsolanatron… 靠话题性吸金。",
+   "tokens": [
+    {
+     "symbol": "Fog",
+     "chain": "sol",
+     "ca": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW"
+    },
+    {
+     "symbol": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins",
+     "chain": "sol",
+     "ca": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V"
+    },
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     }
    ]
   },
   {
    "name": "特朗普叙事接力",
-   "desc": "Trump Accounts、Trumpmas 等政治 meme 接力点火，资金围绕美国叙事做短平快轮动。",
+   "desc": "Trump 概念持续发酵，TA、TRUMPMAS 接力上线，政治题材资金反复炒作。",
    "tokens": [
     {
      "symbol": "TA",
@@ -66,51 +77,35 @@
    ]
   },
   {
-   "name": "神话IP再点火",
-   "desc": "Calypso 在 Solana、BSC、Robinhood 三链同步上线，神话题材跨链共振，资金分散试盘。",
+   "name": "中文 Meme 觉醒潮",
+   "desc": "BSC 中文题材集体冒头，中国旺、团结、悟空等短时放量，社区群落自发拉盘。",
    "tokens": [
     {
-     "symbol": "CALYPSO",
-     "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
-    },
-    {
-     "symbol": "Glyph",
-     "chain": "sol",
-     "ca": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"
-    },
-    {
-     "symbol": "CLAVICULAR",
-     "chain": "sol",
-     "ca": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump"
-    }
-   ]
-  },
-  {
-   "name": "中文meme觉醒潮",
-   "desc": "BSC 上 ¥、悟空、上车等中文符号集中冒头，社区群落自发传播，小额资金高频试错。",
-   "tokens": [
-    {
-     "symbol": "¥",
+     "symbol": "中国旺",
      "chain": "bsc",
-     "ca": "0xb2bba46decec8e29df0e605be9760bf0d8c07777"
+     "ca": "0xce906982241ef8abca31a62b314847e889f97777"
+    },
+    {
+     "symbol": "团结",
+     "chain": "bsc",
+     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
     },
     {
      "symbol": "悟空",
      "chain": "bsc",
      "ca": "0x0ab913e1282818b70a5576f463f7a3b178537777"
-    },
-    {
-     "symbol": "上车",
-     "chain": "bsc",
-     "ca": "0x708832e065280a90b9466a1960eb098c69bf7777"
     }
    ]
   },
   {
-   "name": "土狗动物园接力",
-   "desc": "MoonPepe、HORSE 等动物系 meme 接棒狂欢，上线数十分钟即放量，情绪博弈主导。",
+   "name": "老牌 Meme 抢跑",
+   "desc": "经典 Meme 变体回归，doge64、MoonPepe、HORSE 借熟悉符号吸引跟风资金。",
    "tokens": [
+    {
+     "symbol": "doge64",
+     "chain": "sol",
+     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
+    },
     {
      "symbol": "MoonPepe",
      "chain": "sol",
@@ -120,11 +115,6 @@
      "symbol": "HORSE",
      "chain": "sol",
      "ca": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump"
-    },
-    {
-     "symbol": "doge64",
-     "chain": "sol",
-     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
     }
    ]
   }
