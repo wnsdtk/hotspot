@@ -1,52 +1,83 @@
 {
- "updated_at": "2026-12-12T12:55:49.678+08:00",
+ "updated_at": "2026-12-12T20:03:16.164+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "预测市场新风潮",
-   "desc": "BSC 预测题材突然放量，predict 单币 24h 量超 4300 万美元，资金正押注链上预测赛道。",
+   "name": "羊群叙事全面接管",
+   "desc": "BSC 上羊主题 Meme 密集爆发，资金在极短时间内接力拉盘，社区情绪从玩梗转向抢跑。",
+   "tokens": [
+    {
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+    },
+    {
+     "symbol": "我的币好羊",
+     "chain": "bsc",
+     "ca": "0xe72c46ad4e49065078c9348b3afd5242bd297777"
+    },
+    {
+     "symbol": "SHEEP",
+     "chain": "bsc",
+     "ca": "0x668feba10d594242940c6aac46b97b4beb0a7777"
+    }
+   ]
+  },
+  {
+   "name": "BSC 土狗妖星登陆",
+   "desc": "BSC 新盘占据成交量前列，predict 与羊系之外的新标的持续吸金，短线资金明显偏 BSC。",
    "tokens": [
     {
      "symbol": "predict",
      "chain": "bsc",
      "ca": "0x8888cef3923385c7f90ade66d09f41fb16668888"
+    },
+    {
+     "symbol": "Wow",
+     "chain": "bsc",
+     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
+    },
+    {
+     "symbol": "HEYI",
+     "chain": "bsc",
+     "ca": "0xc43b9125abbe2775e072f5dba057c0b36df97777"
     }
    ]
   },
   {
-   "name": "Solana 新盘狂欢",
-   "desc": "Solana 新币密集上线，ASTRA、0tx 开盘即爆量，短线资金抢跑情绪浓厚。",
+   "name": "Solana 动物系狂欢",
+   "desc": "Solana 新币以动物与怪诞形象为主，BEAT、GOATFACE 等接力上榜，快进快出情绪浓。",
    "tokens": [
     {
-     "symbol": "ASTRA",
+     "symbol": "BEAT",
      "chain": "sol",
-     "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
+     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "0tx",
+     "symbol": "GOATFACE",
      "chain": "sol",
-     "ca": "otxoogouW8tB3jG2U7xwPpjXNEWGiv35NKyYmotdUQJ"
+     "ca": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump"
     },
     {
-     "symbol": "FEES",
+     "symbol": "Bert",
      "chain": "sol",
-     "ca": "DDSRrP7xT2amNyFTiPFLPXnU61JzG3SKuEDqyrNxpump"
+     "ca": "5jb2HQZYSeiz5zBefNaWbLFD4ahGEcirYLqcqkf8HMCX"
     }
    ]
   },
   {
-   "name": "抽象叙事再度点火",
-   "desc": "无厘头与长串符号币轮番登场，Fog、bnbxrpsolanatron… 靠话题性吸金。",
+   "name": "链上寻伴社交点火",
+   "desc": "Find my partner、SATOSHI 等社交叙事新币上线即被抢跑，资金押注关系与身份玩法。",
    "tokens": [
     {
-     "symbol": "Fog",
+     "symbol": "PARTNER",
      "chain": "sol",
-     "ca": "8WRCvMdRda9mgD2LwhURx1ssT2X1gpnzQG3qpjpZohmW"
+     "ca": "GiQrpR853NrZxg1vv53t6k99e82XJw3WTfTD79o4pump"
     },
     {
-     "symbol": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins",
+     "symbol": "SATOSHI",
      "chain": "sol",
-     "ca": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V"
+     "ca": "4tNESEoC4D8jsYSLHBHqUMD2t5tpbo3jpvRcXgq4ETCH"
     },
     {
      "symbol": "CALYPSO",
@@ -56,8 +87,8 @@
    ]
   },
   {
-   "name": "特朗普叙事接力",
-   "desc": "Trump 概念持续发酵，TA、TRUMPMAS 接力上线，政治题材资金反复炒作。",
+   "name": "政治 Meme 接力点火",
+   "desc": "Trump 相关叙事仍有余温，TA、TRUMPMAS 等小体量标的接力，资金以试探性流入为主。",
    "tokens": [
     {
      "symbol": "TA",
@@ -67,54 +98,23 @@
     {
      "symbol": "TRUMPMAS",
      "chain": "sol",
-     "ca": "A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump"
-    },
-    {
-     "symbol": "ELON",
-     "chain": "sol",
-     "ca": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump"
+     "ca": "CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump"
     }
    ]
   },
   {
-   "name": "中文 Meme 觉醒潮",
-   "desc": "BSC 中文题材集体冒头，中国旺、团结、悟空等短时放量，社区群落自发拉盘。",
+   "name": "老牌符号再掀新风潮",
+   "desc": "Pizza、MOONCAT 等经典 Meme 符号重新上线，Robinhood 与 Solana 双线试水，情绪偏怀旧。",
    "tokens": [
     {
-     "symbol": "中国旺",
-     "chain": "bsc",
-     "ca": "0xce906982241ef8abca31a62b314847e889f97777"
+     "symbol": "Pizza",
+     "chain": "rb",
+     "ca": "0x3452f128ad620f91ef36aebac68f168a7e1ad51c"
     },
     {
-     "symbol": "团结",
-     "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
-    },
-    {
-     "symbol": "悟空",
-     "chain": "bsc",
-     "ca": "0x0ab913e1282818b70a5576f463f7a3b178537777"
-    }
-   ]
-  },
-  {
-   "name": "老牌 Meme 抢跑",
-   "desc": "经典 Meme 变体回归，doge64、MoonPepe、HORSE 借熟悉符号吸引跟风资金。",
-   "tokens": [
-    {
-     "symbol": "doge64",
+     "symbol": "MOONCAT",
      "chain": "sol",
-     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
-    },
-    {
-     "symbol": "MoonPepe",
-     "chain": "sol",
-     "ca": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump"
-    },
-    {
-     "symbol": "HORSE",
-     "chain": "sol",
-     "ca": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump"
+     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
     }
    ]
   }
