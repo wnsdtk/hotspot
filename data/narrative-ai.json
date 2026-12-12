@@ -1,89 +1,62 @@
 {
- "updated_at": "2026-12-12T20:54:22.329+08:00",
+ "updated_at": "2026-12-13T00:04:49.924+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "中本聪叙事再点火",
-   "desc": "比特币创始人符号被反复包装，Solana 上同名叙事开盘即被资金抢筹，情绪偏投机。",
+   "name": "Solana新币狂欢",
+   "desc": "Solana 仍是短线资金主战场，多个新盘上线即放量，资金在热门符号间快速轮动。",
    "tokens": [
     {
-     "symbol": "ADAM",
+     "symbol": "BLOXIOM",
      "chain": "sol",
-     "ca": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH"
+     "ca": "Er2vWHprtVv1UCtueDFqqzk5FbiyahH4sY9jwxnLpump"
     },
     {
-     "symbol": "SATOSHI",
+     "symbol": "TA",
      "chain": "sol",
-     "ca": "4tNESEoC4D8jsYSLHBHqUMD2t5tpbo3jpvRcXgq4ETCH"
-    }
-   ]
-  },
-  {
-   "name": "BSC 羊群狂欢",
-   "desc": "BSC 上羊主题 Meme 集中爆发，多币同分钟上线互相接力，短线资金快进快出。",
-   "tokens": [
-    {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
     },
-    {
-     "symbol": "我的币好羊",
-     "chain": "bsc",
-     "ca": "0xe72c46ad4e49065078c9348b3afd5242bd297777"
-    },
-    {
-     "symbol": "SHEEP",
-     "chain": "bsc",
-     "ca": "0xd24b39ccbe328d9e9a590468635df11596e27777"
-    }
-   ]
-  },
-  {
-   "name": "心跳式土狗抢跑",
-   "desc": "Solana 新盘以短平快节奏轮动，BEAT 领跑量能，跟风盘追逐下一个心跳。",
-   "tokens": [
     {
      "symbol": "BEAT",
      "chain": "sol",
      "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
-    },
-    {
-     "symbol": "BSP",
-     "chain": "sol",
-     "ca": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"
-    },
-    {
-     "symbol": "DOOMSDAY",
-     "chain": "sol",
-     "ca": "EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump"
     }
    ]
   },
   {
-   "name": "慈善叙事觉醒潮",
-   "desc": "币安慈善概念在 BSC 上线即获关注，资金借公益题材做情绪溢价。",
+   "name": "链上游戏叙事接力",
+   "desc": "游戏与虚拟世界概念接连上线，成交量接力放大，资金押注下一波链游情绪。",
    "tokens": [
     {
-     "symbol": "币安慈善",
-     "chain": "bsc",
-     "ca": "0x3b1db420666cf8e32694b620f6e2ffb8ecad7777"
+     "symbol": "Robloxrot",
+     "chain": "sol",
+     "ca": "5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL"
     },
     {
-     "symbol": "BabyGoat",
+     "symbol": "ROBUX",
+     "chain": "sol",
+     "ca": "5rUD62W87fwBTjxkGNTG5j1m6ZyFkYPicYHMYsZ1RBLX"
+    },
+    {
+     "symbol": "Wow",
      "chain": "bsc",
-     "ca": "0x95ed0e2af8a7de2aa4b0af2b296503c2a86e7777"
+     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
     }
    ]
   },
   {
-   "name": "量子青蛙新风潮",
-   "desc": "量子+Pepe 老梗重组，Solana 老盘仍有余温，资金试探性回流。",
+   "name": "Meme名人叙事点火",
+   "desc": "名人、打假与比特币公牛类 Meme 集中点火，短线资金追逐高辨识度符号。",
    "tokens": [
     {
-     "symbol": "QEPE",
+     "symbol": "ZachXBT",
      "chain": "sol",
-     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
+     "ca": "syhWxaArmGTcCjjgSdWETzuTf9BXqfWWRsRtjibw2gB"
+    },
+    {
+     "symbol": "ADAM",
+     "chain": "sol",
+     "ca": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH"
     },
     {
      "symbol": "CALYPSO",
@@ -93,18 +66,65 @@
    ]
   },
   {
-   "name": "特朗普圣诞接力",
-   "desc": "特朗普与节日梗在 Solana 轮番登场，小资金接力炒作政治 Meme。",
+   "name": "BSC羊群叙事觉醒潮",
+   "desc": "BSC 上羊主题 Meme 扎堆涌现，中文社群情绪升温，小资金群体性抢跑。",
    "tokens": [
     {
-     "symbol": "TA",
-     "chain": "sol",
-     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     },
     {
-     "symbol": "TRUMPMAS",
+     "symbol": "羊毛",
+     "chain": "bsc",
+     "ca": "0x727016853a948e95d60A9DB35ddF49E129dE7777"
+    },
+    {
+     "symbol": "魔羊",
+     "chain": "bsc",
+     "ca": "0xeb23e9e0ae59332c90d8428219dae31a2f537777"
+    }
+   ]
+  },
+  {
+   "name": "中文Meme新风潮",
+   "desc": "中式英语与慈善类中文叙事试水，成交量偏小但群落标签鲜明，属早期埋伏盘。",
+   "tokens": [
+    {
+     "symbol": "中式英语",
+     "chain": "bsc",
+     "ca": "0x4bb4522fa0881d36d15ebe28e6de8477562d7777"
+    },
+    {
+     "symbol": "币安慈善",
+     "chain": "bsc",
+     "ca": "0x3b1Db420666cF8E32694b620F6e2FFb8EcAD7777"
+    },
+    {
+     "symbol": "我的币好羊",
+     "chain": "bsc",
+     "ca": "0xe72c46ad4e49065078c9348b3afd5242bd297777"
+    }
+   ]
+  },
+  {
+   "name": "抽象符号抢跑潮",
+   "desc": "无明确题材的抽象符号盘快速上线，资金短促博弈，波动大、接力快。",
+   "tokens": [
+    {
+     "symbol": "POINTLESS",
      "chain": "sol",
-     "ca": "CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump"
+     "ca": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"
+    },
+    {
+     "symbol": "BSP",
+     "chain": "sol",
+     "ca": "DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump"
+    },
+    {
+     "symbol": "BROK",
+     "chain": "sol",
+     "ca": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump"
     }
    ]
   }
