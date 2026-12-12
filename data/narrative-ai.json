@@ -1,31 +1,20 @@
 {
- "updated_at": "2026-12-12T12:04:54.866+08:00",
+ "updated_at": "2026-12-12T12:30:36.261+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "BSC预言机强势登陆",
-   "desc": "BSC 上 predict 以 4300 万美元量级断层领跑，资金围绕预测/预言机题材集中下注，带动 BSC 新盘情绪回暖。",
+   "name": "预测叙事强势登陆",
+   "desc": "BSC 上预测类标的单日吸金超 4300 万美元，资金押注信息差与事件博弈，带动 Solana 同名情绪跟风。",
    "tokens": [
     {
      "symbol": "predict",
      "chain": "bsc",
      "ca": "0x8888cef3923385c7f90ade66d09f41fb16668888"
-    }
-   ]
-  },
-  {
-   "name": "Solana土狗极速狂欢",
-   "desc": "Solana 新盘上线即爆量，分钟级轮动加剧，资金在超早期叙事里高频博弈，情绪极度亢奋。",
-   "tokens": [
-    {
-     "symbol": "ashvane",
-     "chain": "sol",
-     "ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump"
     },
     {
-     "symbol": "doge64",
+     "symbol": "ASTRA",
      "chain": "sol",
-     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
+     "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
     },
     {
      "symbol": "Fog",
@@ -35,24 +24,29 @@
    ]
   },
   {
-   "name": "Calypso叙事多链接力",
-   "desc": "Calypso 同名题材在 Solana、BSC、Robinhood 三链接力上线，资金呈跨链扩散式布局。",
+   "name": "Solana 新盘狂欢",
+   "desc": "Solana 一小时新币密集开盘，ASTRA、ashvane、doge64 等成交迅速放大，短线资金抢跑情绪浓。",
    "tokens": [
     {
-     "symbol": "CALYPSO",
+     "symbol": "ASTRA",
      "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+     "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
     },
     {
-     "symbol": "Calypsius",
+     "symbol": "ashvane",
      "chain": "sol",
-     "ca": "GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump"
+     "ca": "CKEFkA5MfZihKEqnT3dWtmaFnT1hwS7MrSfSAqyKpump"
+    },
+    {
+     "symbol": "doge64",
+     "chain": "sol",
+     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
     }
    ]
   },
   {
-   "name": "特朗普叙事再点火",
-   "desc": "Trump 系题材持续吸金，账户、节日等衍生玩法轮番登场，政治情绪仍是 Solana 的流量入口。",
+   "name": "特朗普叙事接力",
+   "desc": "Trump Accounts、Trumpmas 等政治 meme 接力点火，资金围绕美国叙事做短平快轮动。",
    "tokens": [
     {
      "symbol": "TA",
@@ -72,9 +66,35 @@
    ]
   },
   {
-   "name": "中文Meme觉醒潮",
-   "desc": "BSC 上中文符号与情绪梗密集上线，悟空、上车、团结等题材承接本地社群资金。",
+   "name": "神话IP再点火",
+   "desc": "Calypso 在 Solana、BSC、Robinhood 三链同步上线，神话题材跨链共振，资金分散试盘。",
    "tokens": [
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+    },
+    {
+     "symbol": "Glyph",
+     "chain": "sol",
+     "ca": "3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD"
+    },
+    {
+     "symbol": "CLAVICULAR",
+     "chain": "sol",
+     "ca": "B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump"
+    }
+   ]
+  },
+  {
+   "name": "中文meme觉醒潮",
+   "desc": "BSC 上 ¥、悟空、上车等中文符号集中冒头，社区群落自发传播，小额资金高频试错。",
+   "tokens": [
+    {
+     "symbol": "¥",
+     "chain": "bsc",
+     "ca": "0xb2bba46decec8e29df0e605be9760bf0d8c07777"
+    },
     {
      "symbol": "悟空",
      "chain": "bsc",
@@ -84,27 +104,27 @@
      "symbol": "上车",
      "chain": "bsc",
      "ca": "0x708832e065280a90b9466a1960eb098c69bf7777"
-    },
-    {
-     "symbol": "团结",
-     "chain": "bsc",
-     "ca": "0xe1c9d709a5033e5d60e3c068cee5d07b150a7777"
     }
    ]
   },
   {
-   "name": "量子青蛙新风潮",
-   "desc": "量子+Pepe 的混搭叙事在 Solana 老盘上仍有残余资金，怀旧 Meme 与新概念嫁接。",
+   "name": "土狗动物园接力",
+   "desc": "MoonPepe、HORSE 等动物系 meme 接棒狂欢，上线数十分钟即放量，情绪博弈主导。",
    "tokens": [
-    {
-     "symbol": "QEPE",
-     "chain": "sol",
-     "ca": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
-    },
     {
      "symbol": "MoonPepe",
      "chain": "sol",
      "ca": "5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump"
+    },
+    {
+     "symbol": "HORSE",
+     "chain": "sol",
+     "ca": "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump"
+    },
+    {
+     "symbol": "doge64",
+     "chain": "sol",
+     "ca": "rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump"
     }
    ]
   }
