@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-12T20:03:16.164+08:00",
+ "updated_at": "2026-12-12T20:28:44.900+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "羊群叙事全面接管",
-   "desc": "BSC 上羊主题 Meme 密集爆发，资金在极短时间内接力拉盘，社区情绪从玩梗转向抢跑。",
+   "name": "羊群叙事席卷BSC",
+   "desc": "BSC 上羊主题 meme 集中爆发，资金短线轮动极快，新盘一上线就被抢筹。",
    "tokens": [
-    {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    },
     {
      "symbol": "我的币好羊",
      "chain": "bsc",
      "ca": "0xe72c46ad4e49065078c9348b3afd5242bd297777"
+    },
+    {
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     },
     {
      "symbol": "SHEEP",
@@ -24,29 +24,8 @@
    ]
   },
   {
-   "name": "BSC 土狗妖星登陆",
-   "desc": "BSC 新盘占据成交量前列，predict 与羊系之外的新标的持续吸金，短线资金明显偏 BSC。",
-   "tokens": [
-    {
-     "symbol": "predict",
-     "chain": "bsc",
-     "ca": "0x8888cef3923385c7f90ade66d09f41fb16668888"
-    },
-    {
-     "symbol": "Wow",
-     "chain": "bsc",
-     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
-    },
-    {
-     "symbol": "HEYI",
-     "chain": "bsc",
-     "ca": "0xc43b9125abbe2775e072f5dba057c0b36df97777"
-    }
-   ]
-  },
-  {
-   "name": "Solana 动物系狂欢",
-   "desc": "Solana 新币以动物与怪诞形象为主，BEAT、GOATFACE 等接力上榜，快进快出情绪浓。",
+   "name": "Solana心跳狂欢",
+   "desc": "Solana 新盘情绪回暖，BEAT 领跑成交量，资金向高换手 meme 集中。",
    "tokens": [
     {
      "symbol": "BEAT",
@@ -59,36 +38,52 @@
      "ca": "3zDBCjfKZYMT4BBULBZDEVB98HFCRtqAA59gLCaypump"
     },
     {
-     "symbol": "Bert",
+     "symbol": "ASTRA",
      "chain": "sol",
-     "ca": "5jb2HQZYSeiz5zBefNaWbLFD4ahGEcirYLqcqkf8HMCX"
+     "ca": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump"
     }
    ]
   },
   {
-   "name": "链上寻伴社交点火",
-   "desc": "Find my partner、SATOSHI 等社交叙事新币上线即被抢跑，资金押注关系与身份玩法。",
+   "name": "山羊宇宙接力",
+   "desc": "BSC 山羊系接力点火，BabyGoat、HEYI 等小盘承接羊群溢出资金。",
    "tokens": [
     {
-     "symbol": "PARTNER",
-     "chain": "sol",
-     "ca": "GiQrpR853NrZxg1vv53t6k99e82XJw3WTfTD79o4pump"
+     "symbol": "BabyGoat",
+     "chain": "bsc",
+     "ca": "0x95ed0e2af8a7de2aa4b0af2b296503c2a86e7777"
     },
+    {
+     "symbol": "HEYI",
+     "chain": "bsc",
+     "ca": "0xc43b9125abbe2775e072f5dba057c0b36df97777"
+    },
+    {
+     "symbol": "丁未",
+     "chain": "bsc",
+     "ca": "0x67B8CADfF32994ab5cC22B884a32bec874357777"
+    }
+   ]
+  },
+  {
+   "name": "中本聪叙事再点火",
+   "desc": "比特币创始人题材重新被炒作，SATOSHI、ADAM 等新盘快速吸金。",
+   "tokens": [
     {
      "symbol": "SATOSHI",
      "chain": "sol",
      "ca": "4tNESEoC4D8jsYSLHBHqUMD2t5tpbo3jpvRcXgq4ETCH"
     },
     {
-     "symbol": "CALYPSO",
+     "symbol": "ADAM",
      "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+     "ca": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH"
     }
    ]
   },
   {
-   "name": "政治 Meme 接力点火",
-   "desc": "Trump 相关叙事仍有余温，TA、TRUMPMAS 等小体量标的接力，资金以试探性流入为主。",
+   "name": "特朗普叙事抢跑",
+   "desc": "特朗普相关 meme 提前布局，TA、TRUMPMAS 小盘试水，情绪偏投机。",
    "tokens": [
     {
      "symbol": "TA",
@@ -103,18 +98,23 @@
    ]
   },
   {
-   "name": "老牌符号再掀新风潮",
-   "desc": "Pizza、MOONCAT 等经典 Meme 符号重新上线，Robinhood 与 Solana 双线试水，情绪偏怀旧。",
+   "name": "抽象meme新风潮",
+   "desc": "无厘头命名与怪诞题材扎堆上线，POINTLESS、MOMMALIEN 靠话题度博眼球。",
    "tokens": [
     {
-     "symbol": "Pizza",
-     "chain": "rb",
-     "ca": "0x3452f128ad620f91ef36aebac68f168a7e1ad51c"
+     "symbol": "POINTLESS",
+     "chain": "sol",
+     "ca": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump"
     },
     {
-     "symbol": "MOONCAT",
+     "symbol": "MOMMALIEN",
      "chain": "sol",
-     "ca": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH"
+     "ca": "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump"
+    },
+    {
+     "symbol": "Wow",
+     "chain": "bsc",
+     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
     }
    ]
   }
