@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-13T20:27:38.810+08:00",
+ "updated_at": "2026-12-13T20:53:37.472+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "圣诞节日叙事狂欢",
-   "desc": "节日主题 meme 在 BSC 与 Solana 同步发酵，XMAS Dog 以超大体量领跑，资金围绕圣诞情绪快速轮动。",
+   "name": "圣诞狗狂欢季",
+   "desc": "节日Meme抢先开跑，XMAS Dog单币吸金近2000万美元，资金正围绕圣诞题材做短线轮动。",
    "tokens": [
     {
      "symbol": "XMAS Dog",
@@ -15,17 +15,12 @@
      "symbol": "JEWDOLPH",
      "chain": "sol",
      "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
-    },
-    {
-     "symbol": "WARCAT",
-     "chain": "bsc",
-     "ca": "0xe827820B59eFf3Ed1407887c90558B00C5ada9A6"
     }
    ]
   },
   {
-   "name": "Solana 新盘闪电接力",
-   "desc": "Solana 新币上线即爆量，BRUME 一小时冲上高位，Hello、BTW、BLINDDATE 等分钟级接力抢跑。",
+   "name": "Solana新盘闪电战",
+   "desc": "Solana新币高频上线，BRUME开盘1小时即冲上1400万量级，热钱追逐超早期筹码。",
    "tokens": [
     {
      "symbol": "BRUME",
@@ -33,37 +28,47 @@
      "ca": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump"
     },
     {
-     "symbol": "Hello",
-     "chain": "sol",
-     "ca": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o"
-    },
-    {
-     "symbol": "BLINDDATE",
-     "chain": "sol",
-     "ca": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump"
-    }
-   ]
-  },
-  {
-   "name": "心跳情绪叙事点火",
-   "desc": "以心跳、脉动为符号的情绪盘集中点火，BEAT 与 PULSE 双线吸金，资金押注抽象共鸣题材。",
-   "tokens": [
-    {
      "symbol": "BEAT",
      "chain": "sol",
      "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "PULSE",
+     "symbol": "STAY",
      "chain": "sol",
-     "ca": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump"
+     "ca": "7kNBzRw3NFHwHtTKPc1f7zFh7p6XfQdw67rPFAoJpump"
     }
    ]
   },
   {
-   "name": "BSC 中文 meme 觉醒潮",
-   "desc": "中文梗币在 BSC 集体觉醒，翔、滚雪球、我羊你啊等以本土叙事吸引短线资金快速聚集。",
+   "name": "量子叙事再点火",
+   "desc": "后量子签名、量子金库等概念扎堆BSC，小资金试探性点火，题材情绪先于流动性。",
    "tokens": [
+    {
+     "symbol": "量子羊",
+     "chain": "bsc",
+     "ca": "0x2b77c1cd026bd9fead7000b27f6c18a190f17777"
+    },
+    {
+     "symbol": "量子金库",
+     "chain": "bsc",
+     "ca": "0xB7F9A1643a26Cf91399F4Fe486A804d279047777"
+    },
+    {
+     "symbol": "ZKOIN",
+     "chain": "sol",
+     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+    }
+   ]
+  },
+  {
+   "name": "BSC土狗接力潮",
+   "desc": "BSC短时新盘密集接力，tapfun上线9分钟即放量，翔、滚雪球承接投机热度。",
+   "tokens": [
+    {
+     "symbol": "tapfun",
+     "chain": "bsc",
+     "ca": "0x2ae1631744c06dcf481da27c4c04e2d53b8f7777"
+    },
     {
      "symbol": "翔",
      "chain": "bsc",
@@ -73,43 +78,33 @@
      "symbol": "滚雪球",
      "chain": "bsc",
      "ca": "0xac62166ad47dd75dd474d8da4761ea12e8bf7777"
-    },
-    {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     }
    ]
   },
   {
-   "name": "羊群叙事强势登陆",
-   "desc": "羊主题 meme 在 BSC 形成群落效应，羊飞与 blah goat 接力拉升，资金围绕同一符号抱团。",
+   "name": "跨链同名盘抢跑",
+   "desc": "同名代币在多链同步抢跑，CALYPSO、BTW双链布局，资金在链间做价差博弈。",
    "tokens": [
     {
-     "symbol": "羊飞",
-     "chain": "bsc",
-     "ca": "0x55c3514396cb099767521d6ab95bdb02e3f97777"
-    },
-    {
-     "symbol": "blah",
-     "chain": "bsc",
-     "ca": "0x3464cb4b8048d317f528261c840b405111b07777"
-    },
-    {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    }
-   ]
-  },
-  {
-   "name": "ZK 隐私新风潮",
-   "desc": "ZK 概念小盘币在 Solana 密集上线，ZKOIN、ZKCOIN、ZK256 借隐私与 AI Agent 叙事试探性吸筹。",
-   "tokens": [
-    {
-     "symbol": "ZKOIN",
+     "symbol": "CALYPSO",
      "chain": "sol",
-     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+    },
+    {
+     "symbol": "BTW",
+     "chain": "sol",
+     "ca": "HLha3CCCsWvaz5EetNjP4k7NCcNcEVNEw8WnAhTz5Etz"
+    }
+   ]
+  },
+  {
+   "name": "ZK与AI概念觉醒",
+   "desc": "ZK、AI Agent题材小幅回暖，zk256、ZKCOIN等获试探性买盘，叙事仍待放量。",
+   "tokens": [
+    {
+     "symbol": "zk256",
+     "chain": "sol",
+     "ca": "7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump"
     },
     {
      "symbol": "ZKCOIN",
@@ -117,9 +112,9 @@
      "ca": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
     },
     {
-     "symbol": "ZK256",
+     "symbol": "ZKOIN",
      "chain": "sol",
-     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
+     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
     }
    ]
   }
