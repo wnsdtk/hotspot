@@ -1,53 +1,16 @@
 {
- "updated_at": "2026-12-13T12:03:23.647+08:00",
+ "updated_at": "2026-12-13T12:29:12.615+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘狂欢",
-   "desc": "Solana新币集中爆发，kestrin、AMM等开盘即吸金，短线资金高频抢跑。",
+   "name": "Solana新盘闪电狂欢",
+   "desc": "Solana 新盘密集开盘，资金高频抢跑，GAIA、BEAT 成交量领跑，短线情绪极热。",
    "tokens": [
     {
-     "symbol": "kestrin",
+     "symbol": "GAIA",
      "chain": "sol",
-     "ca": "75vbgdcEoevu2Zd9CAAk5RLGMP5FxfD2qBxnJN15pump"
+     "ca": "Fno4jEzRc8sLFVXdnJkvmHcnQWcP2fi74JqP1PVwXvHP"
     },
-    {
-     "symbol": "AMM",
-     "chain": "sol",
-     "ca": "7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump"
-    },
-    {
-     "symbol": "Fatcoin",
-     "chain": "sol",
-     "ca": "593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK"
-    }
-   ]
-  },
-  {
-   "name": "中文土狗强势登陆",
-   "desc": "BSC中文meme接力上线，老吴、羊系代币靠社区情绪和梗文化快速聚资金。",
-   "tokens": [
-    {
-     "symbol": "老吴",
-     "chain": "bsc",
-     "ca": "0xf9d289654822355e20d5dacb303bda7198097777"
-    },
-    {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    },
-    {
-     "symbol": "羊相",
-     "chain": "bsc",
-     "ca": "0x60e8a5b04d8a3dc6dac477ffa49fc770c9e07777"
-    }
-   ]
-  },
-  {
-   "name": "心跳叙事再点火",
-   "desc": "Heartbeat带出情绪型meme热度，TrenchBench等跟风盘承接短线博弈资金。",
-   "tokens": [
     {
      "symbol": "BEAT",
      "chain": "sol",
@@ -57,33 +20,54 @@
      "symbol": "TB",
      "chain": "sol",
      "ca": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump"
-    },
-    {
-     "symbol": "Anticipate",
-     "chain": "sol",
-     "ca": "H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump"
     }
    ]
   },
   {
-   "name": "特朗普叙事接力",
-   "desc": "Trump主题持续分流，Trumpmas、Trump Accounts借政治meme情绪反复点火。",
+   "name": "BSC土狗妖星登陆",
+   "desc": "BSC 新币集体强势登陆，Desk、老吴短时放量，中文盘群落接力点火。",
    "tokens": [
     {
-     "symbol": "TRUMPMAS",
-     "chain": "sol",
-     "ca": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump"
+     "symbol": "Desk",
+     "chain": "bsc",
+     "ca": "0x7334cd1f7cac5d486c9fcad491b3fa183dca7777"
     },
     {
-     "symbol": "TA",
-     "chain": "sol",
-     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
+     "symbol": "老吴",
+     "chain": "bsc",
+     "ca": "0xf9d289654822355e20d5dacb303bda7198097777"
+    },
+    {
+     "symbol": "异鼠",
+     "chain": "bsc",
+     "ca": "0x21cd56061d5e718d6ae6daf11f73633f4fdb7777"
     }
    ]
   },
   {
-   "name": "AI提示词新潮流",
-   "desc": "Prompt类叙事冒头，Generational Prompter、rageprompt吸引AI概念投机资金试盘。",
+   "name": "羊群叙事再度觉醒",
+   "desc": "中文“羊”系题材抱团觉醒，我羊你啊、吉羊羊、小眠羊接力抢跑，群落情绪扩散。",
+   "tokens": [
+    {
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+    },
+    {
+     "symbol": "吉羊羊",
+     "chain": "bsc",
+     "ca": "0xD4DF8a0Ef60772d15e3277d2a9E8eB93320FaFa3"
+    },
+    {
+     "symbol": "小眠羊",
+     "chain": "bsc",
+     "ca": "0x54976e2bc23bb3a8d1d0dc9cf37c2b6746bf7777"
+    }
+   ]
+  },
+  {
+   "name": "AI提示词新风潮",
+   "desc": "AI prompt 题材持续发酵，xQc、RAGEPROMPT 资金接力，抽象叙事吸引短线博弈。",
    "tokens": [
     {
      "symbol": "xQc",
@@ -98,23 +82,34 @@
    ]
   },
   {
-   "name": "动物meme觉醒潮",
-   "desc": "企鹅、鹿、熊猫等动物系meme分散开花，小资金在低市值盘里找弹性。",
+   "name": "特朗普概念接力点火",
+   "desc": "特朗普系 meme 反复点火，TA、CHEWNALD 承接情绪资金，政治叙事仍有残余热度。",
    "tokens": [
     {
-     "symbol": "BITPENGU",
+     "symbol": "TA",
      "chain": "sol",
-     "ca": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump"
+     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
     },
     {
-     "symbol": "JEWDOLPH",
+     "symbol": "CHEWNALD",
      "chain": "sol",
-     "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
+     "ca": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump"
+    }
+   ]
+  },
+  {
+   "name": "跨链Calypso共振潮",
+   "desc": "CALYPSO 在多链同步上线，Solana、BSC、ETH 三线共振，资金分散试盘。",
+   "tokens": [
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     },
     {
-     "symbol": "发财熊猫头",
-     "chain": "bsc",
-     "ca": "0x1d5a6108f9074de0b50bd5742d4a933aba437777"
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     }
    ]
   }
