@@ -2960,6 +2960,7 @@ window.__narrV2=function(){
     h+='<div class="nrhint">由 DeepSeek 归纳（每天 12:00 / 20:00，仅统计 2 天内新币）。</div>';
     return h+'</div>';
   }
+  if(ai===undefined){ return h+'<div class="empty">叙事数据加载中…</div></div>'; }
   var bs=buildNarratives();
   if(!bs.length) return h+'<div class="empty">数据加载中…</div></div>';
   var max=bs[0].vol||1;
