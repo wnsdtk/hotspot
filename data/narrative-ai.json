@@ -1,57 +1,15 @@
 {
- "updated_at": "2026-12-13T12:55:02.838+08:00",
+ "updated_at": "2026-12-13T20:02:02.836+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "AI代理叙事接力",
-   "desc": "AI Agent 概念在 Solana 上接力点火，新盘上线即被资金抢跑，短线情绪集中在“最老AI代理”这类反差叙事上。",
+   "name": "节日MEME狂欢",
+   "desc": "圣诞题材在BSC率先引爆，XMAS Dog以千万级量领跑，节日情绪带动meme资金回流。",
    "tokens": [
     {
-     "symbol": "ZK256",
-     "chain": "sol",
-     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
-    },
-    {
-     "symbol": "MMM",
-     "chain": "sol",
-     "ca": "FxBFT1ZkhUBpimBhj7rxNyJkxA68wxKQin5Cr4zVpump"
-    },
-    {
-     "symbol": "CALYPSO",
-     "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
-    }
-   ]
-  },
-  {
-   "name": "量子概念新风潮",
-   "desc": "量子题材从 Solana 蔓延到 BSC，GAIA 与 QI 双线抢跑，资金追逐硬核科技包装下的新盘。",
-   "tokens": [
-    {
-     "symbol": "GAIA",
-     "chain": "sol",
-     "ca": "Fno4jEzRc8sLFVXdnJkvmHcnQWcP2fi74JqP1PVwXvHP"
-    },
-    {
-     "symbol": "QI",
+     "symbol": "XMAS Dog",
      "chain": "bsc",
-     "ca": "0x1786cf07cfa60aa0591f27ecec12ac2cd9937777"
-    }
-   ]
-  },
-  {
-   "name": "BSC土狗妖星登陆",
-   "desc": "BSC 新盘密集上线，Desk、BI 等以社区土狗姿态强势登陆，短线资金快进快出博弈早期筹码。",
-   "tokens": [
-    {
-     "symbol": "Desk",
-     "chain": "bsc",
-     "ca": "0x7334cd1f7cac5d486c9fcad491b3fa183dca7777"
-    },
-    {
-     "symbol": "BI",
-     "chain": "bsc",
-     "ca": "0xdb094e722fea0cd7e9d092a5157eaf15df567777"
+     "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b"
     },
     {
      "symbol": "Wow",
@@ -61,60 +19,97 @@
    ]
   },
   {
-   "name": "中文meme觉醒潮",
-   "desc": "中文语境 meme 在 BSC 上觉醒，老吴、异鼠、我羊你啊等本土梗盘接力点火，群落情绪浓厚。",
+   "name": "Solana新盘抢跑",
+   "desc": "Solana短时新币密集上线，BRUME、PRINTER开盘即高量，资金抢跑叙事明显。",
    "tokens": [
     {
-     "symbol": "老吴",
-     "chain": "bsc",
-     "ca": "0xf9d289654822355e20d5dacb303bda7198097777"
+     "symbol": "BRUME",
+     "chain": "sol",
+     "ca": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump"
     },
     {
-     "symbol": "异鼠",
-     "chain": "bsc",
-     "ca": "0x21cd56061d5e718d6ae6daf11f73633f4fdb7777"
+     "symbol": "PRINTER",
+     "chain": "sol",
+     "ca": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump"
     },
     {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+     "symbol": "BLINDDATE",
+     "chain": "sol",
+     "ca": "EYa9sjFrE1CuHAgSB5ah1FQmU3nXB5zowviNxGGgpump"
     }
    ]
   },
   {
-   "name": "特朗普叙事再点火",
-   "desc": "特朗普相关 meme 在 Solana 上再度点火，TA 与 CHEWNALD 借政治话题吸引投机资金接力。",
+   "name": "情绪心跳接力",
+   "desc": "心跳、脉搏类情绪叙事在Solana接力，BEAT放量领涨，PULSE跟随承接热度。",
    "tokens": [
     {
-     "symbol": "TA",
+     "symbol": "BEAT",
      "chain": "sol",
-     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU"
+     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "CHEWNALD",
+     "symbol": "PULSE",
      "chain": "sol",
-     "ca": "AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump"
+     "ca": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump"
     }
    ]
   },
   {
-   "name": "动物币狂欢季",
-   "desc": "企鹅、猫、鹿等动物系 meme 集体狂欢，FAUCAT 领跑成交量，资金在萌系叙事间快速轮动。",
+   "name": "AI代理新风潮",
+   "desc": "AI Agent与ZK概念叠加，ZKOIN、ZK256等小盘币获资金试探性布局。",
    "tokens": [
     {
-     "symbol": "FAUCAT",
+     "symbol": "ZKOIN",
      "chain": "sol",
-     "ca": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo"
+     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
     },
     {
-     "symbol": "BITPENGU",
+     "symbol": "ZK256",
      "chain": "sol",
-     "ca": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump"
+     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
     },
     {
-     "symbol": "JEWDOLPH",
+     "symbol": "ZKCOIN",
      "chain": "sol",
-     "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
+     "ca": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
+    }
+   ]
+  },
+  {
+   "name": "BSC中文梗觉醒潮",
+   "desc": "中文梗与复利叙事在BSC集中点火，翔、滚雪球短时放量，社群情绪升温。",
+   "tokens": [
+    {
+     "symbol": "翔",
+     "chain": "bsc",
+     "ca": "0x570759414e78b49ae860702e7801d28036b07777"
+    },
+    {
+     "symbol": "滚雪球",
+     "chain": "bsc",
+     "ca": "0xac62166ad47dd75dd474d8da4761ea12e8bf7777"
+    },
+    {
+     "symbol": "羊飞",
+     "chain": "bsc",
+     "ca": "0x55c3514396cb099767521d6ab95bdb02e3f97777"
+    }
+   ]
+  },
+  {
+   "name": "抽奖金库点火",
+   "desc": "幸运抽奖与慈善金库类玩法登场，Lucky、币安慈善以机制叙事吸引短线资金。",
+   "tokens": [
+    {
+     "symbol": "Lucky",
+     "chain": "bsc",
+     "ca": "0x96b6cc2e89f812036b62686f5cb8c9e84a0d7777"
+    },
+    {
+     "symbol": "币安慈善",
+     "chain": "bsc",
+     "ca": "0x3b1db420666cf8e32694b620f6e2ffb8ecad7777"
     }
    ]
   }
