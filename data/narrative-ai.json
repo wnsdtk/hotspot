@@ -1,89 +1,115 @@
 {
- "updated_at": "2026-12-13T20:53:37.472+08:00",
+ "updated_at": "2026-12-14T00:03:19.594+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "圣诞狗狂欢季",
-   "desc": "节日Meme抢先开跑，XMAS Dog单币吸金近2000万美元，资金正围绕圣诞题材做短线轮动。",
+   "name": "Solana新币狂欢",
+   "desc": "Solana 仍是新币主战场，BEAT、JEMO、CALYPSO 等高频上线并迅速吸量，资金短平快轮动。",
    "tokens": [
-    {
-     "symbol": "XMAS Dog",
-     "chain": "bsc",
-     "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b"
-    },
-    {
-     "symbol": "JEWDOLPH",
-     "chain": "sol",
-     "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
-    }
-   ]
-  },
-  {
-   "name": "Solana新盘闪电战",
-   "desc": "Solana新币高频上线，BRUME开盘1小时即冲上1400万量级，热钱追逐超早期筹码。",
-   "tokens": [
-    {
-     "symbol": "BRUME",
-     "chain": "sol",
-     "ca": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump"
-    },
     {
      "symbol": "BEAT",
      "chain": "sol",
      "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "STAY",
+     "symbol": "JEMO",
      "chain": "sol",
-     "ca": "7kNBzRw3NFHwHtTKPc1f7zFh7p6XfQdw67rPFAoJpump"
+     "ca": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump"
+    },
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     }
    ]
   },
   {
-   "name": "量子叙事再点火",
-   "desc": "后量子签名、量子金库等概念扎堆BSC，小资金试探性点火，题材情绪先于流动性。",
+   "name": "羊年邪教席卷BSC",
+   "desc": "BSC 上“羊”题材集体爆发，从邪教梗到分红协议，社区情绪浓、资金接力快。",
    "tokens": [
     {
-     "symbol": "量子羊",
+     "symbol": "浇给",
      "chain": "bsc",
-     "ca": "0x2b77c1cd026bd9fead7000b27f6c18a190f17777"
+     "ca": "0xe85a05a942f5d62d220c679b464a6df33c2e7777"
     },
     {
-     "symbol": "量子金库",
+     "symbol": "薅羊毛",
      "chain": "bsc",
-     "ca": "0xB7F9A1643a26Cf91399F4Fe486A804d279047777"
+     "ca": "0x0f790fa44d8e3ff63157ecfa88d3d8e7c9e97777"
     },
     {
-     "symbol": "ZKOIN",
-     "chain": "sol",
-     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     }
    ]
   },
   {
-   "name": "BSC土狗接力潮",
-   "desc": "BSC短时新盘密集接力，tapfun上线9分钟即放量，翔、滚雪球承接投机热度。",
+   "name": "AI叙事再点火",
+   "desc": "AI 概念新币密集抢跑，Inu 系与 AI Agent 旧叙事同台，短线资金追逐新符号。",
    "tokens": [
     {
-     "symbol": "tapfun",
-     "chain": "bsc",
-     "ca": "0x2ae1631744c06dcf481da27c4c04e2d53b8f7777"
+     "symbol": "AI",
+     "chain": "sol",
+     "ca": "3tfCyJ5j8NtZ8buZshxsjTZ23J4jSeZ9UjNFFFvSpump"
     },
     {
-     "symbol": "翔",
-     "chain": "bsc",
-     "ca": "0x570759414e78b49ae860702e7801d28036b07777"
+     "symbol": "MI",
+     "chain": "sol",
+     "ca": "9rL3Z7vK9vvhDGZGPFsGoDBZcRCcd2eN39eKd2d8pump"
     },
     {
-     "symbol": "滚雪球",
-     "chain": "bsc",
-     "ca": "0xac62166ad47dd75dd474d8da4761ea12e8bf7777"
+     "symbol": "ZK256",
+     "chain": "sol",
+     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
     }
    ]
   },
   {
-   "name": "跨链同名盘抢跑",
-   "desc": "同名代币在多链同步抢跑，CALYPSO、BTW双链布局，资金在链间做价差博弈。",
+   "name": "动物meme接力潮",
+   "desc": "狗、鸟、猫等动物 meme 持续接力，Robinhood 与以太坊也有零星跟风盘。",
+   "tokens": [
+    {
+     "symbol": "GOAT",
+     "chain": "bsc",
+     "ca": "0x6f33487fd2ab5027d88a886f6b5808b327ba7777"
+    },
+    {
+     "symbol": "BIRD",
+     "chain": "sol",
+     "ca": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump"
+    },
+    {
+     "symbol": "WARCAT",
+     "chain": "bsc",
+     "ca": "0xe827820B59eFf3Ed1407887c90558B00C5ada9A6"
+    }
+   ]
+  },
+  {
+   "name": "正义叙事觉醒潮",
+   "desc": "以 Linda 为代表的正义/纪念类题材冒头，情绪驱动型资金小额试仓。",
+   "tokens": [
+    {
+     "symbol": "Linda",
+     "chain": "sol",
+     "ca": "FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9"
+    },
+    {
+     "symbol": "FAIR",
+     "chain": "bsc",
+     "ca": "0xbCFf5BE89cB1Ee282E74D9350dfC803300bc7777"
+    },
+    {
+     "symbol": "DAEMON",
+     "chain": "sol",
+     "ca": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH"
+    }
+   ]
+  },
+  {
+   "name": "跨链同名抢跑",
+   "desc": "CALYPSO 在 Solana、以太坊、Robinhood 多链同名上线，资金跨链抢跑同名标的。",
    "tokens": [
     {
      "symbol": "CALYPSO",
@@ -91,30 +117,14 @@
      "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     },
     {
-     "symbol": "BTW",
-     "chain": "sol",
-     "ca": "HLha3CCCsWvaz5EetNjP4k7NCcNcEVNEw8WnAhTz5Etz"
-    }
-   ]
-  },
-  {
-   "name": "ZK与AI概念觉醒",
-   "desc": "ZK、AI Agent题材小幅回暖，zk256、ZKCOIN等获试探性买盘，叙事仍待放量。",
-   "tokens": [
-    {
-     "symbol": "zk256",
-     "chain": "sol",
-     "ca": "7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump"
+     "symbol": "MC",
+     "chain": "rb",
+     "ca": "0x8a1c6c17214378ea1f018e3a74a834dcf99b1e18"
     },
     {
-     "symbol": "ZKCOIN",
+     "symbol": "NoV",
      "chain": "sol",
-     "ca": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
-    },
-    {
-     "symbol": "ZKOIN",
-     "chain": "sol",
-     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+     "ca": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt"
     }
    ]
   }
