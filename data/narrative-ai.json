@@ -1,10 +1,31 @@
 {
- "updated_at": "2026-12-13T12:29:12.615+08:00",
+ "updated_at": "2026-12-13T12:55:02.838+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘闪电狂欢",
-   "desc": "Solana 新盘密集开盘，资金高频抢跑，GAIA、BEAT 成交量领跑，短线情绪极热。",
+   "name": "AI代理叙事接力",
+   "desc": "AI Agent 概念在 Solana 上接力点火，新盘上线即被资金抢跑，短线情绪集中在“最老AI代理”这类反差叙事上。",
+   "tokens": [
+    {
+     "symbol": "ZK256",
+     "chain": "sol",
+     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
+    },
+    {
+     "symbol": "MMM",
+     "chain": "sol",
+     "ca": "FxBFT1ZkhUBpimBhj7rxNyJkxA68wxKQin5Cr4zVpump"
+    },
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+    }
+   ]
+  },
+  {
+   "name": "量子概念新风潮",
+   "desc": "量子题材从 Solana 蔓延到 BSC，GAIA 与 QI 双线抢跑，资金追逐硬核科技包装下的新盘。",
    "tokens": [
     {
      "symbol": "GAIA",
@@ -12,26 +33,37 @@
      "ca": "Fno4jEzRc8sLFVXdnJkvmHcnQWcP2fi74JqP1PVwXvHP"
     },
     {
-     "symbol": "BEAT",
-     "chain": "sol",
-     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
-    },
-    {
-     "symbol": "TB",
-     "chain": "sol",
-     "ca": "7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump"
+     "symbol": "QI",
+     "chain": "bsc",
+     "ca": "0x1786cf07cfa60aa0591f27ecec12ac2cd9937777"
     }
    ]
   },
   {
    "name": "BSC土狗妖星登陆",
-   "desc": "BSC 新币集体强势登陆，Desk、老吴短时放量，中文盘群落接力点火。",
+   "desc": "BSC 新盘密集上线，Desk、BI 等以社区土狗姿态强势登陆，短线资金快进快出博弈早期筹码。",
    "tokens": [
     {
      "symbol": "Desk",
      "chain": "bsc",
      "ca": "0x7334cd1f7cac5d486c9fcad491b3fa183dca7777"
     },
+    {
+     "symbol": "BI",
+     "chain": "bsc",
+     "ca": "0xdb094e722fea0cd7e9d092a5157eaf15df567777"
+    },
+    {
+     "symbol": "Wow",
+     "chain": "bsc",
+     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
+    }
+   ]
+  },
+  {
+   "name": "中文meme觉醒潮",
+   "desc": "中文语境 meme 在 BSC 上觉醒，老吴、异鼠、我羊你啊等本土梗盘接力点火，群落情绪浓厚。",
+   "tokens": [
     {
      "symbol": "老吴",
      "chain": "bsc",
@@ -41,49 +73,17 @@
      "symbol": "异鼠",
      "chain": "bsc",
      "ca": "0x21cd56061d5e718d6ae6daf11f73633f4fdb7777"
-    }
-   ]
-  },
-  {
-   "name": "羊群叙事再度觉醒",
-   "desc": "中文“羊”系题材抱团觉醒，我羊你啊、吉羊羊、小眠羊接力抢跑，群落情绪扩散。",
-   "tokens": [
+    },
     {
      "symbol": "我羊你啊",
      "chain": "bsc",
      "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    },
-    {
-     "symbol": "吉羊羊",
-     "chain": "bsc",
-     "ca": "0xD4DF8a0Ef60772d15e3277d2a9E8eB93320FaFa3"
-    },
-    {
-     "symbol": "小眠羊",
-     "chain": "bsc",
-     "ca": "0x54976e2bc23bb3a8d1d0dc9cf37c2b6746bf7777"
     }
    ]
   },
   {
-   "name": "AI提示词新风潮",
-   "desc": "AI prompt 题材持续发酵，xQc、RAGEPROMPT 资金接力，抽象叙事吸引短线博弈。",
-   "tokens": [
-    {
-     "symbol": "xQc",
-     "chain": "sol",
-     "ca": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump"
-    },
-    {
-     "symbol": "RAGEPROMPT",
-     "chain": "sol",
-     "ca": "3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump"
-    }
-   ]
-  },
-  {
-   "name": "特朗普概念接力点火",
-   "desc": "特朗普系 meme 反复点火，TA、CHEWNALD 承接情绪资金，政治叙事仍有残余热度。",
+   "name": "特朗普叙事再点火",
+   "desc": "特朗普相关 meme 在 Solana 上再度点火，TA 与 CHEWNALD 借政治话题吸引投机资金接力。",
    "tokens": [
     {
      "symbol": "TA",
@@ -98,18 +98,23 @@
    ]
   },
   {
-   "name": "跨链Calypso共振潮",
-   "desc": "CALYPSO 在多链同步上线，Solana、BSC、ETH 三线共振，资金分散试盘。",
+   "name": "动物币狂欢季",
+   "desc": "企鹅、猫、鹿等动物系 meme 集体狂欢，FAUCAT 领跑成交量，资金在萌系叙事间快速轮动。",
    "tokens": [
     {
-     "symbol": "CALYPSO",
+     "symbol": "FAUCAT",
      "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+     "ca": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo"
     },
     {
-     "symbol": "CALYPSO",
+     "symbol": "BITPENGU",
      "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+     "ca": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump"
+    },
+    {
+     "symbol": "JEWDOLPH",
+     "chain": "sol",
+     "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
     }
    ]
   }
