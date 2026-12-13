@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-13T20:02:02.836+08:00",
+ "updated_at": "2026-12-13T20:27:38.810+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "节日MEME狂欢",
-   "desc": "圣诞题材在BSC率先引爆，XMAS Dog以千万级量领跑，节日情绪带动meme资金回流。",
+   "name": "圣诞节日叙事狂欢",
+   "desc": "节日主题 meme 在 BSC 与 Solana 同步发酵，XMAS Dog 以超大体量领跑，资金围绕圣诞情绪快速轮动。",
    "tokens": [
     {
      "symbol": "XMAS Dog",
@@ -12,15 +12,20 @@
      "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b"
     },
     {
-     "symbol": "Wow",
+     "symbol": "JEWDOLPH",
+     "chain": "sol",
+     "ca": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump"
+    },
+    {
+     "symbol": "WARCAT",
      "chain": "bsc",
-     "ca": "0x9d4903c7a0ac7009a59192adf803cf66ca297777"
+     "ca": "0xe827820B59eFf3Ed1407887c90558B00C5ada9A6"
     }
    ]
   },
   {
-   "name": "Solana新盘抢跑",
-   "desc": "Solana短时新币密集上线，BRUME、PRINTER开盘即高量，资金抢跑叙事明显。",
+   "name": "Solana 新盘闪电接力",
+   "desc": "Solana 新币上线即爆量，BRUME 一小时冲上高位，Hello、BTW、BLINDDATE 等分钟级接力抢跑。",
    "tokens": [
     {
      "symbol": "BRUME",
@@ -28,9 +33,9 @@
      "ca": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump"
     },
     {
-     "symbol": "PRINTER",
+     "symbol": "Hello",
      "chain": "sol",
-     "ca": "5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump"
+     "ca": "4edBco8mSdL4AsGyEFFZ5TqQH8Dkx4KjN6c6tNa8Bx2o"
     },
     {
      "symbol": "BLINDDATE",
@@ -40,8 +45,8 @@
    ]
   },
   {
-   "name": "情绪心跳接力",
-   "desc": "心跳、脉搏类情绪叙事在Solana接力，BEAT放量领涨，PULSE跟随承接热度。",
+   "name": "心跳情绪叙事点火",
+   "desc": "以心跳、脉动为符号的情绪盘集中点火，BEAT 与 PULSE 双线吸金，资金押注抽象共鸣题材。",
    "tokens": [
     {
      "symbol": "BEAT",
@@ -56,29 +61,8 @@
    ]
   },
   {
-   "name": "AI代理新风潮",
-   "desc": "AI Agent与ZK概念叠加，ZKOIN、ZK256等小盘币获资金试探性布局。",
-   "tokens": [
-    {
-     "symbol": "ZKOIN",
-     "chain": "sol",
-     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
-    },
-    {
-     "symbol": "ZK256",
-     "chain": "sol",
-     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
-    },
-    {
-     "symbol": "ZKCOIN",
-     "chain": "sol",
-     "ca": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
-    }
-   ]
-  },
-  {
-   "name": "BSC中文梗觉醒潮",
-   "desc": "中文梗与复利叙事在BSC集中点火，翔、滚雪球短时放量，社群情绪升温。",
+   "name": "BSC 中文 meme 觉醒潮",
+   "desc": "中文梗币在 BSC 集体觉醒，翔、滚雪球、我羊你啊等以本土叙事吸引短线资金快速聚集。",
    "tokens": [
     {
      "symbol": "翔",
@@ -91,25 +75,51 @@
      "ca": "0xac62166ad47dd75dd474d8da4761ea12e8bf7777"
     },
     {
-     "symbol": "羊飞",
+     "symbol": "我羊你啊",
      "chain": "bsc",
-     "ca": "0x55c3514396cb099767521d6ab95bdb02e3f97777"
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     }
    ]
   },
   {
-   "name": "抽奖金库点火",
-   "desc": "幸运抽奖与慈善金库类玩法登场，Lucky、币安慈善以机制叙事吸引短线资金。",
+   "name": "羊群叙事强势登陆",
+   "desc": "羊主题 meme 在 BSC 形成群落效应，羊飞与 blah goat 接力拉升，资金围绕同一符号抱团。",
    "tokens": [
     {
-     "symbol": "Lucky",
+     "symbol": "羊飞",
      "chain": "bsc",
-     "ca": "0x96b6cc2e89f812036b62686f5cb8c9e84a0d7777"
+     "ca": "0x55c3514396cb099767521d6ab95bdb02e3f97777"
     },
     {
-     "symbol": "币安慈善",
+     "symbol": "blah",
      "chain": "bsc",
-     "ca": "0x3b1db420666cf8e32694b620f6e2ffb8ecad7777"
+     "ca": "0x3464cb4b8048d317f528261c840b405111b07777"
+    },
+    {
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+    }
+   ]
+  },
+  {
+   "name": "ZK 隐私新风潮",
+   "desc": "ZK 概念小盘币在 Solana 密集上线，ZKOIN、ZKCOIN、ZK256 借隐私与 AI Agent 叙事试探性吸筹。",
+   "tokens": [
+    {
+     "symbol": "ZKOIN",
+     "chain": "sol",
+     "ca": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump"
+    },
+    {
+     "symbol": "ZKCOIN",
+     "chain": "sol",
+     "ca": "B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd"
+    },
+    {
+     "symbol": "ZK256",
+     "chain": "sol",
+     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
     }
    ]
   }
