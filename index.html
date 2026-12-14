@@ -530,6 +530,9 @@ html,body{overflow-x:hidden;max-width:100%;}
 .qwh .qop{font-size:10.5px; color:#8a8271;}
 .qwh .qhandle{font-size:11.5px; color:#a9760e; font-weight:700; text-decoration:none;}
 .qwh .qname{font-size:11px; color:#8a8271;}
+
+.qwh .pav.ph{display:inline-flex; align-items:center; justify-content:center; width:16px; height:16px;
+  border-radius:50%; background:#efe9dc; color:#a9760e; font-size:10px; font-weight:700;}
 </style>
 </head>
 <body>
@@ -1312,7 +1315,8 @@ function htmlTweets(){
       +'<span class="spacer"></span><span class="kbadge" style="background:'+p.color+'22;color:'+p.color+';border-color:'+p.color+'55;margin-right:0">'+esc(kn)+'</span></div>'
       +'<div class="lbody">'+nl2br(esc(t.text||''))+'</div>'
       +(function(){ var ms=(t.media||[]).map(function(m){
-           if(m.type==='video')return '<video class="timg" controls preload="none" playsinline src="'+esc(m.url)+'"></video>';
+           var isVid = m.type==='video' || /\.(mp4|webm|m3u8|mov)(\?|$)/i.test(String(m.url||''));
+           if(isVid)return '<video class="timg" controls preload="metadata" playsinline src="'+esc(m.url)+'"></video>';
            return '<img class="timg" loading="lazy" src="'+esc(m.url)+'" alt="">';
          }).join('');
          return ms?('<div class="tmedia">'+ms+'</div>'):'';
@@ -1716,17 +1720,19 @@ function cleanParagraph(s){
 function histCard(t){
   var zh=t.text_zh?'<div class="zh"><span class="zhtag">\u8bd1</span>'+nl2br(esc(t.text_zh))+'</div>':'';
   var media=(t.media||[]).map(function(m){
-    if(m.type==='video')return '<video class="timg" controls preload="none" playsinline src="'+esc(m.url)+'"></video>';
+    var isVid = m.type==='video' || /\.(mp4|webm|m3u8|mov)(\?|$)/i.test(String(m.url||''));
+    if(isVid)return '<video class="timg" controls preload="metadata" playsinline src="'+esc(m.url)+'"></video>';
     return '<img class="timg" loading="lazy" src="'+esc(m.url)+'" alt="">';
   }).join('');
   var parent='';
   if(t.parent_text){
     var ph=String(t.parent_handle||'').replace(/^@/,'');
-    var pav=ph?('<img class="pav" loading="lazy" src="https://unavatar.io/twitter/'+encodeURIComponent(ph)+'" onerror="this.style.display=\'none\'" alt="">'):'';
+    var pav=ph?('<img class="pav" loading="lazy" src="https://unavatar.io/twitter/'+encodeURIComponent(ph)+'" onerror="this.style.display=\'none\'" alt="">')
+         :('<span class="pav ph">'+esc(String(t.parent_author||'?').charAt(0))+'</span>');
     parent='<div class="qtw"><div class="qwh">'+pav
       +'<span class="qop">'+(t.kind==='reply'?'\u56de\u590d':'\u5f15\u7528')+'</span>'
       +(ph?('<a class="qhandle" target="_blank" rel="noopener" href="https://x.com/'+esc(ph)+'">@'+esc(ph)+'</a>'):'')
-      +(t.parent_author?'<span class="qname">'+esc(t.parent_author)+'</span>':'')
+      +(t.parent_author?'<span class="qname">'+esc(t.parent_author)+'</span>':(ph?'':'<span class="qname">某条推文</span>'))
       +'</div>'
       +'<div class="qtx">'+nl2br(esc(cleanParagraph(t.parent_text)))+'</div></div>';
   }
