@@ -2219,6 +2219,7 @@ function handleAct(act,el){
     case 'refresh':{
       var rb=document.getElementById('refresh-btn');
       if(rb)rb.classList.add('spinning');
+      setTimeout(function(){ if(rb&&rb.classList.contains('spinning')) rb.classList.remove('spinning'); },12000);
       var t0=Date.now();
       Promise.resolve(refresh()).catch(function(){}).then(function(){
         var wait=Math.max(0,700-(Date.now()-t0));
