@@ -359,6 +359,25 @@ def parse_post(msg, default_person):
             url = href
             break
 
+    # 修复：TG 文本里"回复了 XXX @handle"有时被拆散，这里从引用推文链接补全对方账号
+    parent_url = ""
+    if not parent_handle:
+        for a in msg.select("a"):
+            href = a.get("href") or ""
+            mm = re.search(r"(?:x|twitter|fxtwitter|vxtwitter)\.com/([A-Za-z0-9_]+)/status/\d+", href)
+            if mm and href != url:
+                parent_handle = mm.group(1)
+                parent_url = href
+                if not parent_author:
+                    parent_author = parent_handle
+                break
+    elif not parent_url:
+        for a in msg.select("a"):
+            href = a.get("href") or ""
+            if href != url and re.search(r"/status/\d+", href):
+                parent_url = href
+                break
+
     inner = msg.select_one("div.tgme_widget_message[data-post]")
     tid = (inner.get("data-post", "") if inner else "").replace("/", "_")
     if not tid:
@@ -378,6 +397,7 @@ def parse_post(msg, default_person):
         "parent_text": parent_text,
         "parent_author": parent_author,
         "parent_handle": parent_handle,
+        "parent_url": parent_url,
     }
 
 
