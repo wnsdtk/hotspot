@@ -546,6 +546,12 @@ html,body{overflow-x:hidden;max-width:100%;}
 .histpanel .histitem + .histitem{margin-top:14px; padding-top:14px;}
 .histpanel .histitem + .histitem::before{content:""; position:absolute; top:0; left:0; right:0; height:3px;
   border-radius:2px; background:linear-gradient(90deg,#F0B90B 0%,#8b5cf6 55%,#00A63E 100%); opacity:.75;}
+
+/* ===== 聪明钱 / 战壕 卡片整体缩小（手机端多看内容） ===== */
+@media(max-width:520px){
+  #sec-moves, #sec-bsc, #sec-sol, #sec-rb{ zoom:.86; -moz-transform:scale(1); }
+  #sec-moves .tname, #sec-bsc .tname, #sec-sol .tname, #sec-rb .tname{ letter-spacing:-.1px; }
+}
 </style>
 </head>
 <body>
