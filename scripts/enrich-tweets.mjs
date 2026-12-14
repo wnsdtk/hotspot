@@ -2,10 +2,11 @@
 // 每次最多处理 25 条缺数据的推文，逐轮补齐
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const FILES = ['data/tweets.json', 'data/tweets-history.json'];
+const FILES = ['data/tweets-history.json', 'data/tweets.json'];
+const SINCE_DAYS = 5;
 const UA = { accept: 'application/json', 'user-agent': 'Mozilla/5.0 hotspot-bot' };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const MAX_PER_RUN = 25;
+const MAX_PER_RUN = 30;
 
 export function tweetIdFromUrl(u) {
   const m = String(u || '').match(/status\/(\d+)/);
@@ -14,6 +15,7 @@ export function tweetIdFromUrl(u) {
 
 function needsEnrich(t) {
   if (!t || !t.url) return false;
+  if (SINCE_DAYS && t.time && Date.parse(t.time) < Date.now() - SINCE_DAYS*86400000) return false;
   if (!/status\/\d+/.test(t.url)) return false;
   if (t.kind !== 'quote' && t.kind !== 'reply' && t.kind !== 'retweet') return false;
   if (!t.parent_handle) return true;
