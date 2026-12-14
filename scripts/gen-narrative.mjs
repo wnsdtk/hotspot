@@ -30,7 +30,8 @@ function collect() {
       if (!t || !t.symbol) continue;
       if (ageMin(t.age_text) > MAX_DAYS * 1440) continue;
       push({ chain: label, chainKey: key, symbol: String(t.symbol).replace(/^\$/,''), name: t.name || '',
-             vol: (Number(t.vol_1h) || 0) * 24, ca: t.ca || '', age: t.age_text || '' });
+             vol: (Number(t.vol_1h) || 0) * 24, ca: t.ca || '', age: t.age_text || '',
+             icon: t.icon || '', mcap: Number(t.market_cap) || 0 });
     }
   }
   const tr = load('data/trending.json');
@@ -43,7 +44,8 @@ function collect() {
         if (!created || isNaN(created) || now - created > MAX_DAYS * 86400000) continue;
         push({ chain: ch, chainKey: ch.toLowerCase().startsWith('sol') ? 'sol' : 'bsc',
                symbol: String(x.symbol).replace(/^\$/,''), name: x.name || '',
-               vol: Number(x.vol24) || 0, ca: x.ca || '', age: Math.round((now - created) / 60000) + '分钟' });
+               vol: Number(x.vol24) || 0, ca: x.ca || '', age: Math.round((now - created) / 60000) + '分钟',
+               icon: x.icon || '', mcap: Number(x.mcap) || 0 });
       }
     }
   }
@@ -109,7 +111,8 @@ async function main() {
     tokens: (n.tokens || []).slice(0, 3).map(s => {
       const sym = String(s).replace(/^\$/, '').toUpperCase();
       const t = bySym[sym];
-      return { symbol: t ? t.symbol : sym, chain: t ? t.chainKey : '', ca: t ? t.ca : '' };
+      return { symbol: t ? t.symbol : sym, chain: t ? t.chainKey : '', ca: t ? t.ca : '',
+               icon: t ? (t.icon || '') : '', mcap: t ? (t.mcap || 0) : 0 };
     }),
   })).filter(n => n.name);
 
