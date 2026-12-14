@@ -131,12 +131,16 @@ function authFetch(url,opt){
     });
   };
   var expired = !a || !a.exp || Date.now() > a.exp - 60000;
-  var p = expired ? refreshToken().then(function(){ return doIt(); }) : doIt();
-  return p.then(function(res){
-    if(res && res.d && /JWT expired/i.test(String(res.d.message||res.d.hint||'')))
-      return refreshToken().then(function(){ return doIt(); });
-    return res;
-  });
+  var run=function(){
+    if(expired){ return refreshToken().then(function(){ expired=false; return doIt(); }); }
+    return doIt().then(function(res){
+      return res.clone().text().then(function(t){
+        if(/JWT expired/i.test(t) && /expired/i.test(t)){ return refreshToken().then(function(){ expired=false; return doIt(); }); }
+        return res;
+      });
+    });
+  };
+  return run();
 }
 
 function login(){
