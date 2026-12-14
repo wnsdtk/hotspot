@@ -74,6 +74,7 @@ async function details(addresses) {
             mcap: num(p.fdv),
             url: p.url || '',
             created: num(p.pairCreatedAt) || null,
+            icon: (p.info && p.info.imageUrl) || '',
           };
         }
       }
