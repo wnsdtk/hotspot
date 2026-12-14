@@ -495,6 +495,13 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
   border:1px solid #e6dfce;color:#3a3f4a;text-decoration:none;font-weight:600;}
 .nrtok a i{font-style:normal;color:#a9760e;margin-left:3px;font-size:10.5px;}
 .nrhint{font-size:11px;color:#8a8271;margin-top:8px;line-height:1.6;}
+
+/* ===== 5 个标签页挤一挤（不横向滚动） ===== */
+.tabs button{flex:1 1 0; min-width:0; padding:10px 2px; font-size:12.5px; white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; letter-spacing:-.2px;}
+@media(max-width:420px){
+  .tabs button{font-size:11.5px; padding:9px 1px;}
+}
 </style>
 </head>
 <body>
