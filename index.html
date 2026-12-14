@@ -714,7 +714,29 @@ function enrichMissingTokens(){
         })
         .catch(function(){ return 0; });
     }); });
-    return p.then(function(){ tkMetaSave(); __enrichBusy=false; updateSections(); });
+    return p.then(function(){
+      // 仍缺图标的，用 GeckoTerminal 补（每次最多 10 个）
+      var still=[];
+      Object.keys(missing).forEach(function(ca){
+        var mm=TKMETA[ca];
+        if(!mm||!mm.icon) still.push({ca:ca,ch:(missing[ca]||{}).chain||''});
+      });
+      still=still.slice(0,10);
+      var gp=Promise.resolve();
+      still.forEach(function(it){
+        gp=gp.then(function(){
+          var net=/sol/i.test(it.ch)?'solana':(/eth/i.test(it.ch)?'eth':'bsc');
+          return fetch('https://api.geckoterminal.com/api/v2/networks/'+net+'/tokens/'+it.ca,{cache:'no-store'})
+            .then(function(x){ return x.ok?x.json():null; })
+            .then(function(g){
+              var a=(g&&g.data&&g.data.attributes)||null;
+              if(a&&a.image_url){ var cur=TKMETA[it.ca]||{}; cur.icon=a.image_url; TKMETA[it.ca]=cur; }
+            })
+            .catch(function(){});
+        });
+      });
+      return gp.then(function(){ tkMetaSave(); __enrichBusy=false; updateSections(); });
+    });
     })();
     Promise.resolve(chain).catch(function(){ __enrichBusy=false; });
   }catch(e){ __enrichBusy=false; }
