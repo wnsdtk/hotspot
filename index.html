@@ -2046,7 +2046,7 @@ function buildRuleBuckets(pool){
 function htmlNarratives(){
   var ai=S.data.narrAi;
   if(ai&&Array.isArray(ai.narratives)&&ai.narratives.length){
-    var h0='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 12:00 / 20:00')+'</div>';
+    var h0='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 10:00 / 15:00 / 22:00')+'</div>';
     var mx=Math.max.apply(null,ai.narratives.map(function(x){return x.tokens&&x.tokens.length?1:1;}))||1;
     h0+=ai.narratives.map(function(x){
       var toks=(x.tokens||[]).map(function(t){
@@ -2959,7 +2959,7 @@ function nmcapMap(){
 }
 window.__narrV2=function(){
   var ai=S.data.narrAi;
-  var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 12:00 / 20:00')+'</div>';
+  var h='<div class="card"><div class="sect">🔥 今日链上叙事'+updInfo('narrAi','每天 10:00 / 15:00 / 22:00')+'</div>';
   if(ai&&Array.isArray(ai.narratives)&&ai.narratives.length){
     h+=ai.narratives.map(function(x){
       var CC={bsc:['#F0B90B','rgba(240,185,11,.16)','#8a6100','BSC'],
@@ -2982,7 +2982,7 @@ window.__narrV2=function(){
         +'<div style="font-size:13px;line-height:1.75;color:#3a3f4a;padding:0 0 7px;font-weight:500">'+esc(x.desc||'')+'</div>'
         +'<div class="nrtok" style="padding-bottom:2px;gap:6px">'+toks+'</div></div>';
     }).join('');
-    h+='<div class="nrhint">由 DeepSeek 归纳（每天 12:00 / 20:00，仅统计 2 天内新币）。</div>';
+    h+='<div class="nrhint">由 DeepSeek 归纳（每天 10:00 / 15:00 / 22:00，仅统计 2 天内新币）。</div>';
     return h+'</div>';
   }
   if(ai===undefined){ return h+'<div class="empty">叙事数据加载中…</div></div>'; }
