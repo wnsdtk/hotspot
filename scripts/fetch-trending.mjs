@@ -27,6 +27,7 @@ async function jget(url) {
 }
 
 // ---------- 1. Dexscreener 发现候选 ----------
+const ICONS = {};
 async function discover() {
   const buckets = {};
   for (const ep of [
@@ -40,6 +41,7 @@ async function discover() {
         const cid = it.chainId;
         const addr = it.tokenAddress;
         if (!cid || !addr) continue;
+        if (it.icon && !ICONS[String(addr).toLowerCase()]) ICONS[String(addr).toLowerCase()] = it.icon;
         if (!buckets[cid]) buckets[cid] = new Set();
         buckets[cid].add(addr);
       }
@@ -74,7 +76,7 @@ async function details(addresses) {
             mcap: num(p.fdv),
             url: p.url || '',
             created: num(p.pairCreatedAt) || null,
-            icon: (p.info && p.info.imageUrl) || '',
+            icon: ICONS[key] || (p.info && p.info.imageUrl) || '',
           };
         }
       }
