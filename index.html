@@ -649,14 +649,6 @@ function __tkIdx(){
       if(t.ca&&(!byC[String(t.ca).toLowerCase()]||!byC[String(t.ca).toLowerCase()].icon)) byC[String(t.ca).toLowerCase()]=rec;
     });
   });
-  var na=S.data.narrAi;
-  if(na&&Array.isArray(na.narratives)) na.narratives.forEach(function(n){
-    (n.tokens||[]).forEach(function(t){
-      if(!t||!t.symbol) return;
-      var k=String(t.symbol).replace(/^\$/,'').toUpperCase();
-      if(!m[k]||!m[k].mc) m[k]={mc:Number(t.mcap)||0};
-    });
-  });
   var tr=S.data.trending;
   if(tr&&tr.chains) Object.keys(tr.chains).forEach(function(ch){
     (tr.chains[ch]||[]).forEach(function(x){
@@ -3185,6 +3177,14 @@ var AuthUI=(function(){
 function nfmt(v){ v=Number(v)||0; if(v>=1e9)return (v/1e9).toFixed(1)+'B'; if(v>=1e6)return (v/1e6).toFixed(1)+'M'; if(v>=1e3)return (v/1e3).toFixed(0)+'K'; return v.toFixed(0); }
 function nmcapMap(){
   var m={};
+  var na=S.data.narrAi;
+  if(na&&Array.isArray(na.narratives)) na.narratives.forEach(function(n){
+    (n.tokens||[]).forEach(function(t){
+      if(!t||!t.symbol) return;
+      var k=String(t.symbol).replace(/^\$/,'').toUpperCase();
+      if(!m[k]||!m[k].mc) m[k]={mc:Number(t.mcap)||0};
+    });
+  });
   ['bsc','sol','rb'].forEach(function(k){
     var d=S.data[k];
     if(d&&Array.isArray(d.tokens)) d.tokens.forEach(function(t){
