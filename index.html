@@ -641,8 +641,8 @@ function __tkIdx(){
     (tr.chains[ch]||[]).forEach(function(x){
       if(!x||!x.symbol)return;
       var k2=String(x.symbol).replace(/^\$/,'').toUpperCase();
-      if(!byS[k2]) byS[k2]={icon:'',mc:Number(x.mcap)||0};
-      else if(!byS[k2].mc) byS[k2].mc=Number(x.mcap)||0;
+      if(!byS[k2]) byS[k2]={icon:x.icon||'',mc:Number(x.mcap)||0};
+      else { if(!byS[k2].mc) byS[k2].mc=Number(x.mcap)||0; if(!byS[k2].icon&&x.icon) byS[k2].icon=x.icon; }
       if(x.ca&&!byC[String(x.ca).toLowerCase()]) byC[String(x.ca).toLowerCase()]={icon:'',mc:Number(x.mcap)||0};
     });
   });
@@ -658,6 +658,10 @@ function tkIco(sym,ca,size){
   if(info.icon) return '<img class="tico" src="'+esc(info.icon)+'" loading="lazy" onerror="this.style.display=\'none\'" style="width:'+sz+'px;height:'+sz+'px;border-radius:50%;object-fit:cover;vertical-align:-2px;margin-right:4px">';
   var ch=(String(sym||'?').replace(/^[\$#]/,'')[0]||'?').toUpperCase();
   return '<span class="tico ph" style="display:inline-flex;width:'+sz+'px;height:'+sz+'px;border-radius:50%;background:#efe9dc;color:#a9760e;align-items:center;justify-content:center;font-size:'+Math.max(9,sz-4)+'px;font-weight:700;margin-right:4px;vertical-align:-2px;flex:0 0 auto">'+esc(ch)+'</span>';
+}
+function tkIcoOf(icon,sym,ca,size){
+  if(icon) return '<img class="tico" src="'+esc(icon)+'" loading="lazy" onerror="this.style.display=\'none\'" style="width:'+(size||14)+'px;height:'+(size||14)+'px;border-radius:50%;object-fit:cover;vertical-align:-2px;margin-right:4px">';
+  return tkIco(sym,ca,size);
 }
 function tkMcTxt(sym,ca){
   var info=tkInfo(sym,ca);
@@ -923,7 +927,7 @@ function dailyPeriod(p,label,range,emoji){
   var rows=coins.map(function(c){
     var cn=chainName(c.chain);
     var sym=String(c.symbol||'').replace(/^\$/,'');
-    return '<a class="dcoin" href="'+esc(debotUrl(c.chain,c.ca))+'"><b>'+tkIco(c.symbol,c.ca,14)+'$'+esc(sym)+(tkMcTxt(c.symbol,c.ca)?'<i class="tmc">'+tkMcTxt(c.symbol,c.ca)+'</i>':'')+'</b>'
+    return '<a class="dcoin" href="'+esc(debotUrl(c.chain,c.ca))+'"><b>'+tkIcoOf(c.icon,c.symbol,c.ca,14)+'$'+esc(sym)+((c.mcap?fmtVol(c.mcap):tkMcTxt(c.symbol,c.ca))?'<i class="tmc">'+(c.mcap?fmtVol(c.mcap):tkMcTxt(c.symbol,c.ca))+'</i>':'')+'</b>'
       +'<span style="color:'+(CCOL[c.chain]||CCOL[cn]||'#79725f')+';font-weight:800;font-size:12.5px;letter-spacing:.2px">'+esc(cn)+'</span>'
       +'<span class="dhit">出现 '+esc(c.hits)+' 次</span></a>';
   }).join('');
@@ -945,7 +949,7 @@ function chainNarrative(dd){
         var chips=list.map(function(c){
           var chg=(c.chg24==null||isNaN(c.chg24))?'':((c.chg24>=0?'+':'')+Number(c.chg24).toFixed(1)+'%');
           var col=(c.chg24>=0)?'#00C805':'#e5484d';
-          return '<a class="cnc" href="'+esc(debotUrl(CHKEY[k]||'bsc', c.ca))+'">'+tkIco(c.symbol,c.ca,13)+'$'+esc(c.symbol)
+          return '<a class="cnc" href="'+esc(debotUrl(CHKEY[k]||'bsc', c.ca))+'">'+tkIcoOf(c.icon,c.symbol,c.ca,13)+'$'+esc(c.symbol)
             +(c.mcap?'<i class="tmc" style="color:#79725f;font-weight:600;margin-left:4px">'+fmtVol(c.mcap)+'</i>':'')
             +(chg?'<i style="color:'+col+'">'+chg+'</i>':'')+'</a>';
         }).join('');
