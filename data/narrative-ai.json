@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T12:02:58.636+08:00",
+ "updated_at": "2026-12-14T12:28:36.674+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新星强势登陆",
-   "desc": "Solana 新盘继续承接主战场资金，WEIGHTS 上线不到一小时即放出千万级量，BROK、BEAT 接力跟上，短线资金围绕新合约快速轮动。",
+   "name": "Solana新盘狂欢",
+   "desc": "Solana 新盘集中爆发，WEIGHTS 一小时吸金超千万美元，短线资金围绕超早期资产高频抢跑。",
    "tokens": [
     {
      "symbol": "WEIGHTS",
@@ -12,26 +12,21 @@
      "ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump"
     },
     {
-     "symbol": "BROK",
+     "symbol": "BIT",
      "chain": "sol",
-     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+     "ca": "Eg6aUaMhtKT9Ac7Cr3TTWaD5UgpFxxASCPy4MVN4FQ1w"
     },
     {
-     "symbol": "BEAT",
+     "symbol": "Thingy-Bob",
      "chain": "sol",
-     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
+     "ca": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump"
     }
    ]
   },
   {
-   "name": "BSC妖币狂欢季",
-   "desc": "BSC 新币密集点火，BURN、HY、Hooke 在极短时间内堆出高成交，中文meme与土狗情绪同步升温，资金偏快进快出。",
+   "name": "BSC双雄接力点火",
+   "desc": "Hooke 生态双币 HY 与 Hooke 几乎同步上线，四十分钟内巨量成交，BSC 短线情绪被迅速点燃。",
    "tokens": [
-    {
-     "symbol": "BURN",
-     "chain": "bsc",
-     "ca": "0x8ae6998b7d760bbb881168414a5c1207a2277777"
-    },
     {
      "symbol": "HY",
      "chain": "bsc",
@@ -41,12 +36,17 @@
      "symbol": "Hooke",
      "chain": "bsc",
      "ca": "0x1585cffb0cea0da0a25448c455795b9913587777"
+    },
+    {
+     "symbol": "BURN",
+     "chain": "bsc",
+     "ca": "0x8ae6998b7d760bbb881168414a5c1207a2277777"
     }
    ]
   },
   {
-   "name": "Robinhood叙事觉醒潮",
-   "desc": "Robinhood 链上标的开始被资金试探，WT 两小时内冲上千万级量，成为新叙事入口，群落关注度明显抬升。",
+   "name": "Robinhood叙事抢跑",
+   "desc": "Robinhood 链上资产开始获得资金关注，WT 两小时冲上高位，传统金融概念在链上抢跑。",
    "tokens": [
     {
      "symbol": "WT",
@@ -61,29 +61,29 @@
    ]
   },
   {
-   "name": "中文meme暴富接力",
-   "desc": "中文情绪盘接力上攻，早安暴富、汤圆、我羊你啊等标的以吉祥话和梗文化吸金，社群传播驱动短线成交。",
+   "name": "Meme群落接力狂欢",
+   "desc": "Solana 老盘新盘交替接力，BROK、BEAT 等社区型 Meme 持续吸引散户资金轮动。",
    "tokens": [
     {
-     "symbol": "早安暴富",
-     "chain": "bsc",
-     "ca": "0x12e0d5e4df69dfbadadc37d9576c97e9dcfe7777"
+     "symbol": "BROK",
+     "chain": "sol",
+     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
     },
     {
-     "symbol": "汤圆",
-     "chain": "bsc",
-     "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
+     "symbol": "BEAT",
+     "chain": "sol",
+     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+     "symbol": "Dogeball",
+     "chain": "sol",
+     "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump"
     }
    ]
   },
   {
-   "name": "羊群叙事再度点火",
-   "desc": "以“羊”为核心的谐音与生肖梗集中出现，羴、我羊你啊形成小群落共振，资金围绕同一题材做接力博弈。",
+   "name": "中文Meme觉醒潮",
+   "desc": "BSC 中文题材小币集体冒头，三羊开泰、汤圆等以文化梗接住情绪，资金小额试盘。",
    "tokens": [
     {
      "symbol": "羴",
@@ -91,35 +91,35 @@
      "ca": "0xcef46165ab42adeb9c47fb13aa00f93158447777"
     },
     {
-     "symbol": "我羊你啊",
-     "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    },
-    {
      "symbol": "汤圆",
      "chain": "bsc",
      "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
+    },
+    {
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     }
    ]
   },
   {
-   "name": "链上萌宠新风潮",
-   "desc": "动物与萌系题材继续吸金，企鹅、狗球等形象盘获得稳定成交，情绪偏轻快，适合小资金快炒。",
+   "name": "生活叙事新风潮",
+   "desc": "从下厨到早安暴富，生活化叙事币密集上线，资金追逐轻松话题与情绪共鸣。",
    "tokens": [
     {
-     "symbol": "ADELIE",
+     "symbol": "kitchen",
      "chain": "sol",
-     "ca": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump"
+     "ca": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump"
     },
     {
-     "symbol": "Dogeball",
-     "chain": "sol",
-     "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump"
+     "symbol": "早安暴富",
+     "chain": "bsc",
+     "ca": "0x12e0d5e4df69dfbadadc37d9576c97e9dcfe7777"
     },
     {
-     "symbol": "Snowloop",
+     "symbol": "Vibed",
      "chain": "sol",
-     "ca": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump"
+     "ca": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump"
     }
    ]
   }
