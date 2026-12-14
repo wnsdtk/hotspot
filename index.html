@@ -509,7 +509,8 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
   <button class="iconbtn" data-act="refresh" title="刷新">⟳</button>
 </header>
 <nav class="tabs">
-  <button data-act="tab" data-tab="all" class="active">全部</button>
+  <button data-act="tab" data-tab="all" class="active">链上叙事</button>
+  <button data-act="tab" data-tab="smart">聪明钱</button>
   <button data-act="tab" data-tab="hot">热搜</button>
   <button data-act="tab" data-tab="trench">战壕</button>
   <button data-act="tab" data-tab="summary">📝 历史推文</button>
@@ -518,6 +519,7 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
   <section id="tab-all" class="tabpane"></section>
   <section id="tab-hot" class="tabpane" hidden></section>
   <section id="tab-trench" class="tabpane" hidden></section>
+  <section id="tab-smart" class="tabpane" hidden></section>
   <section id="tab-summary" class="tabpane" hidden></section>
 </main>
 <button class="totop" id="totop" aria-label="返回顶部">↑</button>
@@ -2099,7 +2101,8 @@ function htmlNarratives(){
 }
 
 function buildShell(){
-  setHtml('tab-all','<div id="sec-moves"></div><div id="sec-narr"></div><div id="sec-newtok"></div>');
+  setHtml('tab-all','<div id="sec-moves"></div><div id="sec-narr"></div>');
+  setHtml('tab-smart','<div id="sec-newtok"></div>');
   setHtml('tab-hot','<div id="sec-dy-trend"></div><div id="sec-dy-rise"></div><div id="sec-dy-list"></div><div id="sec-wb-list"></div>');
   setHtml('tab-trench','<div id="sec-liq"></div><div id="sec-bsc"></div><div id="sec-sol"></div><div id="sec-rb"></div>');
   setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-bindigest"></div><div id="sec-daily"></div><div id="sec-tws"></div>');
@@ -2135,7 +2138,7 @@ function switchTab(tab){
   UI.tab=tab;
   var btns=document.querySelectorAll('.tabs button');
   for(var i=0;i<btns.length;i++)btns[i].classList.toggle('active',btns[i].getAttribute('data-tab')===tab);
-  ['all','hot','trench','summary'].forEach(function(t){
+  ['all','smart','hot','trench','summary'].forEach(function(t){
     var n=document.getElementById('tab-'+t);if(n)n.hidden=(t!==tab);
   });
   if(tab==='summary')histLoad();
