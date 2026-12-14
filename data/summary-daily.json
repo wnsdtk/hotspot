@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T12:03:20.261004+08:00",
+ "generated_at": "2026-12-14T22:00:40.045771+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -55,19 +55,109 @@
      "mcap": 2443
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#$CALYPSO 同名代币",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 3
+    },
+    {
+     "text": "#$ELON 马斯克提及发酵",
+     "hits": 2
+    },
+    {
+     "text": "#人物概念持续发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/PwqAJbDbafgkgLMf?width=800&height=800&quality=95&format=auto",
+     "mcap": 627833
+    },
+    {
+     "symbol": "$ELON",
+     "chain": "sol",
+     "ca": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+     "hits": 4,
+     "icon": "https://cdn.dexscreener.com/cms/images/0PJRXobSOTHPgu5F?width=800&height=800&quality=95&format=auto",
+     "mcap": 7548
+    },
+    {
+     "symbol": "$BCAT",
+     "chain": "sol",
+     "ca": "BMx4GkhZ1j7Md6in3KWjDp6gC1sA2FVEszb1t5DrETCH",
+     "hits": 1,
+     "mcap": 4294
+    }
+   ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Nihao",
+     "chain": "bsc",
+     "ca": "0x33d268b028b450d9570ec7c073216f0befac7777",
+     "hits": 4,
+     "mcap": 8660
+    },
+    {
+     "symbol": "$CCB",
+     "chain": "bsc",
+     "ca": "0xf4926c83139e73b7ba831f41c487d5eb10a47777",
+     "hits": 2,
+     "mcap": 12389
+    },
+    {
+     "symbol": "$JEPA",
+     "chain": "bsc",
+     "ca": "0xdebd250455c39b13c57bcd524e652db4839c7777",
+     "hits": 2,
+     "mcap": 40598
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$CALYPSO 同名代币",
-   "coin_symbol": "$CALYPSO",
-   "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "text": "#$JEPA 同名代币",
+   "coin_symbol": "$JEPA",
+   "coin_ca": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
    "coin_chain": "sol"
   },
   {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$FLAPPY",
+   "coin_ca": "0xa1289f93ebc3e1a9ea6ab5a78a2355fbf90f7777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$WEIGHTS",
-   "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+   "coin_symbol": "$XTC",
+   "coin_ca": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
    "coin_chain": "sol"
   }
  ],
@@ -75,15 +165,21 @@
   "2026-12-14": {
    "tags": [
     {
-     "text": "#$CALYPSO 同名代币",
-     "coin_symbol": "$CALYPSO",
-     "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+     "text": "#$JEPA 同名代币",
+     "coin_symbol": "$JEPA",
+     "coin_ca": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
      "coin_chain": "sol"
     },
     {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$FLAPPY",
+     "coin_ca": "0xa1289f93ebc3e1a9ea6ab5a78a2355fbf90f7777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$WEIGHTS",
-     "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+     "coin_symbol": "$XTC",
+     "coin_ca": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
      "coin_chain": "sol"
     }
    ],
@@ -113,7 +209,16 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    }
+   ]
   }
  }
 }
