@@ -502,6 +502,13 @@ nav.tabs{background:#f4f1e8 !important;box-shadow:0 1px 0 #dcd5c3;}
 @media(max-width:420px){
   .tabs button{font-size:11.5px; padding:9px 1px;}
 }
+
+/* ===== 移动端防横向溢出 ===== */
+html,body{overflow-x:hidden;max-width:100%;}
+.card,.histpanel,.countcards{max-width:100%;box-sizing:border-box;}
+.ttext,.tlink,.zhtxt,.zh,.hp-head,.morebtn{overflow-wrap:anywhere;word-break:break-word;}
+.timg,.tnimg,img,video,iframe{max-width:100%;}
+.histpanel .ttext{font-size:12.8px;line-height:1.65;}
 </style>
 </head>
 <body>
@@ -1658,18 +1665,24 @@ function htmlCounts(){
   }).join('')+'</div>';
 
   if(open){
-    var mine=all.filter(function(t){return t.person===open;});
+    var mineAll=all.filter(function(t){return t.person===open;});
+    mineAll.sort(function(a,b){return Date.parse(b.time)-Date.parse(a.time);});
+    var LIM=UI.histN||30, total=mineAll.length;
+    var mine=mineAll.slice(0,LIM);
     var p=personByKey(open);
     var g={};
     mine.forEach(function(t){var d=bjDate(t.time);(g[d]=g[d]||[]).push(t);});
     var ds=Object.keys(g).sort().reverse();
-    h+='<div class="histpanel"><div class="hp-head">'+esc(p.name)+' \u7684\u5386\u53f2\u63a8\u6587 \u00b7 \u5171 '+mine.length+' \u6761'
+    h+='<div class="histpanel"><div class="hp-head">'+esc(p.name)+' \u7684\u5386\u53f2\u63a8\u6587 \u00b7 \u5171 '+total+' \u6761'
       +'<span class="hp-close" data-act="hist-open" data-p="'+esc(open)+'">\u6536\u8d77</span></div>';
     if(!ds.length)h+='<div class="empty">\u6682\u65e0\u6570\u636e</div>';
     ds.forEach(function(d){
       h+='<div class="datehead" style="margin-top:12px">'+esc(d)+' <span class="muted small">\u5171 '+g[d].length+' \u6761</span></div>';
       h+=g[d].slice().sort(function(a,b){return Date.parse(b.time)-Date.parse(a.time);}).map(histCard).join('');
     });
+    if(total>mine.length){
+      h+='<button class="morebtn" data-act="hist-more">\u52a0\u8f7d\u66f4\u591a\uff08\u8fd8\u6709 '+(total-mine.length)+' \u6761\uff09</button>';
+    }
     h+='</div>';
   }
 
@@ -2182,9 +2195,11 @@ function handleAct(act,el){
         fetchLiq(iv,true).then(function(){updateSections();});
       }
       break;}
+    case 'hist-more':{ UI.histN=(UI.histN||30)+30; updateSections(); break; }
     case 'hist-open':{
       var hp=el.getAttribute('data-p');
       UI.histOpen=(UI.histOpen===hp?null:hp);
+      UI.histN=30;
       updateSections();
       var panel=document.querySelector('.histpanel');
       if(panel&&UI.histOpen)panel.scrollIntoView({behavior:'smooth',block:'start'});
