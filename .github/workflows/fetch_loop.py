@@ -1120,9 +1120,9 @@ def maybe_summary_daily(out_dir, state_dir, tags):
     today = now.strftime("%Y-%m-%d")
     hour = now.hour
     # 窗口放宽到 20 分钟；23 点再做最后一次补生成（避免错过整点导致当天没有日报）
-    in_window = (hour in (12, 22) and now.minute < 20) or (hour == 23)
+    in_window = (hour in (10, 15, 22) and now.minute < 20) or (hour == 23)
     if not in_window:
-        return False, "outside 12:00 / 22:00 window"
+        return False, "outside 10:00 / 15:00 / 22:00 window"
     existing = load_json(path, None)
     same_day = isinstance(existing, dict) and existing.get("date") == today
     data = existing if same_day else {}
@@ -1133,19 +1133,31 @@ def maybe_summary_daily(out_dir, state_dir, tags):
     entries = (log or {}).get(today) or []
     changed = False
 
-    if hour == 12:
+    if hour == 10:
         if not periods.get("morning"):
-            periods["morning"] = summarize_period(entries, 0, 12)
+            periods["morning"] = summarize_period(entries, 0, 10)
             changed = True
         else:
             return False, "morning already generated today"
-    else:  # 22:00
-        if periods.get("evening"):
+    elif hour == 15:
+        if not periods.get("afternoon"):
+            if not periods.get("morning"):
+                periods["morning"] = summarize_period(entries, 0, 10)
+                changed = True
+            periods["afternoon"] = summarize_period(entries, 10, 15)
+            changed = True
+        else:
+            return False, "afternoon already generated today"
+    else:  # 22:00 (23 点兜底)
+        if hour == 22 and periods.get("evening"):
             return False, "evening already generated today"
         if not periods.get("morning"):
-            periods["morning"] = summarize_period(entries, 0, 12)
+            periods["morning"] = summarize_period(entries, 0, 10)
             changed = True
-        periods["evening"] = summarize_period(entries, 12, 22)
+        if not periods.get("afternoon"):
+            periods["afternoon"] = summarize_period(entries, 10, 15)
+            changed = True
+        periods["evening"] = summarize_period(entries, 15, 22)
         changed = True
 
     if not periods.get("morning", {}).get("themes") and not periods.get("evening", {}).get("themes"):
@@ -1158,7 +1170,7 @@ def maybe_summary_daily(out_dir, state_dir, tags):
                        "ca": t.get("coin_ca", ""), "hits": 1}
                       for t in (tags or []) if t.get("coin_symbol")][:3],
         }
-        key = "morning" if hour == 12 else "evening"
+        key = "morning" if hour == 10 else ("afternoon" if hour == 15 else "evening")
         periods.setdefault(key, snapshot)
 
     history[today] = {
