@@ -3033,11 +3033,27 @@ var AuthUI=(function(){
   function fmt(d){ if(!d||isNaN(d))return '—'; function p(n){return ('0'+n).slice(-2);}
     return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes()); }
 
-  function store(){ try{localStorage.setItem(KEY,JSON.stringify({token:S.token,user:S.user,uid:S.uid,exp:S.exp?S.exp.toISOString():null,admin:S.admin}));}catch(e){} }
+  function store(){ try{localStorage.setItem(KEY,JSON.stringify({token:S.token,user:S.user,uid:S.uid,exp:S.exp?S.exp.toISOString():null,admin:S.admin,refresh:S.refresh||'',jexp:S.jexp||0}));}catch(e){} }
   function restore(){ var v=null; try{v=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
     if(v&&v.token){ S.token=v.token; S.user=v.user; S.uid=v.uid;
-      if(v.exp){ S.exp=new Date(v.exp); } S.admin=!!v.admin; } }
+      if(v.exp){ S.exp=new Date(v.exp); } S.admin=!!v.admin; S.refresh=v.refresh||''; S.jexp=v.jexp||0; } }
 
+  function refreshAuth(){
+    if(!S.refresh) return Promise.resolve(false);
+    return fetch(CFG.URL+'/auth/v1/token?grant_type=refresh_token',{method:'POST',
+      headers:{'apikey':CFG.KEY,'content-type':'application/json'},
+      body:JSON.stringify({refresh_token:S.refresh})})
+      .then(function(r){ return r.json().then(function(d){ return {ok:r.ok,d:d}; }); })
+      .then(function(x){
+        if(!x.ok||!x.d.access_token) return false;
+        S.token=x.d.access_token; S.refresh=x.d.refresh_token||S.refresh;
+        S.jexp=Date.now()+(Number(x.d.expires_in)||3600)*1000; store(); return true;
+      }).catch(function(){ return false; });
+  }
+  function ensureAuth(){
+    if(S.jexp && Date.now() < S.jexp-60000) return Promise.resolve(true);
+    return refreshAuth();
+  }
   function loadProfile(){
     if(!S.uid||!cfg()) return Promise.resolve();
     return fetch(CFG.URL+'/rest/v1/profiles?select=expires_at,is_admin&id=eq.'+S.uid,
@@ -3130,7 +3146,8 @@ var AuthUI=(function(){
     var m=$('mp-msg');
     if(!/^0x[0-9a-fA-F]{64}$/.test(tx)){ m.style.color='#c22a34'; m.textContent='交易哈希格式不对（0x + 64 位）'; return; }
     m.style.color='#2f6feb'; m.textContent='正在验证链上交易…';
-    fetch(CFG.URL+'/functions/v1/verify-payment',{
+    ensureAuth().then(function(){
+    return fetch(CFG.URL+'/functions/v1/verify-payment',{
       method:'POST',
       headers:{'content-type':'application/json','apikey':CFG.KEY,'Authorization':'Bearer '+S.token},
       body:JSON.stringify({txHash:tx, plan:planSel})
@@ -3139,6 +3156,7 @@ var AuthUI=(function(){
       m.style.color='#00A63E'; m.textContent='✅ 成功，已开通 '+d.months+' 个月，到期 '+fmt(new Date(d.expiresAt));
       S.exp=new Date(d.expiresAt); render();
       setTimeout(function(){ openMember(); },1200);
+    });
     }).catch(function(e){ m.style.color='#c22a34'; m.textContent='网络错误：'+e.message; });
   }
 
@@ -3172,7 +3190,7 @@ var AuthUI=(function(){
           if(/Invalid login/i.test(t)) t='账号或密码错误';
           msg(t); return; }
         if(!x.d.access_token){ msg('注册成功，请登录','#00A63E'); mode='signup'; switchMode(); return; }
-        S.token=x.d.access_token; S.user=u; S.uid=x.d.user&&x.d.user.id;
+        S.token=x.d.access_token; S.user=u; S.uid=x.d.user&&x.d.user.id; S.refresh=x.d.refresh_token||''; S.jexp=Date.now()+(Number(x.d.expires_in)||3600)*1000;
         store();
         loadProfile().then(function(){ store(); render(); close(); msg('');
           if(!valid()&&S.token) openMember();
