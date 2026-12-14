@@ -3007,8 +3007,8 @@ if(typeof globalThis.__TEST__==='undefined'){
     <button id="auth-go" type="button">登录</button>
   </div>
   <div id="auth-msg"></div>
-  <div class="switch" id="auth-switch">没有账号？去注册（免费 3 天）</div>
-  <div class="hint">注册即享 3 天免费试用。到期后续费：0.06 BNB/月 · 0.3 BNB/半年 · 0.5 BNB/年</div>
+  <div class="switch" id="auth-switch">没有账号？去注册（免费 7 天）</div>
+  <div class="hint">注册即享 7 天免费试用。到期后续费：0.06 BNB/月 · 0.3 BNB/半年 · 0.5 BNB/年</div>
 </div></div>
 
 <script>
@@ -3019,7 +3019,7 @@ var AuthUI=(function(){
     MAIL:'@hs-auth.com',
     PAY_TO:'0xf578a2582dee66638b31d54d6ab30451a9c9807b',
     PLANS:{ m:{label:'月卡',days:30,bnb:0.06}, h:{label:'半年',days:180,bnb:0.3}, y:{label:'年卡',days:365,bnb:0.5} },
-    TRIAL_DAYS:3,
+    TRIAL_DAYS:7,
     ENFORCE:true
   };
   var KEY='hs:auth';
@@ -3169,7 +3169,7 @@ var AuthUI=(function(){
     $('auth-title').textContent = mode==='login'?'登录':'注册';
     $('auth-sub').textContent = mode==='login'?'账号 + 密码，不需要邮箱':('注册即送 '+CFG.TRIAL_DAYS+' 天试用');
     $('auth-go').textContent = mode==='login'?'登录':'注册';
-    $('auth-switch').textContent = mode==='login'?'没有账号？去注册（免费 3 天）':'已有账号？去登录';
+    $('auth-switch').textContent = mode==='login'?'没有账号？去注册（免费 7 天）':'已有账号？去登录';
     msg('');
   }
 
