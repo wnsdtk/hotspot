@@ -1,125 +1,132 @@
 {
- "updated_at": "2026-12-14T15:07:49.593+08:00",
+ "updated_at": "2026-12-14T16:57:23.654+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "BSC新盘一小时破千万",
-   "desc": "CCB上线仅1小时成交破千万美元，中文盘抢跑情绪浓烈，资金在BSC上批量点火新叙事。",
+   "name": "中文叙事屠榜BSC",
+   "desc": "Nihao一小时冲上千万成交，创生、小蚂蚁紧随，中文盘在BSC集体点火，资金抢的是老外看不懂的梗。",
    "tokens": [
     {
-     "symbol": "CCB",
+     "symbol": "Nihao",
      "chain": "bsc",
-     "ca": "0xf4926c83139e73b7ba831f41c487d5eb10a47777"
+     "ca": "0x33d268b028b450d9570ec7c073216f0befac7777",
+     "icon": "https://sgrs.debot.ai/image/fd51787e263f35ebe50852a0f886e117.webp",
+     "mcap": 47656.7675
     },
     {
-     "symbol": "懒羊羊",
+     "symbol": "创生",
      "chain": "bsc",
-     "ca": "0x2be3726e46c512951cf73bec1a5e1f3876ac7777"
+     "ca": "0xcb99feff4ec113efef8344fddb07155c05297777",
+     "icon": "https://sgrs.debot.ai/image/2517da2901c5885ee17da9d1d03b88c7.png",
+     "mcap": 4485.415405
     },
     {
-     "symbol": "我们",
+     "symbol": "小蚂蚁",
      "chain": "bsc",
-     "ca": "0x2a80053e85f6ab91a86fabb67e183044a4cd7777"
+     "ca": "0xddb6643aa6882b4c7351dbf508c23fc901307777",
+     "icon": "https://sgrs.debot.ai/image/f52ae8f3cf03755468f80412ffe4eda0.webp",
+     "mcap": 8192.696255
     }
    ]
   },
   {
-   "name": "Solana早鸟围猎新代码",
-   "desc": "INSCRIBE、MISANTHROPIC等新符号扎堆上线，Solana早鸟资金快进快出，围猎超短窗口。",
+   "name": "Solana新盘批量抢跑",
+   "desc": "Dumbell、DEARAI、BLOCKADE三盘几乎同时开，上线即放量，早鸟盘手在赌第一波接力。",
    "tokens": [
     {
-     "symbol": "INSCRIBE",
+     "symbol": "Dumbell",
      "chain": "sol",
-     "ca": "Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia"
+     "ca": "AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump",
+     "icon": "https://sgrs.debot.ai/logo/db38f32abd515ff8ba3bd3e0923a66b6.webp",
+     "mcap": 32374.04216583041
     },
     {
-     "symbol": "MISANTHROPIC",
+     "symbol": "DEARAI",
      "chain": "sol",
-     "ca": "dC6fyXbfWX2azRY29zQGpiABe3QY5XRaTyknodGKs57"
+     "ca": "AfAo1xCWemStArVvrA4xtvQxjUShXJpjBifFBimPETCH",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiauzklapcljjt56u5r33lwnmi3mpptz5ulz2idcndg5rmgbvxjphi.webp",
+     "mcap": 3273.815917
     },
     {
-     "symbol": "himster",
+     "symbol": "BLOCKADE",
      "chain": "sol",
-     "ca": "FFENmguD1GcYTQgNokBKx2yWDukdAbBmdKyHgvPmpump"
+     "ca": "DxqdK9ceQhaUdiLn366i2ZVdTwddoY3ptkegvUPgpump",
+     "icon": "https://sgrs.debot.ai/logo/Qmctx16uCj82AVEK2ykpdUagFES3U5pzXyW5XYaDt4xYzB.webp",
+     "mcap": 1308.9698742798744
     }
    ]
   },
   {
-   "name": "AI代理叙事接力上链",
-   "desc": "AGENT上线39分钟即冲量，WEIGHTS、BROK接力，AI代理题材在Solana形成资金抱团。",
+   "name": "名人账户蹭热度",
+   "desc": "Trump Accounts、Eloncoin、The Bitcoin Bull都是蹭名人叙事，量不大但散户FOMO进场快。",
    "tokens": [
     {
-     "symbol": "AGENT",
+     "symbol": "TA",
      "chain": "sol",
-     "ca": "GGQZdnVZu8RTgoDe3TzWwAfMfmitearuef2e63YDpump"
+     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+     "icon": "https://sgrs.debot.ai/logo/a076a15f4642679bb76fd0e2854d8618.webp",
+     "mcap": 190257.98631997764
     },
     {
-     "symbol": "WEIGHTS",
+     "symbol": "ELON",
      "chain": "sol",
-     "ca": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump"
+     "ca": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+     "icon": "",
+     "mcap": 5230
     },
     {
-     "symbol": "BROK",
+     "symbol": "ADAM",
      "chain": "sol",
-     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+     "ca": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+     "icon": "https://sgrs.debot.ai/logo/f3910de6db4436ec3f1cc83cc1808a36.webp",
+     "mcap": 248177.35227410356
     }
    ]
   },
   {
-   "name": "羊群meme中文盘狂欢",
-   "desc": "懒羊羊、我羊你啊、熊出没等中文meme密集上线，BSC羊群效应明显，散户FOMO追涨。",
+   "name": "灾难温情叙事收割",
+   "desc": "小北地震救主人、羊foryou靠温情故事吸金，情绪盘走的是共情路线，接盘要小心。",
    "tokens": [
     {
-     "symbol": "懒羊羊",
+     "symbol": "小北",
      "chain": "bsc",
-     "ca": "0x2be3726e46c512951cf73bec1a5e1f3876ac7777"
+     "ca": "0xd3f552e09156a05150083d0fd1ae2c7c79677777",
+     "icon": "https://sgrs.debot.ai/image/7282b7c5277ea49249aca3b2b7fc07ff.webp",
+     "mcap": 5674.263774
     },
     {
      "symbol": "我羊你啊",
      "chain": "bsc",
-     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
-    },
-    {
-     "symbol": "熊走",
-     "chain": "bsc",
-     "ca": "0x118a24a617c0a1d03310e27bd141e409ecee7777"
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
+     "icon": "https://sgrs.debot.ai/logo/43b63d1c1078aa07e8bead556c794671.webp",
+     "mcap": 512172.2757
     }
    ]
   },
   {
-   "name": "Robinhood链上新币试水",
-   "desc": "SATS、WT在Robinhood链上线，成交量偏小但属新战场，资金试探性布局早期筹码。",
+   "name": "Robinhood新链冷启动",
+   "desc": "worldtrade六小时才35万量，Sats303、Original Memecoin更冷，新链流动性还没起来。",
    "tokens": [
-    {
-     "symbol": "SATS",
-     "chain": "rb",
-     "ca": "0x50a6ac23aec3bee5fe0260ec262e810b107b415e"
-    },
     {
      "symbol": "WT",
      "chain": "rb",
-     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
-    }
-   ]
-  },
-  {
-   "name": "老盘余温与上所预期",
-   "desc": "BEAT、CALYPSO上线两天仍有量，MEH在以太坊维持热度，资金博弈上所与项目方后续动作。",
-   "tokens": [
-    {
-     "symbol": "BEAT",
-     "chain": "sol",
-     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
+     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b",
+     "icon": "https://sgrs.debot.ai/logo/deee3a3dc731fd9a9cdbdc6db09bb8d8.webp",
+     "mcap": 147882.04038517558
     },
     {
-     "symbol": "CALYPSO",
-     "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
+     "symbol": "SATS",
+     "chain": "rb",
+     "ca": "0x50a6ac23aec3bee5fe0260ec262e810b107b415e",
+     "icon": "https://sgrs.debot.ai/logo/96478556094a7b3fe001e637e68f78cb.webp",
+     "mcap": 60950.91033639336
     },
     {
-     "symbol": "MEH",
-     "chain": "bsc",
-     "ca": "0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb"
+     "symbol": "BITCOIN",
+     "chain": "rb",
+     "ca": "0x9e9e4b0d45684b20a08c162725f4b9b1f9d9339b",
+     "icon": "https://sgrs.debot.ai/logo/bafkreieuemftfjs7kggc5sq24e54zr2skiptgwvacgnimnlnowy6ib6fay.webp",
+     "mcap": 6589.66529
     }
    ]
   }
