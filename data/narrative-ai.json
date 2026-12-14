@@ -1,132 +1,166 @@
 {
- "updated_at": "2026-12-14T16:57:23.654+08:00",
+ "updated_at": "2026-12-14T22:00:09.891+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "中文叙事屠榜BSC",
-   "desc": "Nihao一小时冲上千万成交，创生、小蚂蚁紧随，中文盘在BSC集体点火，资金抢的是老外看不懂的梗。",
+   "name": "铭文叙事回潮，Solana 抢跑",
+   "desc": "Inscribe 和 ORDYNALS 上线一小时内就吃满成交量，铭文题材在 Solana 上被重新点火，资金明显是抢跑式建仓。",
    "tokens": [
     {
-     "symbol": "Nihao",
-     "chain": "bsc",
-     "ca": "0x33d268b028b450d9570ec7c073216f0befac7777",
-     "icon": "https://sgrs.debot.ai/image/fd51787e263f35ebe50852a0f886e117.webp",
-     "mcap": 47656.7675
+     "symbol": "Inscribe",
+     "chain": "sol",
+     "ca": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+     "icon": "https://sgrs.debot.ai/logo/004a6686f7b332508b3fe9b828b084cd.webp",
+     "mcap": 102426.52502812263
     },
     {
-     "symbol": "创生",
-     "chain": "bsc",
-     "ca": "0xcb99feff4ec113efef8344fddb07155c05297777",
-     "icon": "https://sgrs.debot.ai/image/2517da2901c5885ee17da9d1d03b88c7.png",
-     "mcap": 4485.415405
+     "symbol": "ORDYNALS",
+     "chain": "sol",
+     "ca": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
+     "icon": "https://sgrs.debot.ai/logo/3bffee888a5f7208b88681f7872bd0fd.webp",
+     "mcap": 43730.432459999996
     },
     {
-     "symbol": "小蚂蚁",
-     "chain": "bsc",
-     "ca": "0xddb6643aa6882b4c7351dbf508c23fc901307777",
-     "icon": "https://sgrs.debot.ai/image/f52ae8f3cf03755468f80412ffe4eda0.webp",
-     "mcap": 8192.696255
+     "symbol": "XTC",
+     "chain": "sol",
+     "ca": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+     "icon": "https://sgrs.debot.ai/logo/f033753ef6dc682fb3117ca0fd0f7c53.webp",
+     "mcap": 27799.97424204696
     }
    ]
   },
   {
-   "name": "Solana新盘批量抢跑",
-   "desc": "Dumbell、DEARAI、BLOCKADE三盘几乎同时开，上线即放量，早鸟盘手在赌第一波接力。",
+   "name": "BSC 新盘批量点火",
+   "desc": "Pikku 上线不到五小时冲到榜首，FLAPPY 十二分钟就上量，BSC 新盘呈批量点火态势，短线资金在快速轮动。",
    "tokens": [
     {
-     "symbol": "Dumbell",
-     "chain": "sol",
-     "ca": "AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump",
-     "icon": "https://sgrs.debot.ai/logo/db38f32abd515ff8ba3bd3e0923a66b6.webp",
-     "mcap": 32374.04216583041
-    },
-    {
-     "symbol": "DEARAI",
-     "chain": "sol",
-     "ca": "AfAo1xCWemStArVvrA4xtvQxjUShXJpjBifFBimPETCH",
-     "icon": "https://sgrs.debot.ai/logo/bafkreiauzklapcljjt56u5r33lwnmi3mpptz5ulz2idcndg5rmgbvxjphi.webp",
-     "mcap": 3273.815917
-    },
-    {
-     "symbol": "BLOCKADE",
-     "chain": "sol",
-     "ca": "DxqdK9ceQhaUdiLn366i2ZVdTwddoY3ptkegvUPgpump",
-     "icon": "https://sgrs.debot.ai/logo/Qmctx16uCj82AVEK2ykpdUagFES3U5pzXyW5XYaDt4xYzB.webp",
-     "mcap": 1308.9698742798744
-    }
-   ]
-  },
-  {
-   "name": "名人账户蹭热度",
-   "desc": "Trump Accounts、Eloncoin、The Bitcoin Bull都是蹭名人叙事，量不大但散户FOMO进场快。",
-   "tokens": [
-    {
-     "symbol": "TA",
-     "chain": "sol",
-     "ca": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
-     "icon": "https://sgrs.debot.ai/logo/a076a15f4642679bb76fd0e2854d8618.webp",
-     "mcap": 190257.98631997764
-    },
-    {
-     "symbol": "ELON",
-     "chain": "sol",
-     "ca": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
-     "icon": "https://cdn.dexscreener.com/cms/images/0PJRXobSOTHPgu5F?width=800&height=800&quality=95&format=auto",
-     "mcap": 5230
-    },
-    {
-     "symbol": "ADAM",
-     "chain": "sol",
-     "ca": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-     "icon": "https://sgrs.debot.ai/logo/f3910de6db4436ec3f1cc83cc1808a36.webp",
-     "mcap": 248177.35227410356
-    }
-   ]
-  },
-  {
-   "name": "灾难温情叙事收割",
-   "desc": "小北地震救主人、羊foryou靠温情故事吸金，情绪盘走的是共情路线，接盘要小心。",
-   "tokens": [
-    {
-     "symbol": "小北",
+     "symbol": "Pikku",
      "chain": "bsc",
-     "ca": "0xd3f552e09156a05150083d0fd1ae2c7c79677777",
-     "icon": "https://sgrs.debot.ai/image/7282b7c5277ea49249aca3b2b7fc07ff.webp",
-     "mcap": 5674.263774
+     "ca": "0xc549337907C85dd48585B05aa49c9D49605176bD",
+     "icon": "https://cdn.dexscreener.com/cms/images/jWn3JbqnzDkNoRAv?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 20478454
+    },
+    {
+     "symbol": "FLAPPY",
+     "chain": "bsc",
+     "ca": "0xa1289f93ebc3e1a9ea6ab5a78a2355fbf90f7777",
+     "icon": "https://sgrs.debot.ai/image/9c5cdd2e271b45faebcab39d4a11facc.webp",
+     "mcap": 13082.652
+    },
+    {
+     "symbol": "SATSTONE",
+     "chain": "bsc",
+     "ca": "0x12b32d4740760f566cd049fc56cdc3ce2d237777",
+     "icon": "https://sgrs.debot.ai/image/c35fab90cfb15b0619ed56a6a685bdd5.png",
+     "mcap": 13854.160724698382
+    }
+   ]
+  },
+  {
+   "name": "动物系 meme 围猎",
+   "desc": "Soyjak、wojak 这类表情包动物币扎堆上线，中文社区跟风围猎，资金抱团短打，接力速度快但持续性存疑。",
+   "tokens": [
+    {
+     "symbol": "Soyjak",
+     "chain": "bsc",
+     "ca": "0x80da246bb2a6ae7b8dd02646c0fe9aa0a8847777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreicqapwg5rrj627zboleqj45gaplpdhlyfclycvyinjbkdx2ymrzka.png",
+     "mcap": 123585.661
+    },
+    {
+     "symbol": "wojak",
+     "chain": "bsc",
+     "ca": "0xedd7535c2af40802367987f788d5c18a76f07777",
+     "icon": "https://sgrs.debot.ai/image/85b8a70c1390350150e00566ce53b01b.webp",
+     "mcap": 3415.868907
+    },
+    {
+     "symbol": "MONO",
+     "chain": "sol",
+     "ca": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+     "icon": "https://sgrs.debot.ai/logo/812d7df04123e6de5b781cc70bf49ad2.webp",
+     "mcap": 2751.166744623164
+    }
+   ]
+  },
+  {
+   "name": "中文盘情绪拉满",
+   "desc": "币安量子、牛回、我羊你啊等中文命名币集中冒头，情绪面驱动明显，散户 FOMO 进场，成交量靠话题撑起来。",
+   "tokens": [
+    {
+     "symbol": "币安量子",
+     "chain": "bsc",
+     "ca": "0x54cd0e4c2b140b8147c7576b5292dd148eb27777",
+     "icon": "https://sgrs.debot.ai/image/6ffb0b0d3a92870d9f476f1af6dfb8ad.webp",
+     "mcap": 52789.16841243065
+    },
+    {
+     "symbol": "牛回",
+     "chain": "bsc",
+     "ca": "0x389b6d04a2aaab42441761e7497361042bc87777",
+     "icon": "https://sgrs.debot.ai/image/2b9cd318ea0d2634e50a628befb0bf18.webp",
+     "mcap": 40732.22001
     },
     {
      "symbol": "我羊你啊",
      "chain": "bsc",
      "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
      "icon": "https://sgrs.debot.ai/logo/43b63d1c1078aa07e8bead556c794671.webp",
-     "mcap": 512172.2757
+     "mcap": 353133.04079999996
     }
    ]
   },
   {
-   "name": "Robinhood新链冷启动",
-   "desc": "worldtrade六小时才35万量，Sats303、Original Memecoin更冷，新链流动性还没起来。",
+   "name": "AI 代理与名人账户联动",
+   "desc": "CALYPSO、BEAT、MESSIAH 走 AI 代理叙事，Robinhood 链上 AI Messiah 一小时就有量，名人账户效应带动早期资金试水。",
    "tokens": [
+    {
+     "symbol": "CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+     "icon": "https://sgrs.debot.ai/logo/eb597901155e50b47e670ebd81121c86.webp",
+     "mcap": 640761.2049994187
+    },
+    {
+     "symbol": "BEAT",
+     "chain": "sol",
+     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+     "icon": "https://sgrs.debot.ai/logo/5682137dcb977ca44973e3c476512d90.webp",
+     "mcap": 281051.1948132273
+    },
+    {
+     "symbol": "MESSIAH",
+     "chain": "rb",
+     "ca": "0x196c20899fc2bbcad1e39b8d3e823900f9751e18",
+     "icon": "https://sgrs.debot.ai/logo/ec0e77dbb8303fb731788419470879d4.webp",
+     "mcap": 22650.35685
+    }
+   ]
+  },
+  {
+   "name": "Robinhood 新链早鸟试探",
+   "desc": "VVET 上线七分钟就成交六十多万，Robinhood 链上新币稀少，资金把它当早鸟机会试探性埋伏，量小但关注度高。",
+   "tokens": [
+    {
+     "symbol": "VVET",
+     "chain": "rb",
+     "ca": "0x4b2979562ed0ee032b60bedc503550c7ab154728",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifrzeqpavnxg3lsoxaycf4sv2yxkmwybp45l5un6lmj5kk3swk6dy.png",
+     "mcap": 24548.70337
+    },
     {
      "symbol": "WT",
      "chain": "rb",
      "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b",
      "icon": "https://sgrs.debot.ai/logo/deee3a3dc731fd9a9cdbdc6db09bb8d8.webp",
-     "mcap": 147882.04038517558
+     "mcap": 60598.26936754621
     },
     {
-     "symbol": "SATS",
+     "symbol": "MESSIAH",
      "chain": "rb",
-     "ca": "0x50a6ac23aec3bee5fe0260ec262e810b107b415e",
-     "icon": "https://sgrs.debot.ai/logo/96478556094a7b3fe001e637e68f78cb.webp",
-     "mcap": 60950.91033639336
-    },
-    {
-     "symbol": "BITCOIN",
-     "chain": "rb",
-     "ca": "0x9e9e4b0d45684b20a08c162725f4b9b1f9d9339b",
-     "icon": "https://sgrs.debot.ai/logo/bafkreieuemftfjs7kggc5sq24e54zr2skiptgwvacgnimnlnowy6ib6fay.webp",
-     "mcap": 6589.66529
+     "ca": "0x196c20899fc2bbcad1e39b8d3e823900f9751e18",
+     "icon": "https://sgrs.debot.ai/logo/ec0e77dbb8303fb731788419470879d4.webp",
+     "mcap": 22650.35685
     }
    ]
   }
