@@ -127,7 +127,7 @@ function authFetch(url,opt){
     var hd=hdr();
     opt.headers=Object.assign({},opt.headers||{},hd);
     return fetch(url,opt).then(function(r){
-      return r.json().then(function(d){ return {ok:r.ok,d:d}; }).catch(function(){ return {ok:r.ok,d:null}; });
+      return r.text().then(function(t){ return new Response(t,{status:r.status,headers:{'content-type':'application/json'}}); });
     });
   };
   var expired = !a || !a.exp || Date.now() > a.exp - 60000;
