@@ -1,31 +1,31 @@
 {
- "updated_at": "2026-12-14T12:28:36.674+08:00",
+ "updated_at": "2026-12-14T12:54:30.553+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘狂欢",
-   "desc": "Solana 新盘集中爆发，WEIGHTS 一小时吸金超千万美元，短线资金围绕超早期资产高频抢跑。",
+   "name": "Solana妖币狂欢",
+   "desc": "Solana新盘密集上线，WEIGHTS单日近2000万美元成交领跑，资金在极短窗口内快速轮动抢筹。",
    "tokens": [
     {
      "symbol": "WEIGHTS",
      "chain": "sol",
-     "ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump"
-    },
-    {
-     "symbol": "BIT",
-     "chain": "sol",
-     "ca": "Eg6aUaMhtKT9Ac7Cr3TTWaD5UgpFxxASCPy4MVN4FQ1w"
+     "ca": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump"
     },
     {
      "symbol": "Thingy-Bob",
      "chain": "sol",
      "ca": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump"
+    },
+    {
+     "symbol": "BROK",
+     "chain": "sol",
+     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
     }
    ]
   },
   {
-   "name": "BSC双雄接力点火",
-   "desc": "Hooke 生态双币 HY 与 Hooke 几乎同步上线，四十分钟内巨量成交，BSC 短线情绪被迅速点燃。",
+   "name": "BSC土狗接力",
+   "desc": "BSC新币批量点火，HY上线1小时即冲上5000万量级，群内情绪被羊系与Hooke系接力带飞。",
    "tokens": [
     {
      "symbol": "HY",
@@ -45,45 +45,8 @@
    ]
   },
   {
-   "name": "Robinhood叙事抢跑",
-   "desc": "Robinhood 链上资产开始获得资金关注，WT 两小时冲上高位，传统金融概念在链上抢跑。",
-   "tokens": [
-    {
-     "symbol": "WT",
-     "chain": "rb",
-     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
-    },
-    {
-     "symbol": "POLYNIUM",
-     "chain": "rb",
-     "ca": "0xc5249815a254c5d2c3694e5c7ea1fd0298b34b34"
-    }
-   ]
-  },
-  {
-   "name": "Meme群落接力狂欢",
-   "desc": "Solana 老盘新盘交替接力，BROK、BEAT 等社区型 Meme 持续吸引散户资金轮动。",
-   "tokens": [
-    {
-     "symbol": "BROK",
-     "chain": "sol",
-     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-    },
-    {
-     "symbol": "BEAT",
-     "chain": "sol",
-     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
-    },
-    {
-     "symbol": "Dogeball",
-     "chain": "sol",
-     "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump"
-    }
-   ]
-  },
-  {
-   "name": "中文Meme觉醒潮",
-   "desc": "BSC 中文题材小币集体冒头，三羊开泰、汤圆等以文化梗接住情绪，资金小额试盘。",
+   "name": "羊群叙事再点火",
+   "desc": "三羊开泰、吉羊羊、羊foryou同日扎堆，中文吉祥梗群落化抱团，小额资金试盘氛围浓。",
    "tokens": [
     {
      "symbol": "羴",
@@ -91,9 +54,9 @@
      "ca": "0xcef46165ab42adeb9c47fb13aa00f93158447777"
     },
     {
-     "symbol": "汤圆",
+     "symbol": "吉羊羊",
      "chain": "bsc",
-     "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
+     "ca": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
     },
     {
      "symbol": "我羊你啊",
@@ -103,23 +66,60 @@
    ]
   },
   {
-   "name": "生活叙事新风潮",
-   "desc": "从下厨到早安暴富，生活化叙事币密集上线，资金追逐轻松话题与情绪共鸣。",
+   "name": "Robinhood叙事抢跑",
+   "desc": "worldtrade与Sats303在Robinhood链抢先上线，传统金融符号被拿来当新meme燃料，资金试探性进场。",
    "tokens": [
     {
-     "symbol": "kitchen",
-     "chain": "sol",
-     "ca": "f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump"
+     "symbol": "WT",
+     "chain": "rb",
+     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
     },
     {
-     "symbol": "早安暴富",
+     "symbol": "SATS",
+     "chain": "rb",
+     "ca": "0x50a6ac23aec3bee5fe0260ec262e810b107b415e"
+    }
+   ]
+  },
+  {
+   "name": "极速上币抢跑潮",
+   "desc": "INSCRIBE、BIT、ELON等币上线不足1小时即放量，抢跑情绪主导，资金追逐最早筹码。",
+   "tokens": [
+    {
+     "symbol": "INSCRIBE",
+     "chain": "sol",
+     "ca": "2LqHn7u5Jz3bdNHFCyeYwQQxCNs1BGbH9L5Jct8vpump"
+    },
+    {
+     "symbol": "BIT",
+     "chain": "sol",
+     "ca": "Eg6aUaMhtKT9Ac7Cr3TTWaD5UgpFxxASCPy4MVN4FQ1w"
+    },
+    {
+     "symbol": "ELON",
+     "chain": "sol",
+     "ca": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7"
+    }
+   ]
+  },
+  {
+   "name": "中文梗出海潮",
+   "desc": "中式英语、汤圆、币安慈善等中文文化符号上链，社区自传播驱动，成交偏小但话题性强。",
+   "tokens": [
+    {
+     "symbol": "中式英语",
      "chain": "bsc",
-     "ca": "0x12e0d5e4df69dfbadadc37d9576c97e9dcfe7777"
+     "ca": "0x4bb4522fa0881d36d15ebe28e6de8477562d7777"
     },
     {
-     "symbol": "Vibed",
-     "chain": "sol",
-     "ca": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump"
+     "symbol": "汤圆",
+     "chain": "bsc",
+     "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
+    },
+    {
+     "symbol": "币安慈善",
+     "chain": "bsc",
+     "ca": "0x3b1db420666cf8e32694b620f6e2ffb8ecad7777"
     }
    ]
   }
