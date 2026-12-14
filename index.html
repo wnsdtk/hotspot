@@ -524,6 +524,12 @@ html,body{overflow-x:hidden;max-width:100%;}
 
 .tico{flex:0 0 auto;}
 .tmc{font-style:normal; font-size:11px; color:#79725f; margin-left:5px; font-weight:600;}
+
+.qwh{display:flex; align-items:center; gap:5px; flex-wrap:wrap;}
+.qwh .pav{width:16px; height:16px; border-radius:50%; object-fit:cover; flex:0 0 auto;}
+.qwh .qop{font-size:10.5px; color:#8a8271;}
+.qwh .qhandle{font-size:11.5px; color:#a9760e; font-weight:700; text-decoration:none;}
+.qwh .qname{font-size:11px; color:#8a8271;}
 </style>
 </head>
 <body>
@@ -1294,7 +1300,14 @@ function htmlTweets(){
       +'<span><div><span class="lname">'+esc(p.name)+'</span> <span class="thandle muted">'+esc(t.handle||'')+'</span> <span class="badge red">最新</span></div>'
       +'<div class="muted small">'+fmtBj(t.time)+' · '+relTime(t.time)+'</div></span>'
       +'<span class="spacer"></span><span class="kbadge" style="background:'+p.color+'22;color:'+p.color+';border-color:'+p.color+'55;margin-right:0">'+esc(kn)+'</span></div>'
-      +'<div class="lbody">'+nl2br(esc(t.text||''))+'</div></div>';
+      +'<div class="lbody">'+nl2br(esc(t.text||''))+'</div>'
+      +(function(){ var ms=(t.media||[]).map(function(m){
+           if(m.type==='video')return '<video class="timg" controls preload="none" playsinline src="'+esc(m.url)+'"></video>';
+           return '<img class="timg" loading="lazy" src="'+esc(m.url)+'" alt="">';
+         }).join('');
+         return ms?('<div class="tmedia">'+ms+'</div>'):'';
+       })()
+      +'</div>';
   }).join('');
   var chips=[{k:'all',t:'全部'}].concat(PEOPLE.map(function(p){return {k:p.key,t:p.name};})).map(function(f){
     return '<button class="chip'+(UI.filter===f.k?' on':'')+'" data-act="tweet-filter" data-f="'+f.k+'">'+esc(f.t)+'</button>';
@@ -1698,8 +1711,13 @@ function histCard(t){
   }).join('');
   var parent='';
   if(t.parent_text){
-    var who=t.parent_handle?('@'+String(t.parent_handle).replace(/^@/,'')):(t.parent_author||'');
-    parent='<div class="qtw"><div class="qwh">'+(t.kind==='reply'?'\u56de\u590d':'\u5f15\u7528')+' '+esc(who)+'</div>'
+    var ph=String(t.parent_handle||'').replace(/^@/,'');
+    var pav=ph?('<img class="pav" loading="lazy" src="https://unavatar.io/twitter/'+encodeURIComponent(ph)+'" onerror="this.style.display=\'none\'" alt="">'):'';
+    parent='<div class="qtw"><div class="qwh">'+pav
+      +'<span class="qop">'+(t.kind==='reply'?'\u56de\u590d':'\u5f15\u7528')+'</span>'
+      +(ph?('<a class="qhandle" target="_blank" rel="noopener" href="https://x.com/'+esc(ph)+'">@'+esc(ph)+'</a>'):'')
+      +(t.parent_author?'<span class="qname">'+esc(t.parent_author)+'</span>':'')
+      +'</div>'
       +'<div class="qtx">'+nl2br(esc(cleanParagraph(t.parent_text)))+'</div></div>';
   }
   var kn=KIND_NAME[t.kind]||t.kind||'';
