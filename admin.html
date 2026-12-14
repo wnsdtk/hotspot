@@ -104,6 +104,41 @@ function toEmail(u){ return u.toLowerCase()+CFG.MAIL; }
 function hdr(){ var a=auth(); return {'apikey':CFG.KEY,'content-type':'application/json',
   'Authorization':'Bearer '+(a?a.token:'')}; }
 
+function refreshToken(){
+  var a=auth();
+  if(!a||!a.refresh) return Promise.resolve(false);
+  return fetch(CFG.URL+'/auth/v1/token?grant_type=refresh_token',{method:'POST',
+    headers:{'apikey':CFG.KEY,'content-type':'application/json'},
+    body:JSON.stringify({refresh_token:a.refresh})})
+  .then(function(r){ return r.json().then(function(d){ return {ok:r.ok,d:d}; }); })
+  .then(function(x){
+    if(!x.ok||!x.d.access_token) return false;
+    saveAuth({user:a.user,token:x.d.access_token,uid:a.uid,refresh:x.d.refresh_token||a.refresh,
+      exp:(Date.now()+(Number(x.d.expires_in)||3600)*1000)});
+    return true;
+  })
+  .catch(function(){ return false; });
+}
+
+function authFetch(url,opt){
+  var a=auth();
+  opt=opt||{};
+  var doIt=function(){
+    var hd=hdr();
+    opt.headers=Object.assign({},opt.headers||{},hd);
+    return fetch(url,opt).then(function(r){
+      return r.json().then(function(d){ return {ok:r.ok,d:d}; }).catch(function(){ return {ok:r.ok,d:null}; });
+    });
+  };
+  var expired = !a || !a.exp || Date.now() > a.exp - 60000;
+  var p = expired ? refreshToken().then(function(){ return doIt(); }) : doIt();
+  return p.then(function(res){
+    if(res && res.d && /JWT expired/i.test(String(res.d.message||res.d.hint||'')))
+      return refreshToken().then(function(){ return doIt(); });
+    return res;
+  });
+}
+
 function login(){
   if(!CFG.URL){ msg('login-msg','尚未配置 Supabase（URL / KEY）'); return; }
   var u=el('u').value.trim(), p=el('p').value;
@@ -115,7 +150,8 @@ function login(){
   .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
   .then(function(x){
     if(!x.ok||!x.d.access_token){ msg('login-msg','账号或密码错误'); return; }
-    saveAuth({user:u,token:x.d.access_token,uid:x.d.user&&x.d.user.id});
+    saveAuth({user:u,token:x.d.access_token,uid:x.d.user&&x.d.user.id,
+      refresh:x.d.refresh_token||'', exp:(Date.now()+(Number(x.d.expires_in)||3600)*1000)});
     start();
   })
   .catch(function(e){ msg('login-msg','网络错误：'+e.message); });
@@ -131,11 +167,12 @@ function start(){
 
 function loadUsers(){
   el('rows').innerHTML='<tr><td colspan="3" style="color:var(--muted)">加载中…</td></tr>';
-  fetch(CFG.URL+'/rest/v1/rpc/admin_users',{method:'POST',headers:hdr(),body:'{}'})
+  authFetch(CFG.URL+'/rest/v1/rpc/admin_users',{method:'POST',body:'{}'})
     .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
     .then(function(x){
       if(!x.ok||!Array.isArray(x.d)){
         var m=(x.d&&(x.d.message||x.d.hint))||'无权限（需要管理员账号）';
+      if(/JWT expired|登录状态无效/i.test(String(m))){ m='登录已过期，请点右上角「退出」重新登录'; }
         el('rows').innerHTML='<tr><td colspan="3" class="err">'+m+'</td></tr>'; return;
       }
       if(!x.d.length){ el('rows').innerHTML='<tr><td colspan="3" style="color:var(--muted)">暂无用户</td></tr>'; return; }
@@ -162,7 +199,7 @@ function grant(){
   var u=el('g-user').value.trim(), days=Number(el('g-days').value);
   if(!u){ msg('grant-msg','请输入账号'); return; }
   msg('grant-msg','处理中…',true);
-  fetch(CFG.URL+'/rest/v1/rpc/admin_grant',{method:'POST',headers:hdr(),
+  authFetch(CFG.URL+'/rest/v1/rpc/admin_grant',{method:'POST',
     body:JSON.stringify({p_username:u,p_days:days})})
   .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
   .then(function(x){
@@ -178,7 +215,7 @@ function resetPw(){
   if(!/^[a-z0-9_]{3,20}$/.test(u)){ msg('reset-msg','账号格式不对'); return; }
   if(p.length<6){ msg('reset-msg','新密码至少 6 位'); return; }
   msg('reset-msg','处理中…',true);
-  fetch(CFG.URL+'/rest/v1/rpc/admin_reset_password',{method:'POST',headers:hdr(),
+  authFetch(CFG.URL+'/rest/v1/rpc/admin_reset_password',{method:'POST',
     body:JSON.stringify({p_username:u,p_password:p})})
   .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
   .then(function(x){
