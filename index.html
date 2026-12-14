@@ -533,6 +533,13 @@ html,body{overflow-x:hidden;max-width:100%;}
 
 .qwh .pav.ph{display:inline-flex; align-items:center; justify-content:center; width:16px; height:16px;
   border-radius:50%; background:#efe9dc; color:#a9760e; font-size:10px; font-weight:700;}
+
+/* ===== 历史推文 日期隔断 ===== */
+.histpanel .datehead{display:flex; align-items:center; gap:8px; margin:18px 0 8px; padding-top:12px;
+  border-top:1px solid #e6dfce; font-size:13px; font-weight:800; color:#181c24; letter-spacing:.2px;}
+.histpanel .datehead:first-of-type{margin-top:10px;}
+.histpanel .datehead .muted{font-weight:500; font-size:11px; color:#8a8271;}
+.histpanel .htime{font-weight:800; color:#3a3f4a;}
 </style>
 </head>
 <body>
@@ -1780,7 +1787,7 @@ function htmlCounts(){
       +'<span class="hp-close" data-act="hist-open" data-p="'+esc(open)+'">\u6536\u8d77</span></div>';
     if(!ds.length)h+='<div class="empty">\u6682\u65e0\u6570\u636e</div>';
     ds.forEach(function(d){
-      h+='<div class="datehead" style="margin-top:12px">'+esc(d)+' <span class="muted small">\u5171 '+g[d].length+' \u6761</span></div>';
+      h+='<div class="datehead"><span>'+esc(d)+'</span><span class="muted small">\u5171 '+g[d].length+' \u6761</span></div>';
       h+=g[d].slice().sort(function(a,b){return Date.parse(b.time)-Date.parse(a.time);}).map(histCard).join('');
     });
     if(total>mine.length){
