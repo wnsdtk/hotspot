@@ -1745,14 +1745,25 @@ function histCard(t){
   var parent='';
   if(t.parent_text){
     var ph=String(t.parent_handle||'').replace(/^@/,'');
-    var pav=ph?('<img class="pav" loading="lazy" src="https://unavatar.io/twitter/'+encodeURIComponent(ph)+'" onerror="this.style.display=\'none\'" alt="">')
-         :('<span class="pav ph">'+esc(String(t.parent_author||'?').charAt(0))+'</span>');
+    var pavi=t.parent_avatar||(ph?('https://unavatar.io/twitter/'+encodeURIComponent(ph)):'');
+    var pav=pavi?('<img class="pav" loading="lazy" src="'+esc(pavi)+'" onerror="this.style.display=\'none\'" alt="">')
+         :('<span class="pav ph">'+esc(String(t.parent_author||t.parent_handle||'?').charAt(0))+'</span>');
     parent='<div class="qtw"><div class="qwh">'+pav
       +'<span class="qop">'+(t.kind==='reply'?'\u56de\u590d':'\u5f15\u7528')+'</span>'
       +(ph?('<a class="qhandle" target="_blank" rel="noopener" href="https://x.com/'+esc(ph)+'">@'+esc(ph)+'</a>'):'')
       +(t.parent_author?'<span class="qname">'+esc(t.parent_author)+'</span>':(ph?'':'<span class="qname">某条推文</span>'))
       +'</div>'
-      +'<div class="qtx">'+nl2br(esc(cleanParagraph(t.parent_text)))+'</div></div>';
+      +'<div class="qtx">'+nl2br(esc(cleanParagraph(t.parent_text)))+'</div>'
+      +((t.parent_media||[]).map(function(m){
+          var isV=m.type==='video'||/\.(mp4|webm|m3u8|mov)(\?|$)/i.test(String(m.url||''));
+          if(isV)return '<video class="timg" controls preload="metadata" playsinline src="'+esc(m.url)+'"></video>';
+          return '<img class="timg" loading="lazy" src="'+esc(m.url)+'" alt="">';
+        }).join('')?('<div class="tmedia qmedia">'+(t.parent_media||[]).map(function(m){
+          var isV=m.type==='video'||/\.(mp4|webm|m3u8|mov)(\?|$)/i.test(String(m.url||''));
+          if(isV)return '<video class="timg" controls preload="metadata" playsinline src="'+esc(m.url)+'"></video>';
+          return '<img class="timg" loading="lazy" src="'+esc(m.url)+'" alt="">';
+        }).join('')+'</div>'):'')
+      +'</div>';
     var __pt=cleanParagraph(t.parent_text)||'', __own=String(t.text||'');
     function __norm(x){return String(x||'').replace(/\s+/g,'');}
     var __dup=__pt && (__norm(__own).indexOf(__norm(__pt))>=0 && __norm(__pt).length>12
