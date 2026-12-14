@@ -1,9 +1,11 @@
-// scripts/enrich-data.mjs — 给 summary-daily.json 里的币补头像和市值（Dexscreener）
-// 输出写回 data/summary-daily.json；没有新增缺口时不发请求。
+// scripts/enrich-data.mjs — 给 summary-daily.json / narrative-ai.json 里的币补头像和市值（Dexscreener）
+// 没有缺口时不发请求。
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const PATH = 'data/summary-daily.json';
-if (!existsSync(PATH)) { console.log('no summary-daily.json'); process.exit(0); }
+const FILES = [
+  { path: 'data/summary-daily.json', kind: 'coins' },
+  { path: 'data/narrative-ai.json', kind: 'tokens' },
+];
 
 const UA = { accept: 'application/json', 'user-agent': 'hotspot-bot/1.0' };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -14,24 +16,33 @@ async function jget(url) {
   return r.json();
 }
 
-const data = JSON.parse(readFileSync(PATH, 'utf8'));
-const need = new Map(); // ca -> true
-function scan(obj) {
+const docs = [];
+const need = new Set();
+
+function scan(obj, kind, doc) {
   if (!obj || typeof obj !== 'object') return;
-  if (Array.isArray(obj)) { obj.forEach(scan); return; }
+  if (Array.isArray(obj)) { obj.forEach((x) => scan(x, kind, doc)); return; }
   for (const [k, v] of Object.entries(obj)) {
-    if (k === 'coins' && Array.isArray(v)) {
+    if (k === kind && Array.isArray(v)) {
       for (const c of v) {
-        if (c && c.ca && (!c.icon || !c.mcap)) need.set(String(c.ca).toLowerCase(), true);
+        if (c && c.ca && (!c.icon || !c.mcap)) need.add(String(c.ca).toLowerCase());
       }
-    } else if (typeof v === 'object') {
-      scan(v);
+    } else if (v && typeof v === 'object') {
+      scan(v, kind, doc);
     }
   }
 }
-scan(data);
 
-const cas = [...need.keys()];
+for (const f of FILES) {
+  if (!existsSync(f.path)) continue;
+  try {
+    const d = JSON.parse(readFileSync(f.path, 'utf8'));
+    docs.push({ ...f, data: d });
+    scan(d, f.kind, null);
+  } catch (e) { console.log('skip', f.path, e.message); }
+}
+
+const cas = [...need];
 console.log('need icons/mcap:', cas.length);
 if (!cas.length) process.exit(0);
 
@@ -59,28 +70,27 @@ for (let i = 0; i < cas.length; i += 25) {
 }
 
 let filled = 0, missing = 0;
-function apply(obj) {
+function apply(obj, kind) {
   if (!obj || typeof obj !== 'object') return;
-  if (Array.isArray(obj)) { obj.forEach(apply); return; }
+  if (Array.isArray(obj)) { obj.forEach((x) => apply(x, kind)); return; }
   for (const [k, v] of Object.entries(obj)) {
-    if (k === 'coins' && Array.isArray(v)) {
+    if (k === kind && Array.isArray(v)) {
       for (const c of v) {
         if (!c || !c.ca) continue;
         const f = found[String(c.ca).toLowerCase()];
         if (f) {
           if (!c.icon && f.icon) { c.icon = f.icon; filled++; }
           if (!c.mcap && f.mcap) { c.mcap = f.mcap; filled++; }
-        } else {
-          missing++;
-        }
+        } else missing++;
       }
-    } else if (typeof v === 'object') {
-      apply(v);
+    } else if (v && typeof v === 'object') {
+      apply(v, kind);
     }
   }
 }
-apply(data);
 
-// 只保留 coins 上的 icon/mcap 字段，其它不变
-writeFileSync(PATH, JSON.stringify(data, null, 1) + '\n', 'utf8');
+for (const doc of docs) {
+  apply(doc.data, doc.kind);
+  writeFileSync(doc.path, JSON.stringify(doc.data, null, 1) + '\n', 'utf8');
+}
 console.log('enriched fields:', filled, '| not found:', missing);
