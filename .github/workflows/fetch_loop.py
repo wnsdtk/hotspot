@@ -409,14 +409,39 @@ def fetch_tweets(state_dir, tr_cache, out_dir=None):
     new_count = 0
     for key, channel, default_person in CHANNELS:
         try:
-            r = http.get(
-                f"https://snowy-mud-3037.rj982946925.workers.dev/?u=https://t.me/s/{channel}",
-                headers={"User-Agent": UA_IPHONE},
-                timeout=30,
-            )
-            r.raise_for_status()
-            soup = BeautifulSoup(r.text, "html.parser")
-            msgs = soup.select("div.tgme_widget_message_wrap")
+            # v2: 首页 + 往前翻 3 页（用于回填旧条目的回复/引用对象）
+            all_msgs = []
+            before = None
+            for page_i in range(4):
+                u = f"https://t.me/s/{channel}" + (f"?before={before}" if before else "")
+                r = http.get(
+                    "https://snowy-mud-3037.rj982946925.workers.dev/?u=" + u,
+                    headers={"User-Agent": UA_IPHONE},
+                    timeout=30,
+                )
+                r.raise_for_status()
+                soup = BeautifulSoup(r.text, "html.parser")
+                msgs = soup.select("div.tgme_widget_message_wrap")
+                if not msgs:
+                    break
+                all_msgs.extend(msgs)
+                ids = []
+                for _m in msgs:
+                    _post = _m.select_one("div.tgme_widget_message[data-post]")
+                    if _post:
+                        _dp = _post.get("data-post", "")
+                        if "/" in _dp:
+                            try:
+                                ids.append(int(_dp.rsplit("/", 1)[1]))
+                            except Exception:
+                                pass
+                if not ids:
+                    break
+                nxt = min(ids)
+                if before is not None and nxt >= before:
+                    break
+                before = nxt
+            msgs = all_msgs
             if not msgs:
                 print(f"  [tweets] {channel}: no posts parsed, keeping store")
                 continue
