@@ -322,9 +322,9 @@ def parse_post(msg, default_person):
 
     parent_author, parent_handle = "", ""
     joined = "\n".join(lines[:9])
-    mrel = re.search(r"(?:\u56de\u590d\u4e86|\u5f15\u7528\u4e86|\u8f6c\u63a8\u4e86)\s*\n?\s*(.+?)\s*\n?\s*@([A-Za-z0-9_]+)", joined)
+    mrel = re.search(r"(?:\u56de\u590d\u4e86|\u5f15\u7528\u4e86|\u8f6c\u63a8\u4e86)[^@\n]{0,60}@([A-Za-z0-9_]+)", joined)
     if mrel:
-        parent_author, parent_handle = mrel.group(1).strip(), mrel.group(2)
+        parent_author, parent_handle = "", mrel.group(1)
 
     zh_parts, en_parts = [], []
     in_en = False
