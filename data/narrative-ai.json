@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T14:51:18.093+08:00",
+ "updated_at": "2026-12-14T15:07:49.593+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "BSC彩书狂欢开场",
-   "desc": "CCB上线47分钟冲上榜首，BSC新盘集体点火，资金从Solana回流BSC抢首波。",
+   "name": "BSC新盘一小时破千万",
+   "desc": "CCB上线仅1小时成交破千万美元，中文盘抢跑情绪浓烈，资金在BSC上批量点火新叙事。",
    "tokens": [
     {
      "symbol": "CCB",
@@ -12,20 +12,20 @@
      "ca": "0xf4926c83139e73b7ba831f41c487d5eb10a47777"
     },
     {
+     "symbol": "懒羊羊",
+     "chain": "bsc",
+     "ca": "0x2be3726e46c512951cf73bec1a5e1f3876ac7777"
+    },
+    {
      "symbol": "我们",
      "chain": "bsc",
      "ca": "0x2a80053e85f6ab91a86fabb67e183044a4cd7777"
-    },
-    {
-     "symbol": "熊走",
-     "chain": "bsc",
-     "ca": "0x118a24a617c0a1d03310e27bd141e409ecee7777"
     }
    ]
   },
   {
    "name": "Solana早鸟围猎新代码",
-   "desc": "INSCRIBE、LOOK等超新盘密集上线，早鸟地址批量扫货，博30分钟内翻倍。",
+   "desc": "INSCRIBE、MISANTHROPIC等新符号扎堆上线，Solana早鸟资金快进快出，围猎超短窗口。",
    "tokens": [
     {
      "symbol": "INSCRIBE",
@@ -33,9 +33,30 @@
      "ca": "Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia"
     },
     {
-     "symbol": "LOOK",
+     "symbol": "MISANTHROPIC",
      "chain": "sol",
-     "ca": "BkBZfRLwejdgh1kTmq74VvR71eoopMuXcAQbAiBxpump"
+     "ca": "dC6fyXbfWX2azRY29zQGpiABe3QY5XRaTyknodGKs57"
+    },
+    {
+     "symbol": "himster",
+     "chain": "sol",
+     "ca": "FFENmguD1GcYTQgNokBKx2yWDukdAbBmdKyHgvPmpump"
+    }
+   ]
+  },
+  {
+   "name": "AI代理叙事接力上链",
+   "desc": "AGENT上线39分钟即冲量，WEIGHTS、BROK接力，AI代理题材在Solana形成资金抱团。",
+   "tokens": [
+    {
+     "symbol": "AGENT",
+     "chain": "sol",
+     "ca": "GGQZdnVZu8RTgoDe3TzWwAfMfmitearuef2e63YDpump"
+    },
+    {
+     "symbol": "WEIGHTS",
+     "chain": "sol",
+     "ca": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump"
     },
     {
      "symbol": "BROK",
@@ -45,35 +66,9 @@
    ]
   },
   {
-   "name": "权重与心跳接力抱团",
-   "desc": "WEIGHTS、BEAT等20小时前上线项目成交量仍高，资金在Solana老新盘间接力。",
+   "name": "羊群meme中文盘狂欢",
+   "desc": "懒羊羊、我羊你啊、熊出没等中文meme密集上线，BSC羊群效应明显，散户FOMO追涨。",
    "tokens": [
-    {
-     "symbol": "WEIGHTS",
-     "chain": "sol",
-     "ca": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump"
-    },
-    {
-     "symbol": "BEAT",
-     "chain": "sol",
-     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
-    },
-    {
-     "symbol": "ECHO",
-     "chain": "sol",
-     "ca": "2n9sCcqj1GiHUZ3ZpxvZXLWRkeZp2KQyZQEdGnAbpump"
-    }
-   ]
-  },
-  {
-   "name": "动物系中文盘羊群效应",
-   "desc": "熊出没、懒羊羊、我羊你啊扎堆BSC，中文社区FOMO跟风，短线资金快进快出。",
-   "tokens": [
-    {
-     "symbol": "熊出没",
-     "chain": "",
-     "ca": ""
-    },
     {
      "symbol": "懒羊羊",
      "chain": "bsc",
@@ -83,43 +78,48 @@
      "symbol": "我羊你啊",
      "chain": "bsc",
      "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+    },
+    {
+     "symbol": "熊走",
+     "chain": "bsc",
+     "ca": "0x118a24a617c0a1d03310e27bd141e409ecee7777"
     }
    ]
   },
   {
-   "name": "Robinhood新所抢跑试水",
-   "desc": "WT、SATS上线数小时即有量，资金试探Robinhood链新资产，博上所溢价。",
+   "name": "Robinhood链上新币试水",
+   "desc": "SATS、WT在Robinhood链上线，成交量偏小但属新战场，资金试探性布局早期筹码。",
    "tokens": [
-    {
-     "symbol": "WT",
-     "chain": "rb",
-     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
-    },
     {
      "symbol": "SATS",
      "chain": "rb",
      "ca": "0x50a6ac23aec3bee5fe0260ec262e810b107b415e"
+    },
+    {
+     "symbol": "WT",
+     "chain": "rb",
+     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
     }
    ]
   },
   {
-   "name": "名人币与企鹅恐慌分化",
-   "desc": "ELON、ADELIE等题材币量能萎缩，早期获利盘出逃，跟风资金转向新盘。",
+   "name": "老盘余温与上所预期",
+   "desc": "BEAT、CALYPSO上线两天仍有量，MEH在以太坊维持热度，资金博弈上所与项目方后续动作。",
    "tokens": [
     {
-     "symbol": "ELON",
+     "symbol": "BEAT",
      "chain": "sol",
-     "ca": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7"
+     "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
     },
     {
-     "symbol": "ADELIE",
+     "symbol": "CALYPSO",
      "chain": "sol",
-     "ca": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump"
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     },
     {
-     "symbol": "Punch",
-     "chain": "sol",
-     "ca": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump"
+     "symbol": "MEH",
+     "chain": "bsc",
+     "ca": "0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb"
     }
    ]
   }
