@@ -2562,10 +2562,13 @@ function pollWorkerSlow(){
 }
 /* ============ refresh / boot ============ */
 
-function refresh(){
-  var jobs=DATA_FILES.map(function(j){return fetchData(j[1]).then(function(d){return [j[0],d];});});
-  jobs.push(fetchJson(XXAPI_WB).then(function(d){return ['wb',d];}));
-  jobs.push(fetchJson(XXAPI_DY).then(function(d){return ['dy',d];}));
+function refresh(subset){
+  var LIST=subset||DATA_FILES;
+  var jobs=LIST.map(function(j){return fetchData(j[1]).then(function(d){return [j[0],d];});});
+  if(!subset){
+    jobs.push(fetchJson(XXAPI_WB).then(function(d){return ['wb',d];}));
+    jobs.push(fetchJson(XXAPI_DY).then(function(d){return ['dy',d];}));
+  }
   return Promise.all(jobs).then(function(results){
     var data={},wb=null,dy=null;
     results.forEach(function(r){
@@ -2629,7 +2632,10 @@ function boot(){
   hydrateCache();
   updateSections();
   fetchLiq(UI.liq.iv,true).then(function(){updateSections();});
-  refresh();
+  var FAST=[['narrAi','narrative-ai.json'],['bsc','trench-bsc.json'],['sol','trench-sol.json'],
+            ['trending','trending.json'],['tweets','tweets.json'],['douyin','douyin.json'],['weibo','weibo.json']];
+  refresh(FAST).then(function(){ updateSections(); });
+  setTimeout(function(){ refresh(); }, 1500);
   setInterval(refresh,POLL_MS);
   // v9: Worker 10s polling for tweets/trench (real-time)
   setTimeout(pollWorkerFast, 3000); // first poll after 3s
@@ -2990,8 +2996,8 @@ window.__narrV2=function(){
         return '<a href="'+esc(debotUrl(k,t.ca||''))+'" style="border-color:'+c[0]+';background:'+c[1]+';color:'+c[2]+';font-weight:700">'
           +esc(t.symbol)+mcv+'<i style="color:'+c[0]+';opacity:.6;margin-left:5px">'+c[3]+'</i></a>';
       }).join('');
-      return '<div class="nrrow" style="display:block"><div style="font-size:14.5px;font-weight:800;color:#14181f;margin-bottom:5px">'+esc(x.name)+'</div>'
-        +'<div style="font-size:13px;line-height:1.75;color:#3a3f4a;padding:0 0 7px;font-weight:500">'+esc(x.desc||'')+'</div>'
+      return '<div class="nrrow" style="display:block"><div style="font-size:13.4px;font-weight:800;color:#14181f;margin-bottom:5px">'+esc(x.name)+'</div>'
+        +'<div style="font-size:12.2px;line-height:1.7;color:#3a3f4a;padding:0 0 6px;font-weight:500">'+esc(x.desc||'')+'</div>'
         +'<div class="nrtok" style="padding-bottom:2px;gap:6px">'+toks+'</div></div>';
     }).join('');
     h+='<div class="nrhint">由 DeepSeek 归纳（每天 10:00 / 15:00 / 22:00，仅统计 2 天内新币）。</div>';
