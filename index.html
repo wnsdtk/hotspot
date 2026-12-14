@@ -521,6 +521,9 @@ html,body{overflow-x:hidden;max-width:100%;}
 .iconbtn.refresh-btn.spinning{background:#fdf6e4; border-color:#a9760e; color:#a9760e;}
 .iconbtn.refresh-btn.spinning svg{animation:hs-spin .85s linear infinite;}
 @keyframes hs-spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+.tico{flex:0 0 auto;}
+.tmc{font-style:normal; font-size:11px; color:#79725f; margin-left:5px; font-weight:600;}
 </style>
 </head>
 <body>
@@ -598,6 +601,49 @@ var S={data:{}, wb:null, dy:null, prevHotlist:null, hotlistRows:null, douyinOk:f
 var UI={tab:'all', filter:'all', expanded:{liq:true}, liq:{chain:'bsc', iv:'24h'}, histOpen:null, dyN:10, wbN:10, dailyPerson:null, days:{}};
 /* ============ helpers ============ */
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+/* ===== 代币头像 / 市值 ===== */
+var __tkIdxMemo=null, __tkIdxKey='';
+function __tkIdx(){
+  var key=(S.data.bsc&&S.data.bsc.updated_at||'')+'|'+(S.data.trending&&S.data.trending.updated_at||'');
+  if(__tkIdxMemo&&__tkIdxKey===key) return __tkIdxMemo;
+  var byS={}, byC={};
+  ['bsc','sol','rb'].forEach(function(k){
+    var d=S.data[k];
+    (d&&d.tokens||[]).forEach(function(t){
+      if(!t||!t.symbol)return;
+      var k2=String(t.symbol).replace(/^\$/,'').toUpperCase();
+      var rec={icon:t.icon||'', mc:Number(t.market_cap)||0};
+      if(!byS[k2]||(!byS[k2].icon&&rec.icon)) byS[k2]=rec;
+      if(t.ca&&(!byC[String(t.ca).toLowerCase()]||!byC[String(t.ca).toLowerCase()].icon)) byC[String(t.ca).toLowerCase()]=rec;
+    });
+  });
+  var tr=S.data.trending;
+  if(tr&&tr.chains) Object.keys(tr.chains).forEach(function(ch){
+    (tr.chains[ch]||[]).forEach(function(x){
+      if(!x||!x.symbol)return;
+      var k2=String(x.symbol).replace(/^\$/,'').toUpperCase();
+      if(!byS[k2]) byS[k2]={icon:'',mc:Number(x.mcap)||0};
+      else if(!byS[k2].mc) byS[k2].mc=Number(x.mcap)||0;
+      if(x.ca&&!byC[String(x.ca).toLowerCase()]) byC[String(x.ca).toLowerCase()]={icon:'',mc:Number(x.mcap)||0};
+    });
+  });
+  __tkIdxKey=key; __tkIdxMemo={byS:byS,byC:byC};
+  return __tkIdxMemo;
+}
+function tkInfo(sym,ca){
+  var idx=__tkIdx(); var k=String(sym||'').replace(/^\$/,'').toUpperCase();
+  return (ca&&idx.byC[String(ca).toLowerCase()])||idx.byS[k]||{};
+}
+function tkIco(sym,ca,size){
+  var info=tkInfo(sym,ca); var sz=size||14;
+  if(info.icon) return '<img class="tico" src="'+esc(info.icon)+'" loading="lazy" onerror="this.style.display=\'none\'" style="width:'+sz+'px;height:'+sz+'px;border-radius:50%;object-fit:cover;vertical-align:-2px;margin-right:4px">';
+  var ch=(String(sym||'?').replace(/^[\$#]/,'')[0]||'?').toUpperCase();
+  return '<span class="tico ph" style="display:inline-flex;width:'+sz+'px;height:'+sz+'px;border-radius:50%;background:#efe9dc;color:#a9760e;align-items:center;justify-content:center;font-size:'+Math.max(9,sz-4)+'px;font-weight:700;margin-right:4px;vertical-align:-2px;flex:0 0 auto">'+esc(ch)+'</span>';
+}
+function tkMcTxt(sym,ca){
+  var info=tkInfo(sym,ca);
+  return info.mc?fmtVol(info.mc):'';
+}
 function nl2br(s){return s.replace(/\n/g,'<br>');}
 /* v16: update frequency + last update time for every section */
 function fmtTime(ts){if(!ts)return '--:--:--';var d=new Date(ts);return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+':'+('0'+d.getSeconds()).slice(-2);}
@@ -858,7 +904,7 @@ function dailyPeriod(p,label,range,emoji){
   var rows=coins.map(function(c){
     var cn=chainName(c.chain);
     var sym=String(c.symbol||'').replace(/^\$/,'');
-    return '<a class="dcoin" href="'+esc(debotUrl(c.chain,c.ca))+'"><b>$'+esc(sym)+'</b>'
+    return '<a class="dcoin" href="'+esc(debotUrl(c.chain,c.ca))+'"><b>'+tkIco(c.symbol,c.ca,14)+'$'+esc(sym)+(tkMcTxt(c.symbol,c.ca)?'<i class="tmc">'+tkMcTxt(c.symbol,c.ca)+'</i>':'')+'</b>'
       +'<span style="color:'+(CCOL[c.chain]||CCOL[cn]||'#79725f')+';font-weight:800;font-size:12.5px;letter-spacing:.2px">'+esc(cn)+'</span>'
       +'<span class="dhit">出现 '+esc(c.hits)+' 次</span></a>';
   }).join('');
@@ -880,7 +926,8 @@ function chainNarrative(dd){
         var chips=list.map(function(c){
           var chg=(c.chg24==null||isNaN(c.chg24))?'':((c.chg24>=0?'+':'')+Number(c.chg24).toFixed(1)+'%');
           var col=(c.chg24>=0)?'#00C805':'#e5484d';
-          return '<a class="cnc" href="'+esc(debotUrl(CHKEY[k]||'bsc', c.ca))+'">$'+esc(c.symbol)
+          return '<a class="cnc" href="'+esc(debotUrl(CHKEY[k]||'bsc', c.ca))+'">'+tkIco(c.symbol,c.ca,13)+'$'+esc(c.symbol)
+            +(c.mcap?'<i class="tmc" style="color:#79725f;font-weight:600;margin-left:4px">'+fmtVol(c.mcap)+'</i>':'')
             +(chg?'<i style="color:'+col+'">'+chg+'</i>':'')+'</a>';
         }).join('');
         var CC={BSC:'#F0B90B',Solana:'#A371FF',Ethereum:'#2f6feb',Base:'#0052FF'};
@@ -2674,7 +2721,8 @@ function boot(){
   updateSections();
   fetchLiq(UI.liq.iv,true).then(function(){updateSections();});
   var FAST=[['narrAi','narrative-ai.json'],['bsc','trench-bsc.json'],['sol','trench-sol.json'],
-            ['trending','trending.json'],['tweets','tweets.json'],['douyin','douyin.json'],['weibo','weibo.json']];
+            ['trending','trending.json'],['tweets','tweets.json'],['douyin','douyin.json'],['weibo','weibo.json'],
+            ['daily','summary-daily.json'],['tags','tags-halfhour.json']];
   refresh(FAST).then(function(){ updateSections(); });
   setTimeout(function(){ refresh(); }, 1500);
   setInterval(refresh,POLL_MS);
@@ -3037,7 +3085,7 @@ window.__narrV2=function(){
         var mm=MC[String(t.symbol||'').replace(/^\$/,'').toUpperCase()];
         if(mm&&mm.mc) mcv='<i style="color:'+c[0]+';font-weight:600;margin-left:5px;opacity:.95">'+nfmt(mm.mc)+'</i>';
         return '<a href="'+esc(debotUrl(k,t.ca||''))+'" style="border-color:'+c[0]+';background:'+c[1]+';color:'+c[2]+';font-weight:700">'
-          +esc(t.symbol)+mcv+'<i style="color:'+c[0]+';opacity:.6;margin-left:5px">'+c[3]+'</i></a>';
+          +tkIco(t.symbol,t.ca,13)+esc(t.symbol)+mcv+'<i style="color:'+c[0]+';opacity:.6;margin-left:5px">'+c[3]+'</i></a>';
       }).join('');
       return '<div class="nrrow" style="display:block"><div style="font-size:13.4px;font-weight:800;color:#14181f;margin-bottom:5px">'+esc(x.name)+'</div>'
         +'<div style="font-size:12.2px;line-height:1.7;color:#3a3f4a;padding:0 0 6px;font-weight:500">'+esc(x.desc||'')+'</div>'
