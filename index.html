@@ -509,6 +509,18 @@ html,body{overflow-x:hidden;max-width:100%;}
 .ttext,.tlink,.zhtxt,.zh,.hp-head,.morebtn{overflow-wrap:anywhere;word-break:break-word;}
 .timg,.tnimg,img,video,iframe{max-width:100%;}
 .histpanel .ttext{font-size:12.8px;line-height:1.65;}
+
+/* ===== 刷新按钮 ===== */
+.iconbtn.refresh-btn{display:inline-flex; align-items:center; justify-content:center;
+  width:34px; height:32px; border-radius:10px; background:#fffdf8; border:1px solid #e2dbc9;
+  color:#6b6455; transition:background .15s, border-color .15s, color .15s, transform .1s;
+  -webkit-tap-highlight-color:transparent;}
+.iconbtn.refresh-btn:hover{background:#f7f2e6; border-color:#cfc6ad; color:#a9760e;}
+.iconbtn.refresh-btn:active{transform:scale(.94);}
+.iconbtn.refresh-btn svg{display:block; transition:transform .2s;}
+.iconbtn.refresh-btn.spinning{background:#fdf6e4; border-color:#a9760e; color:#a9760e;}
+.iconbtn.refresh-btn.spinning svg{animation:hs-spin .85s linear infinite;}
+@keyframes hs-spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
@@ -520,7 +532,7 @@ html,body{overflow-x:hidden;max-width:100%;}
   <div class="spacer"></div>
   <div class="upd">更新于 <span id="upd-time">—</span></div>
   <button class="iconbtn" id="auth-btn" title="登录 / 注册">👤</button>
-  <button class="iconbtn" data-act="refresh" title="刷新">⟳</button>
+  <button class="iconbtn refresh-btn" id="refresh-btn" data-act="refresh" title="刷新数据" aria-label="刷新数据"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></button>
 </header>
 <nav class="tabs">
   <button data-act="tab" data-tab="all" class="active">链上叙事</button>
@@ -2204,7 +2216,20 @@ function handleAct(act,el){
       var panel=document.querySelector('.histpanel');
       if(panel&&UI.histOpen)panel.scrollIntoView({behavior:'smooth',block:'start'});
       break;}
-    case 'refresh':refresh();pollWorkerFast();setUpdTime();break;
+    case 'refresh':{
+      var rb=document.getElementById('refresh-btn');
+      if(rb)rb.classList.add('spinning');
+      var t0=Date.now();
+      Promise.resolve(refresh()).catch(function(){}).then(function(){
+        var wait=Math.max(0,700-(Date.now()-t0));
+        setTimeout(function(){
+          if(!rb)return;
+          rb.classList.remove('spinning');
+          rb.style.borderColor='#00A63E'; rb.style.color='#00A63E';
+          setTimeout(function(){ rb.style.borderColor=''; rb.style.color=''; },900);
+        },wait);
+      });
+      pollWorkerFast();setUpdTime();break;}
   }
 }
 
