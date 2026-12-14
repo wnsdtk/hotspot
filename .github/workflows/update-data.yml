@@ -99,6 +99,12 @@ jobs:
             fi
           fi
 
+      - name: Enrich summary coins (icons + mcap)
+        continue-on-error: true
+        run: |
+          git show origin/main:scripts/enrich-data.mjs > /tmp/work/enrich-data.mjs 2>/dev/null || true
+          if [ -s /tmp/work/enrich-data.mjs ]; then node /tmp/work/enrich-data.mjs || true; fi
+
       - name: Fetch weibo + trending (inline)
         continue-on-error: true
         run: |
