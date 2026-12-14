@@ -2108,11 +2108,11 @@ function htmlNarratives(){
 }
 
 function buildShell(){
-  setHtml('tab-all','<div id="sec-narr"></div>');
+  setHtml('tab-all','<div id="sec-narr"></div><div id="sec-daily"></div>');
   setHtml('tab-smart','<div id="sec-moves"></div><div id="sec-newtok"></div>');
   setHtml('tab-hot','<div id="sec-dy-trend"></div><div id="sec-dy-rise"></div><div id="sec-dy-list"></div><div id="sec-wb-list"></div>');
   setHtml('tab-trench','<div id="sec-liq"></div><div id="sec-bsc"></div><div id="sec-sol"></div><div id="sec-rb"></div>');
-  setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-bindigest"></div><div id="sec-daily"></div><div id="sec-tws"></div>');
+  setHtml('tab-summary','<div id="sec-counts"></div><div id="sec-bindigest"></div><div id="sec-tws"></div>');
 }
 function updateSections(){
   var sy=(typeof window.scrollY==='number')?window.scrollY:(document.documentElement.scrollTop||0);
