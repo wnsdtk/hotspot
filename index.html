@@ -1735,6 +1735,11 @@ function histCard(t){
       +(t.parent_author?'<span class="qname">'+esc(t.parent_author)+'</span>':(ph?'':'<span class="qname">某条推文</span>'))
       +'</div>'
       +'<div class="qtx">'+nl2br(esc(cleanParagraph(t.parent_text)))+'</div></div>';
+    var __pt=cleanParagraph(t.parent_text)||'', __own=String(t.text||'');
+    function __norm(x){return String(x||'').replace(/\s+/g,'');}
+    var __dup=__pt && (__norm(__own).indexOf(__norm(__pt))>=0 && __norm(__pt).length>12
+                    || (__norm(__pt).indexOf(__norm(__own))>=0 && __norm(__own).length>12));
+    if(__dup){ parent=parent.replace(/<div class="qtx">[\s\S]*?<\/div><\/div>$/, '</div>'); }
   }
   var kn=KIND_NAME[t.kind]||t.kind||'';
   return '<div class="histitem pt-'+(t.person||'')+'">'
