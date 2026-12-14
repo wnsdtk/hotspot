@@ -72,6 +72,14 @@ th{color:var(--muted);font-weight:500;font-size:12px}
   </div>
 
   <div class="card">
+    <div style="font-weight:700;margin-bottom:6px">重置密码</div>
+    <label>用户账号</label><input id="r-user" placeholder="要重置密码的账号名">
+    <label>新密码（至少 6 位）</label><input id="r-pass" placeholder="给用户设置的新密码">
+    <div style="margin-top:12px"><button id="reset-btn">重置密码</button></div>
+    <div id="reset-msg" class="msg"></div>
+  </div>
+
+  <div class="card">
     <div style="display:flex;align-items:center">
       <div style="font-weight:700">用户列表</div>
       <span style="flex:1"></span>
@@ -165,10 +173,27 @@ function grant(){
   .catch(function(e){ msg('grant-msg','网络错误：'+e.message); });
 }
 
+function resetPw(){
+  var u=el('r-user').value.trim().toLowerCase(), p=el('r-pass').value;
+  if(!/^[a-z0-9_]{3,20}$/.test(u)){ msg('reset-msg','账号格式不对'); return; }
+  if(p.length<6){ msg('reset-msg','新密码至少 6 位'); return; }
+  msg('reset-msg','处理中…',true);
+  fetch(CFG.URL+'/rest/v1/rpc/admin_reset_password',{method:'POST',headers:hdr(),
+    body:JSON.stringify({p_username:u,p_password:p})})
+  .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+  .then(function(x){
+    if(!x.ok){ msg('reset-msg','失败：'+((x.d&&(x.d.message||x.d.hint))||'')); return; }
+    msg('reset-msg','已重置 '+u+' 的密码，请通知用户用新密码登录',true);
+    el('r-pass').value='';
+  })
+  .catch(function(e){ msg('reset-msg','网络错误：'+e.message); });
+}
+
 el('login-btn').addEventListener('click',login);
 el('p').addEventListener('keydown',function(e){ if(e.key==='Enter') login(); });
 el('logout-btn').addEventListener('click',function(){ saveAuth(null); start(); });
 el('grant-btn').addEventListener('click',grant);
+el('reset-btn').addEventListener('click',resetPw);
 el('reload-btn').addEventListener('click',loadUsers);
 start();
 </script>
