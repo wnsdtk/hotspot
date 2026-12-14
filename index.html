@@ -610,7 +610,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 /* ===== 代币头像 / 市值 ===== */
 var __tkIdxMemo=null, __tkIdxKey='';
 function __tkIdx(){
-  var key=(S.data.bsc&&S.data.bsc.updated_at||'')+'|'+(S.data.trending&&S.data.trending.updated_at||'');
+  var key=(S.data.bsc&&S.data.bsc.updated_at||'')+'|'+(S.data.trending&&S.data.trending.updated_at||'')+'|'+(S.data.narrAi&&S.data.narrAi.updated_at||'');
   if(__tkIdxMemo&&__tkIdxKey===key) return __tkIdxMemo;
   var byS={}, byC={};
   ['bsc','sol','rb'].forEach(function(k){
@@ -619,6 +619,16 @@ function __tkIdx(){
       if(!t||!t.symbol)return;
       var k2=String(t.symbol).replace(/^\$/,'').toUpperCase();
       var rec={icon:t.icon||'', mc:Number(t.market_cap)||0};
+      if(!byS[k2]||(!byS[k2].icon&&rec.icon)) byS[k2]=rec;
+      if(t.ca&&(!byC[String(t.ca).toLowerCase()]||!byC[String(t.ca).toLowerCase()].icon)) byC[String(t.ca).toLowerCase()]=rec;
+    });
+  });
+  var na=S.data.narrAi;
+  if(na&&Array.isArray(na.narratives)) na.narratives.forEach(function(n){
+    (n.tokens||[]).forEach(function(t){
+      if(!t||!t.symbol)return;
+      var k2=String(t.symbol).replace(/^\$/,'').toUpperCase();
+      var rec={icon:t.icon||'', mc:Number(t.mcap)||0};
       if(!byS[k2]||(!byS[k2].icon&&rec.icon)) byS[k2]=rec;
       if(t.ca&&(!byC[String(t.ca).toLowerCase()]||!byC[String(t.ca).toLowerCase()].icon)) byC[String(t.ca).toLowerCase()]=rec;
     });
