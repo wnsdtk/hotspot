@@ -540,6 +540,12 @@ html,body{overflow-x:hidden;max-width:100%;}
 .histpanel .datehead:first-of-type{margin-top:10px;}
 .histpanel .datehead .muted{font-weight:500; font-size:11px; color:#8a8271;}
 .histpanel .htime{font-weight:800; color:#3a3f4a;}
+
+/* ===== 推文之间的彩色隔断 ===== */
+.histpanel .histitem{position:relative;}
+.histpanel .histitem + .histitem{margin-top:14px; padding-top:14px;}
+.histpanel .histitem + .histitem::before{content:""; position:absolute; top:0; left:0; right:0; height:3px;
+  border-radius:2px; background:linear-gradient(90deg,#F0B90B 0%,#8b5cf6 55%,#00A63E 100%); opacity:.75;}
 </style>
 </head>
 <body>
