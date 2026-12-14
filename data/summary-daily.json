@@ -1,114 +1,119 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T12:03:20.261004+08:00",
-  "source": "tag-log",
-  "periods": {
-    "morning": {
-      "themes": [
-        {
-          "text": "#$CALYPSO 同名代币",
-          "hits": 12
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 12
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 7
-        },
-        {
-          "text": "#AI/Agent概念持续发酵",
-          "hits": 2
-        },
-        {
-          "text": "#$UNKNOWN 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$ハルト 同名代币",
-          "hits": 1
-        }
-      ],
-      "coins": [
-        {
-          "symbol": "$CALYPSO",
-          "chain": "sol",
-          "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-          "hits": 12
-        },
-        {
-          "symbol": "$ZK256",
-          "chain": "sol",
-          "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-          "hits": 2
-        },
-        {
-          "symbol": "$Arcadepad",
-          "chain": "bsc",
-          "ca": "0x201a0be96f9b2b2d941a1c523091e2ee47327777",
-          "hits": 2
-        }
-      ]
-    }
-  },
-  "tags": [
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T12:03:20.261004+08:00",
+ "source": "tag-log",
+ "periods": {
+  "morning": {
+   "themes": [
     {
-      "text": "#$CALYPSO 同名代币",
-      "coin_symbol": "$CALYPSO",
-      "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-      "coin_chain": "sol"
+     "text": "#$CALYPSO 同名代币",
+     "hits": 12
     },
     {
-      "text": "#新币发行加速",
-      "coin_symbol": "$WEIGHTS",
-      "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
-      "coin_chain": "sol"
+     "text": "#新币发行加速",
+     "hits": 12
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 2
+    },
+    {
+     "text": "#$UNKNOWN 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$ハルト 同名代币",
+     "hits": 1
     }
-  ],
-  "history": {
-    "2026-12-14": {
-      "tags": [
-        {
-          "text": "#$CALYPSO 同名代币",
-          "coin_symbol": "$CALYPSO",
-          "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-          "coin_chain": "sol"
-        },
-        {
-          "text": "#新币发行加速",
-          "coin_symbol": "$WEIGHTS",
-          "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
-          "coin_chain": "sol"
-        }
-      ],
-      "morning": [
-        {
-          "text": "#$CALYPSO 同名代币",
-          "hits": 12
-        },
-        {
-          "text": "#新币发行加速",
-          "hits": 12
-        },
-        {
-          "text": "#BSC链新币最密集",
-          "hits": 7
-        },
-        {
-          "text": "#AI/Agent概念持续发酵",
-          "hits": 2
-        },
-        {
-          "text": "#$UNKNOWN 同名代币",
-          "hits": 1
-        },
-        {
-          "text": "#$ハルト 同名代币",
-          "hits": 1
-        }
-      ],
-      "evening": []
+   ],
+   "coins": [
+    {
+     "symbol": "$CALYPSO",
+     "chain": "sol",
+     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+     "hits": 12,
+     "icon": "https://cdn.dexscreener.com/cms/images/PwqAJbDbafgkgLMf?width=800&height=800&quality=95&format=auto",
+     "mcap": 685878
+    },
+    {
+     "symbol": "$ZK256",
+     "chain": "sol",
+     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
+     "hits": 2,
+     "mcap": 16385
+    },
+    {
+     "symbol": "$Arcadepad",
+     "chain": "bsc",
+     "ca": "0x201a0be96f9b2b2d941a1c523091e2ee47327777",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/0YBysc5sjAVyNAgT?width=800&height=800&quality=95&format=auto",
+     "mcap": 2443
     }
+   ]
   }
+ },
+ "tags": [
+  {
+   "text": "#$CALYPSO 同名代币",
+   "coin_symbol": "$CALYPSO",
+   "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#新币发行加速",
+   "coin_symbol": "$WEIGHTS",
+   "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+   "coin_chain": "sol"
+  }
+ ],
+ "history": {
+  "2026-12-14": {
+   "tags": [
+    {
+     "text": "#$CALYPSO 同名代币",
+     "coin_symbol": "$CALYPSO",
+     "coin_ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#新币发行加速",
+     "coin_symbol": "$WEIGHTS",
+     "coin_ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+     "coin_chain": "sol"
+    }
+   ],
+   "morning": [
+    {
+     "text": "#$CALYPSO 同名代币",
+     "hits": 12
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 12
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 2
+    },
+    {
+     "text": "#$UNKNOWN 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$ハルト 同名代币",
+     "hits": 1
+    }
+   ],
+   "evening": []
+  }
+ }
 }
