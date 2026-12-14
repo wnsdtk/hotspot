@@ -1,41 +1,78 @@
 {
- "updated_at": "2026-12-14T00:03:19.594+08:00",
+ "updated_at": "2026-12-14T12:02:58.636+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新币狂欢",
-   "desc": "Solana 仍是新币主战场，BEAT、JEMO、CALYPSO 等高频上线并迅速吸量，资金短平快轮动。",
+   "name": "Solana新星强势登陆",
+   "desc": "Solana 新盘继续承接主战场资金，WEIGHTS 上线不到一小时即放出千万级量，BROK、BEAT 接力跟上，短线资金围绕新合约快速轮动。",
    "tokens": [
+    {
+     "symbol": "WEIGHTS",
+     "chain": "sol",
+     "ca": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump"
+    },
+    {
+     "symbol": "BROK",
+     "chain": "sol",
+     "ca": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+    },
     {
      "symbol": "BEAT",
      "chain": "sol",
      "ca": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
-    },
-    {
-     "symbol": "JEMO",
-     "chain": "sol",
-     "ca": "3cqJc8uufqK8GrWLCdLrEgGnbtm6Vvs4ESvs9Qvrpump"
-    },
-    {
-     "symbol": "CALYPSO",
-     "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
     }
    ]
   },
   {
-   "name": "羊年邪教席卷BSC",
-   "desc": "BSC 上“羊”题材集体爆发，从邪教梗到分红协议，社区情绪浓、资金接力快。",
+   "name": "BSC妖币狂欢季",
+   "desc": "BSC 新币密集点火，BURN、HY、Hooke 在极短时间内堆出高成交，中文meme与土狗情绪同步升温，资金偏快进快出。",
    "tokens": [
     {
-     "symbol": "浇给",
+     "symbol": "BURN",
      "chain": "bsc",
-     "ca": "0xe85a05a942f5d62d220c679b464a6df33c2e7777"
+     "ca": "0x8ae6998b7d760bbb881168414a5c1207a2277777"
     },
     {
-     "symbol": "薅羊毛",
+     "symbol": "HY",
      "chain": "bsc",
-     "ca": "0x0f790fa44d8e3ff63157ecfa88d3d8e7c9e97777"
+     "ca": "0x8953c49713e7e12a3a96c31eaca9b58d83ee7777"
+    },
+    {
+     "symbol": "Hooke",
+     "chain": "bsc",
+     "ca": "0x1585cffb0cea0da0a25448c455795b9913587777"
+    }
+   ]
+  },
+  {
+   "name": "Robinhood叙事觉醒潮",
+   "desc": "Robinhood 链上标的开始被资金试探，WT 两小时内冲上千万级量，成为新叙事入口，群落关注度明显抬升。",
+   "tokens": [
+    {
+     "symbol": "WT",
+     "chain": "rb",
+     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b"
+    },
+    {
+     "symbol": "POLYNIUM",
+     "chain": "rb",
+     "ca": "0xc5249815a254c5d2c3694e5c7ea1fd0298b34b34"
+    }
+   ]
+  },
+  {
+   "name": "中文meme暴富接力",
+   "desc": "中文情绪盘接力上攻，早安暴富、汤圆、我羊你啊等标的以吉祥话和梗文化吸金，社群传播驱动短线成交。",
+   "tokens": [
+    {
+     "symbol": "早安暴富",
+     "chain": "bsc",
+     "ca": "0x12e0d5e4df69dfbadadc37d9576c97e9dcfe7777"
+    },
+    {
+     "symbol": "汤圆",
+     "chain": "bsc",
+     "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
     },
     {
      "symbol": "我羊你啊",
@@ -45,86 +82,44 @@
    ]
   },
   {
-   "name": "AI叙事再点火",
-   "desc": "AI 概念新币密集抢跑，Inu 系与 AI Agent 旧叙事同台，短线资金追逐新符号。",
+   "name": "羊群叙事再度点火",
+   "desc": "以“羊”为核心的谐音与生肖梗集中出现，羴、我羊你啊形成小群落共振，资金围绕同一题材做接力博弈。",
    "tokens": [
     {
-     "symbol": "AI",
-     "chain": "sol",
-     "ca": "3tfCyJ5j8NtZ8buZshxsjTZ23J4jSeZ9UjNFFFvSpump"
+     "symbol": "羴",
+     "chain": "bsc",
+     "ca": "0xcef46165ab42adeb9c47fb13aa00f93158447777"
     },
     {
-     "symbol": "MI",
-     "chain": "sol",
-     "ca": "9rL3Z7vK9vvhDGZGPFsGoDBZcRCcd2eN39eKd2d8pump"
+     "symbol": "我羊你啊",
+     "chain": "bsc",
+     "ca": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
     },
     {
-     "symbol": "ZK256",
-     "chain": "sol",
-     "ca": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump"
+     "symbol": "汤圆",
+     "chain": "bsc",
+     "ca": "0x032658e79d7fC021B63eEf24BAb9526Ccc7a7777"
     }
    ]
   },
   {
-   "name": "动物meme接力潮",
-   "desc": "狗、鸟、猫等动物 meme 持续接力，Robinhood 与以太坊也有零星跟风盘。",
+   "name": "链上萌宠新风潮",
+   "desc": "动物与萌系题材继续吸金，企鹅、狗球等形象盘获得稳定成交，情绪偏轻快，适合小资金快炒。",
    "tokens": [
     {
-     "symbol": "GOAT",
-     "chain": "bsc",
-     "ca": "0x6f33487fd2ab5027d88a886f6b5808b327ba7777"
-    },
-    {
-     "symbol": "BIRD",
+     "symbol": "ADELIE",
      "chain": "sol",
-     "ca": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump"
+     "ca": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump"
     },
     {
-     "symbol": "WARCAT",
-     "chain": "bsc",
-     "ca": "0xe827820B59eFf3Ed1407887c90558B00C5ada9A6"
-    }
-   ]
-  },
-  {
-   "name": "正义叙事觉醒潮",
-   "desc": "以 Linda 为代表的正义/纪念类题材冒头，情绪驱动型资金小额试仓。",
-   "tokens": [
-    {
-     "symbol": "Linda",
+     "symbol": "Dogeball",
      "chain": "sol",
-     "ca": "FHaRxv2CQqrPGgAMSS4Rs8hGSQRu9vRkZvcNKS8gQoR9"
+     "ca": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump"
     },
     {
-     "symbol": "FAIR",
-     "chain": "bsc",
-     "ca": "0xbCFf5BE89cB1Ee282E74D9350dfC803300bc7777"
-    },
-    {
-     "symbol": "DAEMON",
+     "symbol": "Snowloop",
      "chain": "sol",
-     "ca": "7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH"
-    }
-   ]
-  },
-  {
-   "name": "跨链同名抢跑",
-   "desc": "CALYPSO 在 Solana、以太坊、Robinhood 多链同名上线，资金跨链抢跑同名标的。",
-   "tokens": [
-    {
-     "symbol": "CALYPSO",
-     "chain": "sol",
-     "ca": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump"
-    },
-    {
-     "symbol": "MC",
-     "chain": "rb",
-     "ca": "0x8a1c6c17214378ea1f018e3a74a834dcf99b1e18"
-    },
-    {
-     "symbol": "NoV",
-     "chain": "sol",
-     "ca": "6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt"
+     "ca": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump"
     }
    ]
   }
