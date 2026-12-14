@@ -438,6 +438,12 @@ def fetch_tweets(state_dir, tr_cache, out_dir=None):
                         old["text_zh"] = p["_zh_channel"]
                     if (not old.get("url")) and p.get("url"):
                         old["url"] = p["url"]
+                    if (not old.get("parent_handle")) and p.get("parent_handle"):
+                        old["parent_handle"] = p["parent_handle"]
+                    if (not old.get("parent_author")) and p.get("parent_author"):
+                        old["parent_author"] = p["parent_author"]
+                    if (not old.get("parent_url")) and p.get("parent_url"):
+                        old["parent_url"] = p["parent_url"]
                     if (not old.get("parent_text")) and p.get("parent_text"):
                         old["parent_text"] = p["parent_text"]
                         old["parent_author"] = p.get("parent_author", "")
