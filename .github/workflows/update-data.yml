@@ -81,6 +81,12 @@ jobs:
           git show origin/main:scripts/fetch-tg-digest.mjs > /tmp/work/fetch-tg-digest.mjs 2>/dev/null || true
           if [ -s /tmp/work/fetch-tg-digest.mjs ]; then node /tmp/work/fetch-tg-digest.mjs || true; fi
 
+      - name: Enrich tweets (quote author + media via fxtwitter)
+        continue-on-error: true
+        run: |
+          git show origin/main:scripts/enrich-tweets.mjs > /tmp/work/enrich-tweets.mjs 2>/dev/null || true
+          if [ -s /tmp/work/enrich-tweets.mjs ]; then node /tmp/work/enrich-tweets.mjs || true; fi
+
       - name: Generate narratives (12:00 / 20:00 CST)
         continue-on-error: true
         env:
