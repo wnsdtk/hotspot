@@ -2788,9 +2788,10 @@ var AuthUI=(function(){
   function fmt(d){ if(!d||isNaN(d))return '—'; function p(n){return ('0'+n).slice(-2);}
     return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes()); }
 
-  function store(){ try{localStorage.setItem(KEY,JSON.stringify({token:S.token,user:S.user,uid:S.uid}));}catch(e){} }
+  function store(){ try{localStorage.setItem(KEY,JSON.stringify({token:S.token,user:S.user,uid:S.uid,exp:S.exp?S.exp.toISOString():null,admin:S.admin}));}catch(e){} }
   function restore(){ var v=null; try{v=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
-    if(v&&v.token){ S.token=v.token; S.user=v.user; S.uid=v.uid; } }
+    if(v&&v.token){ S.token=v.token; S.user=v.user; S.uid=v.uid;
+      if(v.exp){ S.exp=new Date(v.exp); } S.admin=!!v.admin; } }
 
   function loadProfile(){
     if(!S.uid||!cfg()) return Promise.resolve();
@@ -2928,7 +2929,7 @@ var AuthUI=(function(){
         if(!x.d.access_token){ msg('注册成功，请登录','#00A63E'); mode='signup'; switchMode(); return; }
         S.token=x.d.access_token; S.user=u; S.uid=x.d.user&&x.d.user.id;
         store();
-        loadProfile().then(function(){ render(); close(); msg('');
+        loadProfile().then(function(){ store(); render(); close(); msg('');
           if(!valid()&&S.token) openMember();
         });
       })
@@ -2944,7 +2945,8 @@ var AuthUI=(function(){
   $('auth-pass').addEventListener('keydown',function(e){ if(e.key==='Enter') submit(); });
 
   restore();
-  if(S.token) loadProfile().then(render); else render();
+  render();
+  if(S.token) loadProfile().then(function(){ store(); render(); });
   return {open:open, openMember:openMember, logout:logout, render:render};
 })();
 </script>
