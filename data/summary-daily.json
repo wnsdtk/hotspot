@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T10:01:29.817798+08:00",
+ "generated_at": "2026-12-15T15:05:18.096386+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,19 +54,72 @@
      "mcap": 3512
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 2
+    },
+    {
+     "text": "#$Estela 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$CSC 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$Modu-i 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Estela",
+     "chain": "sol",
+     "ca": "3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/p-mPYLYCtAtjUL1M?width=800&height=800&quality=95&format=auto",
+     "mcap": 2738
+    },
+    {
+     "symbol": "$모두아이",
+     "chain": "bsc",
+     "ca": "0x4482c489aca9579748da981a4dce252e1d177777",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/NCJnirNmaM1TbyX4?width=800&height=800&quality=95&format=auto",
+     "mcap": 14794
+    },
+    {
+     "symbol": "$JINJI",
+     "chain": "robinhood",
+     "ca": "0x7d854ad2fe8c681cf3c5046610870c4c71741e18",
+     "hits": 1,
+     "mcap": 37996
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$JINJI",
-   "coin_ca": "0x7d854ad2fe8c681cf3c5046610870c4c71741e18",
-   "coin_chain": "robinhood"
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$重生之我在币安抄底",
+   "coin_ca": "0xd1c10e27c070e5914ebe86735b8be68742dd7777",
+   "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$BERD",
-   "coin_ca": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+   "coin_symbol": "$claude",
+   "coin_ca": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i",
    "coin_chain": "sol"
   }
  ],
@@ -74,15 +127,15 @@
   "2026-12-15": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$JINJI",
-     "coin_ca": "0x7d854ad2fe8c681cf3c5046610870c4c71741e18",
-     "coin_chain": "robinhood"
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$重生之我在币安抄底",
+     "coin_ca": "0xd1c10e27c070e5914ebe86735b8be68742dd7777",
+     "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$BERD",
-     "coin_ca": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+     "coin_symbol": "$claude",
+     "coin_ca": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i",
      "coin_chain": "sol"
     }
    ],
