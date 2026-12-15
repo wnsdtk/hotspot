@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T15:05:18.096386+08:00",
+ "generated_at": "2026-12-15T22:01:15.727241+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -107,36 +107,83 @@
      "mcap": 37996
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$HEARTBEAT",
+     "chain": "bsc",
+     "ca": "0x89a5d46347b483b705d27e30590c65c389eb7777",
+     "hits": 2,
+     "mcap": 3367
+    },
+    {
+     "symbol": "$K线人生",
+     "chain": "bsc",
+     "ca": "0x11a97563bd9fdd8637fd00730796bc8fbc8b7777",
+     "hits": 2,
+     "mcap": 28932
+    },
+    {
+     "symbol": "$火羊",
+     "chain": "bsc",
+     "ca": "0xc9e54a0ecb5544fe975346ab9a606c3235679999",
+     "hits": 2,
+     "mcap": 514951
+    }
+   ]
   }
  },
  "tags": [
   {
+   "text": "#动物Meme持续发酵",
+   "coin_symbol": "$FROGE",
+   "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$重生之我在币安抄底",
-   "coin_ca": "0xd1c10e27c070e5914ebe86735b8be68742dd7777",
+   "coin_symbol": "$GOAT",
+   "coin_ca": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$claude",
-   "coin_ca": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i",
-   "coin_chain": "sol"
+   "coin_symbol": "$GOAT",
+   "coin_ca": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
+   "coin_chain": "bsc"
   }
  ],
  "history": {
   "2026-12-15": {
    "tags": [
     {
+     "text": "#动物Meme持续发酵",
+     "coin_symbol": "$FROGE",
+     "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$重生之我在币安抄底",
-     "coin_ca": "0xd1c10e27c070e5914ebe86735b8be68742dd7777",
+     "coin_symbol": "$GOAT",
+     "coin_ca": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$claude",
-     "coin_ca": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i",
-     "coin_chain": "sol"
+     "coin_symbol": "$GOAT",
+     "coin_ca": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
+     "coin_chain": "bsc"
     }
    ],
    "morning": [
@@ -165,7 +212,16 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    }
+   ]
   }
  }
 }
