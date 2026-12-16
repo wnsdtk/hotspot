@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T10:04:18.285598+08:00",
+ "generated_at": "2026-12-16T15:05:13.718096+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,36 +54,80 @@
      "mcap": 26029
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#$MIMI 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$FROGE",
+     "chain": "bsc",
+     "ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+     "hits": 4,
+     "mcap": 34985
+    },
+    {
+     "symbol": "$Achi",
+     "chain": "sol",
+     "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/AbWZNdmebOoj1tdK?width=800&height=800&quality=95&format=auto",
+     "mcap": 208644
+    },
+    {
+     "symbol": "$RANKD",
+     "chain": "sol",
+     "ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
+     "hits": 1,
+     "mcap": 1328
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$FROGE",
-   "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$宫百万",
+   "coin_ca": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$RANKD",
-   "coin_ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
-   "coin_chain": "sol"
+   "coin_symbol": "$宫百万",
+   "coin_ca": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
+   "coin_chain": "bsc"
   }
  ],
  "history": {
   "2026-12-16": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$FROGE",
-     "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$宫百万",
+     "coin_ca": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$RANKD",
-     "coin_ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
-     "coin_chain": "sol"
+     "coin_symbol": "$宫百万",
+     "coin_ca": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
+     "coin_chain": "bsc"
     }
    ],
    "morning": [
