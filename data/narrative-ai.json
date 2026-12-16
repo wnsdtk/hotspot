@@ -1,166 +1,159 @@
 {
- "updated_at": "2026-12-16T10:03:40.003+08:00",
+ "updated_at": "2026-12-16T15:04:49.071+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 新盘半小时抢跑战",
-   "desc": "上线即冲量，RANKD 26分钟、Cryptillion 10分钟就打出百万级成交，早鸟资金在链上围猎首波流动性。",
+   "name": "Solana 早鸟群起围猎",
+   "desc": "一批 Solana 新盘集中上线，中文社区早鸟抢跑，Achi 三小时冲到 604 万量，friends、COLOSSUS 紧随其后。",
    "tokens": [
     {
-     "symbol": "RANKD",
+     "symbol": "Achi",
      "chain": "sol",
-     "ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreia4yeepxsukrnhtehhep5ufcp3npmsj4ncwqbojg2rfkqpvzvgejy.png",
-     "mcap": 1660.4611139519
+     "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "icon": "https://sgrs.debot.ai/logo/fe17680f9dc5dc60303effa840c79081.webp",
+     "mcap": 213963.14196154635
     },
     {
-     "symbol": "Cryptillion",
+     "symbol": "friends",
      "chain": "sol",
-     "ca": "2v3tUyUeDJDk4nk6mVFsd6DRC84QFTbCA94y45uEpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreibdn3mrjlcvujkmz775z7pktpaezdjxwevb6q2xqowhsze62pzn5y.png",
-     "mcap": 1977.6751588254544
+     "ca": "bJrQLwCqpKe7DDXzmf5P4ZvAAT8umq7pFJxVFbipump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreic62gpdikhc6bkmcnejvxaeeevwujuu554z75hqm6brj4f4xkbr3e.webp",
+     "mcap": 2331.0307480762795
     },
     {
-     "symbol": "uncommon",
+     "symbol": "COLOSSUS",
      "chain": "sol",
-     "ca": "2gsP14Cgh8wC9iuYh4LchcSeEYnW1nxKp69omjGdFwpu",
-     "icon": "https://sgrs.debot.ai/logo/00baba5dd1fe29d70956c4543dfd5c28.webp",
-     "mcap": 2619.043411837816
+     "ca": "AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump",
+     "icon": "https://sgrs.debot.ai/logo/bb4ada20b1752b31d50035bbba6606cf.webp",
+     "mcap": 1405.4554627979815
     }
    ]
   },
   {
-   "name": "BSC 量子叙事批量点火",
-   "desc": "QRM 17分钟冲上3615K，量子抗性概念被当成新模板，羊群资金跟着中文盘标签快速接力。",
+   "name": "BSC 中文盘羊群狂欢",
+   "desc": "宫百万上线 26 分钟即 444 万量，串子、GALAXYCOIN 接力点火，BSC 中文盘再度出现批量抱团。",
    "tokens": [
     {
-     "symbol": "QRM",
+     "symbol": "宫百万",
      "chain": "bsc",
-     "ca": "0x1e290c1e746ce85098c47f4de49bee78dd327777",
-     "icon": "https://sgrs.debot.ai/image/55f01f967372db66d741336eef39c501.webp",
-     "mcap": 14750.58043
+     "ca": "0x9d74ec030bd14e1de82e1564c8732328989d7777",
+     "icon": "https://sgrs.debot.ai/image/d9e0a241e7bf2f2f01323a1b5f2d7384.webp",
+     "mcap": 81257.55718
     },
     {
-     "symbol": "羊年不打羊",
+     "symbol": "串子",
      "chain": "bsc",
-     "ca": "0xbbed73af69317609acc401b0c3aa8780f0c27777",
-     "icon": "https://sgrs.debot.ai/image/7577a8b5d8e65c541fe7489ac0bf98fb.png",
-     "mcap": 11590.540947622712
+     "ca": "0x6a84438a4b7551529669564022dff424ccd17777",
+     "icon": "https://sgrs.debot.ai/image/28f2e9c58772e402fa90af9c2584b4e8.webp",
+     "mcap": 30781.17738
     },
     {
-     "symbol": "老黄",
+     "symbol": "GALAXYCOIN",
      "chain": "bsc",
-     "ca": "0x0726ea085300117a3c37a16ade836ef9ce3e7777",
-     "icon": "https://sgrs.debot.ai/logo/463ca5efe80936faffe9933532da83a8.webp",
-     "mcap": 3442.855208
+     "ca": "0xb396207310de7d7f60e56ef6fd1bb80668df9999",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibzdpvxqbuorrsp3mcsbwpfiyqek5qylhn2wxsnp6xdfg6qvx4mu4.png",
+     "mcap": 142149.9817479704
     }
    ]
   },
   {
-   "name": "Solana 老盘回流接力",
-   "desc": "DMR 上线7小时仍居榜首，Freefall 与 PARTY 承接溢出资金，形成日内抱团式轮动。",
-   "tokens": [
-    {
-     "symbol": "DMR",
-     "chain": "sol",
-     "ca": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-     "icon": "https://sgrs.debot.ai/logo/32b42149c9d648e96f5808908014448e.webp",
-     "mcap": 989101.5072641582
-    },
-    {
-     "symbol": "Freefall",
-     "chain": "sol",
-     "ca": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
-     "icon": "https://sgrs.debot.ai/logo/c76b20d23d8b9bd2215b49d47cd571ec.webp",
-     "mcap": 112548.7816238921
-    },
-    {
-     "symbol": "PARTY",
-     "chain": "sol",
-     "ca": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
-     "icon": "https://sgrs.debot.ai/logo/f6a5b00dd4ab717cb2d551e7c4b4b863.png",
-     "mcap": 31209.918853067582
-    }
-   ]
-  },
-  {
-   "name": "名人账户与社区梗双线",
-   "desc": "Zach、Albert 靠人名叙事吸金，CIA 与 wifmas 则用中文梗和节日梗做情绪扩散，成交偏短线。",
-   "tokens": [
-    {
-     "symbol": "Zach",
-     "chain": "sol",
-     "ca": "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/um9ytn8JQwHXVs5a?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 147292
-    },
-    {
-     "symbol": "Albert",
-     "chain": "sol",
-     "ca": "DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump",
-     "icon": "https://cdn.dexscreener.com/cms/images/3nhYV2i1pxHp91Ur?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 209045
-    },
-    {
-     "symbol": "CIA",
-     "chain": "sol",
-     "ca": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/yerVjAx72VqW4tTN?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 154796
-    }
-   ]
-  },
-  {
-   "name": "以太坊青蛙盘慢热发酵",
-   "desc": "MPEPE 与 LIZ 上线近一天仍有近2000K和480K成交，老钱包在低波动里做波段，节奏明显慢于Solana。",
+   "name": "以太坊青蛙系老盘复活",
+   "desc": "MPEPE、FINE 等以太坊 meme 老盘放量，资金从 Solana 回流，青蛙题材重新被围猎。",
    "tokens": [
     {
      "symbol": "MPEPE",
      "chain": "bsc",
      "ca": "0xe8ac81e0ad65753becabe398f76c0eda2cc4ee8e",
      "icon": "https://assets.geckoterminal.com/29tb4kza1m3qo2x56j0tlzjyffr9",
-     "mcap": 6201444.44592863
+     "mcap": 2395058.20905773
     },
     {
-     "symbol": "LIZ",
+     "symbol": "FINE",
      "chain": "bsc",
-     "ca": "0x2bd68f8d10a6d2da6438f452aee034c0b3c89051",
-     "icon": "https://assets.geckoterminal.com/qvuzrwr0yq59gcrc8sq8x16gscuc",
-     "mcap": 1259385.97434403
+     "ca": "0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
+     "icon": "https://cdn.dexscreener.com/cms/images/RLfFKB8q0KgwePp2?width=800&height=800&quality=95&format=auto",
+     "mcap": 7398754.758
     },
     {
-     "symbol": "M69Q",
+     "symbol": "FROGE",
      "chain": "bsc",
-     "ca": "0x36a1d857F8E10DC99fe9a4BAC5c3c343e8185977",
-     "icon": "https://cdn.dexscreener.com/cms/images/2ezkgp9_tmDcIe91?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 36840
+     "ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+     "icon": "https://sgrs.debot.ai/logo/26d7c3c5c1fdc49c85434d62b431dc7d.webp",
+     "mcap": 66915.21306710102
     }
    ]
   },
   {
-   "name": "Robinhood 新链小盘试水",
-   "desc": "PUSSY、WT、NANA 成交在20万~37万区间，资金量小但上线密集，像在测试新链的接盘深度。",
+   "name": "AI 代理概念批量点火",
+   "desc": "Anime Inu、NEURALINK、SKYNET 等 AI 叙事新币扎堆上线，资金追逐概念标签，短线接力明显。",
    "tokens": [
     {
-     "symbol": "PUSSY",
-     "chain": "rb",
-     "ca": "0xc2c7d0320484e7da8c7115f2eba8f8d96b991e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreibkfvsq3fjgtxyqccul5gkjgjdcswknsayq2wdqmcvimahciwitbi.webp",
-     "mcap": 27357.805632531785
+     "symbol": "AI",
+     "chain": "sol",
+     "ca": "947q1frJF1eGB9ZhvCNDPECrdPhq9SyDYkoL19o1r4gW",
+     "icon": "https://sgrs.debot.ai/logo/b6f2236417fbe1c7ab84e28b5844b117.webp",
+     "mcap": 12122.833737877165
     },
     {
-     "symbol": "WT",
-     "chain": "rb",
-     "ca": "0x10775e5625502f56ee89c94f04d1de5f8143b65b",
-     "icon": "https://sgrs.debot.ai/logo/deee3a3dc731fd9a9cdbdc6db09bb8d8.webp",
-     "mcap": 70903.9171335936
+     "symbol": "NEURALINK",
+     "chain": "sol",
+     "ca": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/jrywu4XlGjK4ipfI?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 1056
     },
     {
-     "symbol": "NANA",
+     "symbol": "SKYNET",
+     "chain": "bsc",
+     "ca": "0x919ad8872e15119011917cc370460f5a49331738",
+     "icon": "https://assets.geckoterminal.com/ljgxp9ps0cxbflerz4ibrojpdi5c",
+     "mcap": 1340370.74963582
+    }
+   ]
+  },
+  {
+   "name": "Robinhood 新链首波抢跑",
+   "desc": "Robinhood 链上 DRIBBLE、BALL 上线即放量，早期玩家抢跑新链红利，但深度仍浅、波动剧烈。",
+   "tokens": [
+    {
+     "symbol": "DRIBBLE",
      "chain": "rb",
-     "ca": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
-     "icon": "https://sgrs.debot.ai/logo/6639772557da790ba6adb921b2d10b9d.webp",
-     "mcap": 1120388.1190000002
+     "ca": "0x8c36c915499431ffa726262c8278ac93f0e66f89",
+     "icon": "https://sgrs.debot.ai/logo/74ab304f498bbc226fe21b1c6b2d3997.webp",
+     "mcap": 36968.46046159748
+    },
+    {
+     "symbol": "BALL",
+     "chain": "rb",
+     "ca": "0x6eebd7f46b835c768aa27571c5e691fb2ae12ebc",
+     "icon": "https://sgrs.debot.ai/logo/693f1885271385077a33533623ab614b.webp",
+     "mcap": 8411.858027
+    }
+   ]
+  },
+  {
+   "name": "动物系与怪诞题材轮动",
+   "desc": "BitBalls、Goblin、Chudstool 等怪诞动物系新币轮番冒头，小资金分散试错，缺乏持续承接。",
+   "tokens": [
+    {
+     "symbol": "BitBalls",
+     "chain": "sol",
+     "ca": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+     "icon": "lC3xK0EHJAMkqODH",
+     "mcap": 1485
+    },
+    {
+     "symbol": "Goblin",
+     "chain": "bsc",
+     "ca": "0x25e42ca0cbc757d064dd9bd16345b81870a9ffff",
+     "icon": "https://sgrs.debot.ai/logo/b061105abbb966ae918f0287c1992bab.webp",
+     "mcap": 8934.150332
+    },
+    {
+     "symbol": "Chudstool",
+     "chain": "sol",
+     "ca": "9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump",
+     "icon": "MJo71TCJ0OGq1UAj",
+     "mcap": 34103
     }
    ]
   }
