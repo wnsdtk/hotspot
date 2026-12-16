@@ -1,145 +1,56 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T23:03:34.044805+08:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T10:04:18.285598+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
    "themes": [
     {
      "text": "#新币发行加速",
-     "hits": 10
-    },
-    {
-     "text": "#BSC链新币最密集",
-     "hits": 6
+     "hits": 9
     },
     {
      "text": "#动物Meme持续发酵",
-     "hits": 5
-    },
-    {
-     "text": "#$BDOG 同名代币",
-     "hits": 1
-    },
-    {
-     "text": "#$CALYPSO 同名代币",
-     "hits": 1
-    },
-    {
-     "text": "#$GOLDITREE 同名代币",
-     "hits": 1
-    }
-   ],
-   "coins": [
-    {
-     "symbol": "$BDOG",
-     "chain": "sol",
-     "ca": "G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH",
-     "hits": 3,
-     "icon": "https://cdn.dexscreener.com/cms/images/_qRaLYJKe6MYrIbH?width=800&height=800&quality=95&format=auto",
-     "mcap": 3584
-    },
-    {
-     "symbol": "$JINJI",
-     "chain": "robinhood",
-     "ca": "0xcf62d97019dfeaa089b6e8fbd2e4c3b78d57b21d",
-     "hits": 3,
-     "mcap": 4970
-    },
-    {
-     "symbol": "$BINYA",
-     "chain": "bsc",
-     "ca": "0xd37646a2a4430bd67db90fef6e3ef65ee7888888",
-     "hits": 2,
-     "mcap": 3512
-    }
-   ]
-  },
-  "afternoon": {
-   "themes": [
-    {
-     "text": "#新币发行加速",
-     "hits": 5
+     "hits": 8
     },
     {
      "text": "#BSC链新币最密集",
-     "hits": 2
+     "hits": 3
     },
     {
-     "text": "#$Estela 同名代币",
-     "hits": 2
-    },
-    {
-     "text": "#动物Meme持续发酵",
+     "text": "#$SMALLFRY 同名代币",
      "hits": 1
     },
     {
-     "text": "#$CSC 同名代币",
+     "text": "#$WEENIEX 同名代币",
      "hits": 1
     },
     {
-     "text": "#$Modu-i 同名代币",
+     "text": "#$ALBERT 同名代币",
      "hits": 1
     }
    ],
    "coins": [
     {
-     "symbol": "$Estela",
+     "symbol": "$FROGE",
+     "chain": "bsc",
+     "ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
+     "hits": 8
+    },
+    {
+     "symbol": "$DMR",
      "chain": "sol",
-     "ca": "3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M",
+     "ca": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
      "hits": 2,
-     "icon": "https://cdn.dexscreener.com/cms/images/p-mPYLYCtAtjUL1M?width=800&height=800&quality=95&format=auto",
-     "mcap": 2738
+     "icon": "https://cdn.dexscreener.com/cms/images/VjvQaTniE3sqX9Iv?width=800&height=800&quality=95&format=auto",
+     "mcap": 1108854
     },
     {
-     "symbol": "$모두아이",
-     "chain": "bsc",
-     "ca": "0x4482c489aca9579748da981a4dce252e1d177777",
+     "symbol": "$ALBERT",
+     "chain": "sol",
+     "ca": "A8owUsDYZjrwJaaqwNGUyar4n7d1AEoSksmh5wfuSoMW",
      "hits": 2,
-     "icon": "https://cdn.dexscreener.com/cms/images/NCJnirNmaM1TbyX4?width=800&height=800&quality=95&format=auto",
-     "mcap": 14794
-    },
-    {
-     "symbol": "$JINJI",
-     "chain": "robinhood",
-     "ca": "0x7d854ad2fe8c681cf3c5046610870c4c71741e18",
-     "hits": 1,
-     "mcap": 37996
-    }
-   ]
-  },
-  "evening": {
-   "themes": [
-    {
-     "text": "#新币发行加速",
-     "hits": 7
-    },
-    {
-     "text": "#BSC链新币最密集",
-     "hits": 5
-    }
-   ],
-   "coins": [
-    {
-     "symbol": "$HEARTBEAT",
-     "chain": "bsc",
-     "ca": "0x89a5d46347b483b705d27e30590c65c389eb7777",
-     "hits": 2,
-     "mcap": 3113
-    },
-    {
-     "symbol": "$K线人生",
-     "chain": "bsc",
-     "ca": "0x11a97563bd9fdd8637fd00730796bc8fbc8b7777",
-     "hits": 2,
-     "mcap": 35577
-    },
-    {
-     "symbol": "$火羊",
-     "chain": "bsc",
-     "ca": "0xc9e54a0ecb5544fe975346ab9a606c3235679999",
-     "hits": 2,
-     "mcap": 527889
+     "mcap": 26029
     }
    ]
   }
@@ -147,81 +58,60 @@
  "tags": [
   {
    "text": "#动物Meme持续发酵",
-   "coin_symbol": "$SOLCAT",
-   "coin_ca": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#BSC链新币最密集",
    "coin_symbol": "$FROGE",
    "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$ORIGAMI",
-   "coin_ca": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+   "coin_symbol": "$RANKD",
+   "coin_ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
    "coin_chain": "sol"
   }
  ],
  "history": {
-  "2026-12-15": {
+  "2026-12-16": {
    "tags": [
     {
      "text": "#动物Meme持续发酵",
-     "coin_symbol": "$SOLCAT",
-     "coin_ca": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#BSC链新币最密集",
      "coin_symbol": "$FROGE",
      "coin_ca": "0x193e84ad8421f3193f0eec2aee21b7a1596affff",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$ORIGAMI",
-     "coin_ca": "Fz55586njM3aWzsBYa4k8F3Uzd7r22MM8HbbdCqHpump",
+     "coin_symbol": "$RANKD",
+     "coin_ca": "9FCspz9xbKrW43YDL9ubKD1mweiLV8ToZWUvPDszpump",
      "coin_chain": "sol"
     }
    ],
    "morning": [
     {
      "text": "#新币发行加速",
-     "hits": 10
-    },
-    {
-     "text": "#BSC链新币最密集",
-     "hits": 6
+     "hits": 9
     },
     {
      "text": "#动物Meme持续发酵",
-     "hits": 5
-    },
-    {
-     "text": "#$BDOG 同名代币",
-     "hits": 1
-    },
-    {
-     "text": "#$CALYPSO 同名代币",
-     "hits": 1
-    },
-    {
-     "text": "#$GOLDITREE 同名代币",
-     "hits": 1
-    }
-   ],
-   "evening": [
-    {
-     "text": "#新币发行加速",
-     "hits": 7
+     "hits": 8
     },
     {
      "text": "#BSC链新币最密集",
-     "hits": 5
+     "hits": 3
+    },
+    {
+     "text": "#$SMALLFRY 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$WEENIEX 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$ALBERT 同名代币",
+     "hits": 1
     }
-   ]
+   ],
+   "evening": []
   }
  }
 }
