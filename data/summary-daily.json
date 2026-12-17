@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T10:03:09.260426+08:00",
+ "generated_at": "2026-12-17T15:01:24.314029+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -53,19 +53,67 @@
      "mcap": 181445
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$POICHONK 同名代币",
+     "hits": 3
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$FAT 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$NEMO 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$POICHONK",
+     "chain": "sol",
+     "ca": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+     "hits": 3
+    },
+    {
+     "symbol": "$NEMOCHONK",
+     "chain": "sol",
+     "ca": "6fPgJkFtfrAaA6YPdyGAgxfppxyjbSCmoY4Pi7cMpump",
+     "hits": 2
+    },
+    {
+     "symbol": "$招财猫",
+     "chain": "bsc",
+     "ca": "0xae4040dc0fc1f5e199b2365b08635b8274c67777",
+     "hits": 1
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#BSC链新币最密集",
-   "coin_symbol": "$招财猫",
-   "coin_ca": "0xae4040dc0fc1f5e199b2365b08635b8274c67777",
-   "coin_chain": "bsc"
+   "text": "#$POICHONK 同名代币",
+   "coin_symbol": "$POICHONK",
+   "coin_ca": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+   "coin_chain": "sol"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$Joyride",
-   "coin_ca": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
+   "coin_symbol": "$TOYS",
+   "coin_ca": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
    "coin_chain": "sol"
   }
  ],
@@ -73,15 +121,15 @@
   "2026-12-17": {
    "tags": [
     {
-     "text": "#BSC链新币最密集",
-     "coin_symbol": "$招财猫",
-     "coin_ca": "0xae4040dc0fc1f5e199b2365b08635b8274c67777",
-     "coin_chain": "bsc"
+     "text": "#$POICHONK 同名代币",
+     "coin_symbol": "$POICHONK",
+     "coin_ca": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+     "coin_chain": "sol"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$Joyride",
-     "coin_ca": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
+     "coin_symbol": "$TOYS",
+     "coin_ca": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
      "coin_chain": "sol"
     }
    ],
