@@ -1,166 +1,159 @@
 {
- "updated_at": "2026-12-17T10:02:41.879+08:00",
+ "updated_at": "2026-12-17T15:00:51.686+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 新盘半小时抢跑",
-   "desc": "Joyride 与 *** 上线不足一小时就冲量，早鸟资金在等下一波接力；RIKO 紧随其后，Solana 新盘抢跑节奏明显。",
+   "name": "Solana新盘开盘即爆量",
+   "desc": "上线1小时的TOYS直接冲上成交量榜首，HODL、GENOME、Pixel Rainbow同步点火，早鸟资金抢跑新盘，短线接力节奏极快。",
    "tokens": [
     {
-     "symbol": "Joyride",
+     "symbol": "TOYS",
      "chain": "sol",
-     "ca": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
-     "icon": "https://sgrs.debot.ai/logo/91e4eca97c2e324badbb35cbca128456.webp",
-     "mcap": 2160.336790818482
+     "ca": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+     "icon": "https://sgrs.debot.ai/logo/4e4958c66d17acfc5f07eb45f888b45c.gif",
+     "mcap": 168517.18359975156
     },
     {
-     "symbol": "***",
+     "symbol": "HODL",
      "chain": "sol",
-     "ca": "DendzbDSB2NLSzzNNU7UN5uUoxmfidmYLFEp266JVKeB",
-     "icon": "https://sgrs.debot.ai/logo/51e8bad83fbb24c634423520ff332c0a.webp",
-     "mcap": 3511.727219501727
+     "ca": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
+     "icon": "https://sgrs.debot.ai/logo/b390ea0094f9b738451059265d319aaf.webp",
+     "mcap": 5215.317480936477
     },
     {
-     "symbol": "RIKO",
+     "symbol": "GENOME",
      "chain": "sol",
-     "ca": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
-     "icon": "https://sgrs.debot.ai/logo/cb9ab2e024e762622c612c5daef4b452.webp",
-     "mcap": 5307.701186057855
+     "ca": "2ksgtqnKyEenS3t6rGwXm3pnqLTdCcYrCgxkYy5Tpump",
+     "icon": "https://sgrs.debot.ai/logo/69e4d246251c584a30c1d1493412e18b.webp",
+     "mcap": 3971.013345981535
     }
    ]
   },
   {
-   "name": "BSC 中文盘批量点火",
-   "desc": "招财猫、小微、祥祥美美善善同批上线，中文社区抱团冲量，资金在 BSC 上快速轮动找下一个热点。",
-   "tokens": [
-    {
-     "symbol": "招财猫",
-     "chain": "bsc",
-     "ca": "0xae4040dc0fc1f5e199b2365b08635b8274c67777",
-     "icon": "https://sgrs.debot.ai/image/a95858b7374a0b8340dd5fafaee68113.webp",
-     "mcap": 8775.449872000001
-    },
-    {
-     "symbol": "小微",
-     "chain": "bsc",
-     "ca": "0xeca1e022911eda3153abf1e195c57fc4eab57777",
-     "icon": "https://sgrs.debot.ai/image/a6c43f61662fc0f5648182dd152cb803.webp",
-     "mcap": 7054.336919
-    },
-    {
-     "symbol": "祥祥美美善善",
-     "chain": "bsc",
-     "ca": "0x7bb9ade749fa6de6adb6e9c6817d021c2cd67777",
-     "icon": "https://sgrs.debot.ai/image/21c615c0ded2b087a39ee04fbb2f43a3.webp",
-     "mcap": 14232.15176
-    }
-   ]
-  },
-  {
-   "name": "以太坊老盘回流接力",
-   "desc": "BROK 与 DMR 上线超 20 小时仍有千万级成交，资金从 Solana 新盘回流以太坊做二次接力，LIZ 同步跟涨。",
+   "name": "ETH老盘慢热资金回流",
+   "desc": "BROK、DMR、ETHER Mini上线已超一天仍维持千万级成交，说明ETH侧有资金在低位反复吸筹，与Solana的抢跑节奏形成对照。",
    "tokens": [
     {
      "symbol": "BROK",
      "chain": "bsc",
      "ca": "0xbc251340d491cc0750afe3bfa032b0ae500551d9",
-     "icon": "https://assets.geckoterminal.com/6e69n2kj2kdh8zorizhf50dlss4y",
-     "mcap": 5812598.88481684
+     "icon": "https://assets.geckoterminal.com/uj5qqqwv14jyzivsp5io31fy40h8",
+     "mcap": 12314370.5141658
     },
     {
      "symbol": "DMR",
      "chain": "bsc",
      "ca": "0xb032a9fe75ca62606d15bb095b385060860e6906",
      "icon": "https://assets.geckoterminal.com/zw1c3lz0iat3fy6tn4vulcshaqx2",
-     "mcap": 11614278.62
+     "mcap": 7001333.026
     },
     {
-     "symbol": "LIZ",
+     "symbol": "ETHER",
      "chain": "bsc",
-     "ca": "0x2bd68f8d10a6d2da6438f452aee034c0b3c89051",
-     "icon": "https://assets.geckoterminal.com/qvuzrwr0yq59gcrc8sq8x16gscuc",
-     "mcap": 2936692.99205556
+     "ca": "0x752929d0cc3B4A8cE449D4d58372b616bF2AB936",
+     "icon": "J1k6kTrE6H_OpWyr",
+     "mcap": 150219
     }
    ]
   },
   {
-   "name": "动物系叙事继续围猎",
-   "desc": "whale、SHIBU、Achi 等动物系新币集中出现，社区情绪偏 FOMO，资金追小市值动物盘博高波动。",
+   "name": "Chonk系动物盘跨链扩散",
+   "desc": "NEMOCHONK在Robinhood侧量能领先，POICHONK同步在Solana和Robinhood双链出现，动物系meme正被批量复制到新链围猎。",
    "tokens": [
     {
-     "symbol": "whale",
-     "chain": "sol",
-     "ca": "FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp",
-     "icon": "https://sgrs.debot.ai/logo/35c37c2ef67f23fe2724d825aad96910.webp",
-     "mcap": 17941.578666170102
-    },
-    {
-     "symbol": "SHIBU",
-     "chain": "sol",
-     "ca": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/bL8Qxl8kFqyBoWg0?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 41569
-    },
-    {
-     "symbol": "Achi",
-     "chain": "sol",
-     "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-     "icon": "https://sgrs.debot.ai/logo/fe17680f9dc5dc60303effa840c79081.webp",
-     "mcap": 194658.56052077288
-    }
-   ]
-  },
-  {
-   "name": "Robinhood 链新盘试水",
-   "desc": "BUNS、NANA、DRIBBLE 在 Robinhood 链上线，成交量尚小但已形成群落，资金在试探新链早期机会。",
-   "tokens": [
-    {
-     "symbol": "BUNS",
+     "symbol": "NEMOCHONK",
      "chain": "rb",
-     "ca": "0xd86cec44c99d369ec935306e0bed91d0993989e2",
-     "icon": "https://sgrs.debot.ai/logo/bafybeiarjl4mdf2onxepfl4cfrj73gfl7kc4vdkfaislhrlyy6eddfgmmy.png",
-     "mcap": 11419.262770000001
+     "ca": "0x92cf5e75a8f434e0beef197f4578093a24c11e18",
+     "icon": "https://sgrs.debot.ai/logo/d99382e717665adccdf236dfe7787aea.webp",
+     "mcap": 46717.25449000001
+    },
+    {
+     "symbol": "POICHONK",
+     "chain": "sol",
+     "ca": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+     "icon": "https://sgrs.debot.ai/logo/85756d4d20c88b6ab2c5117a0b025493.webp",
+     "mcap": 22673.33592698282
+    },
+    {
+     "symbol": "NEMO",
+     "chain": "rb",
+     "ca": "0x7a14067fba4a3709903b1055350aef4746471e18",
+     "icon": "https://sgrs.debot.ai/logo/0d5cd31e543e358e7202f3afb9c3a47e.webp",
+     "mcap": 31529.56821
+    }
+   ]
+  },
+  {
+   "name": "BSC中文盘春节叙事扎堆",
+   "desc": "淘金人生、一个世界2027、绵绵吉祥喜气洋洋集中上线，题材全押2027与春晚，中文社区羊群效应明显，资金抱团短炒。",
+   "tokens": [
+    {
+     "symbol": "淘金人生",
+     "chain": "bsc",
+     "ca": "0x3552533d8c0c36255a497ddee41980f83b9c7777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeidkq665qexkg7qxrldewrybtrbbc6qwgvkeddcdstnd5hfxm5sxm4.png",
+     "mcap": 4938510.922945765
+    },
+    {
+     "symbol": "一个世界2027",
+     "chain": "bsc",
+     "ca": "0x7f02771514fb15b0de3b21a11bf527da265d7777",
+     "icon": "https://sgrs.debot.ai/image/bf90c61a398ce2fc64003f8bb773c037.webp",
+     "mcap": 7502.7565337017295
+    },
+    {
+     "symbol": "绵绵吉祥喜气洋洋",
+     "chain": "bsc",
+     "ca": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
+     "icon": "https://sgrs.debot.ai/image/4f077c74ecbc7d7998683768fc462ab4.webp",
+     "mcap": 31071.90048
+    }
+   ]
+  },
+  {
+   "name": "AI代理概念再被资金点名",
+   "desc": "ASSTRA挂GPT Astra 6.3名号吸量，GENOME以长句实验感命名蹭AI叙事，资金在Solana上对AI标签做快速轮动试探。",
+   "tokens": [
+    {
+     "symbol": "ASSTRA",
+     "chain": "sol",
+     "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+     "icon": "FYjIk8_jfmdaxN4V",
+     "mcap": 734107
+    },
+    {
+     "symbol": "GENOME",
+     "chain": "sol",
+     "ca": "2ksgtqnKyEenS3t6rGwXm3pnqLTdCcYrCgxkYy5Tpump",
+     "icon": "https://sgrs.debot.ai/logo/69e4d246251c584a30c1d1493412e18b.webp",
+     "mcap": 3971.013345981535
+    }
+   ]
+  },
+  {
+   "name": "Robinhood新链早鸟抢筹",
+   "desc": "MUFFIN上线1小时即上榜，SPACECHIP、NANA维持中等量能，Robinhood侧流动性尚薄但抢跑资金已开始布局早期筹码。",
+   "tokens": [
+    {
+     "symbol": "MUFFIN",
+     "chain": "rb",
+     "ca": "0x80fe62b34ae017b782f3daca9798f3ab992d1e18",
+     "icon": "https://sgrs.debot.ai/logo/b327e8f94a4663b92f5b27577094fae0.png",
+     "mcap": 28089.78611
+    },
+    {
+     "symbol": "SPACECHIP",
+     "chain": "rb",
+     "ca": "0x79219da2058aa79367f3f712f9425fddbc6a1e18",
+     "icon": "https://sgrs.debot.ai/logo/82f8e67c4b80aacbb289b79ec63ae746.webp",
+     "mcap": 50931.91021520019
     },
     {
      "symbol": "NANA",
      "chain": "rb",
      "ca": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
      "icon": "https://sgrs.debot.ai/logo/6639772557da790ba6adb921b2d10b9d.webp",
-     "mcap": 1305045.3
-    },
-    {
-     "symbol": "DRIBBLE",
-     "chain": "rb",
-     "ca": "0x8c36c915499431ffa726262c8278ac93f0e66f89",
-     "icon": "https://sgrs.debot.ai/logo/74ab304f498bbc226fe21b1c6b2d3997.webp",
-     "mcap": 15960.516963464243
-    }
-   ]
-  },
-  {
-   "name": "AI 代理题材零星冒头",
-   "desc": "AgenTWO、Anthropug、Matrioshka 等 AI 概念币上线，量能中等，资金在等题材发酵后集中点火。",
-   "tokens": [
-    {
-     "symbol": "AgenTWO",
-     "chain": "sol",
-     "ca": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/vnv5CDdHEqJXWkei?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 345927
-    },
-    {
-     "symbol": "Anthropug",
-     "chain": "sol",
-     "ca": "6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/hXp6a31LuBCMQEgN?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 145025
-    },
-    {
-     "symbol": "Matrioshka",
-     "chain": "sol",
-     "ca": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-     "icon": "https://sgrs.debot.ai/logo/3d6e42f55ead11dd9a7204ac1a996058.webp",
-     "mcap": 121579.65027395863
+     "mcap": 1676179.0450000002
     }
    ]
   }
