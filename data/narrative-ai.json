@@ -1,159 +1,145 @@
 {
- "updated_at": "2026-12-17T15:00:51.686+08:00",
+ "updated_at": "2026-12-17T22:04:58.303+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘开盘即爆量",
-   "desc": "上线1小时的TOYS直接冲上成交量榜首，HODL、GENOME、Pixel Rainbow同步点火，早鸟资金抢跑新盘，短线接力节奏极快。",
+   "name": "善绵绵带起BSC中文盘狂欢",
+   "desc": "上线3小时冲到4558K，善绵绵和太空猫、美祥善一起把BSC的中文系土狗盘重新点着，资金明显在抱团接力，情绪偏FOMO。",
    "tokens": [
     {
-     "symbol": "TOYS",
-     "chain": "sol",
-     "ca": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-     "icon": "https://sgrs.debot.ai/logo/4e4958c66d17acfc5f07eb45f888b45c.gif",
-     "mcap": 168517.18359975156
+     "symbol": "善绵绵",
+     "chain": "bsc",
+     "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+     "icon": "https://sgrs.debot.ai/image/58864b1666d7d8a052aa64609f3e6866.webp",
+     "mcap": 878734.564
     },
     {
-     "symbol": "HODL",
-     "chain": "sol",
-     "ca": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
-     "icon": "https://sgrs.debot.ai/logo/b390ea0094f9b738451059265d319aaf.webp",
-     "mcap": 5215.317480936477
+     "symbol": "美祥善",
+     "chain": "bsc",
+     "ca": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+     "icon": "https://sgrs.debot.ai/image/8f1fbe5ba1731a73dd48d5182fe1c762.webp",
+     "mcap": 38690.941699999996
     },
     {
-     "symbol": "GENOME",
-     "chain": "sol",
-     "ca": "2ksgtqnKyEenS3t6rGwXm3pnqLTdCcYrCgxkYy5Tpump",
-     "icon": "https://sgrs.debot.ai/logo/69e4d246251c584a30c1d1493412e18b.webp",
-     "mcap": 3971.013345981535
+     "symbol": "太空猫",
+     "chain": "bsc",
+     "ca": "0x10e370f46ffd656a8c041f93c81f8769909d7777",
+     "icon": "https://sgrs.debot.ai/logo/d123dee2c30af2cc72450fd0537abcd5.webp",
+     "mcap": 8634.587625
     }
    ]
   },
   {
-   "name": "ETH老盘慢热资金回流",
-   "desc": "BROK、DMR、ETHER Mini上线已超一天仍维持千万级成交，说明ETH侧有资金在低位反复吸筹，与Solana的抢跑节奏形成对照。",
+   "name": "BROK系跨链叙事被资金围猎",
+   "desc": "BROK上线约36小时仍维持4497K量，BROKBTC跟着跑，资金在以太坊和Solana之间找同一个叙事的接力点，属于抢跑式围猎。",
    "tokens": [
     {
      "symbol": "BROK",
      "chain": "bsc",
      "ca": "0xbc251340d491cc0750afe3bfa032b0ae500551d9",
      "icon": "https://assets.geckoterminal.com/uj5qqqwv14jyzivsp5io31fy40h8",
-     "mcap": 12314370.5141658
+     "mcap": 16649140.3579651
     },
     {
-     "symbol": "DMR",
-     "chain": "bsc",
-     "ca": "0xb032a9fe75ca62606d15bb095b385060860e6906",
-     "icon": "https://assets.geckoterminal.com/zw1c3lz0iat3fy6tn4vulcshaqx2",
-     "mcap": 7001333.026
-    },
-    {
-     "symbol": "ETHER",
-     "chain": "bsc",
-     "ca": "0x752929d0cc3B4A8cE449D4d58372b616bF2AB936",
-     "icon": "J1k6kTrE6H_OpWyr",
-     "mcap": 150219
-    }
-   ]
-  },
-  {
-   "name": "Chonk系动物盘跨链扩散",
-   "desc": "NEMOCHONK在Robinhood侧量能领先，POICHONK同步在Solana和Robinhood双链出现，动物系meme正被批量复制到新链围猎。",
-   "tokens": [
-    {
-     "symbol": "NEMOCHONK",
-     "chain": "rb",
-     "ca": "0x92cf5e75a8f434e0beef197f4578093a24c11e18",
-     "icon": "https://sgrs.debot.ai/logo/d99382e717665adccdf236dfe7787aea.webp",
-     "mcap": 46717.25449000001
-    },
-    {
-     "symbol": "POICHONK",
+     "symbol": "BROKBTC",
      "chain": "sol",
-     "ca": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
-     "icon": "https://sgrs.debot.ai/logo/85756d4d20c88b6ab2c5117a0b025493.webp",
-     "mcap": 22673.33592698282
-    },
-    {
-     "symbol": "NEMO",
-     "chain": "rb",
-     "ca": "0x7a14067fba4a3709903b1055350aef4746471e18",
-     "icon": "https://sgrs.debot.ai/logo/0d5cd31e543e358e7202f3afb9c3a47e.webp",
-     "mcap": 31529.56821
+     "ca": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+     "icon": "erwMI68geWbgq_RZ",
+     "mcap": 1294
     }
    ]
   },
   {
-   "name": "BSC中文盘春节叙事扎堆",
-   "desc": "淘金人生、一个世界2027、绵绵吉祥喜气洋洋集中上线，题材全押2027与春晚，中文社区羊群效应明显，资金抱团短炒。",
+   "name": "Solana早鸟批量点火新盘",
+   "desc": "Binu上线55分钟、BLOCK 43分钟、Lab 1小时，Solana早鸟资金批量点火新盘，短时量能集中，典型的速度型博弈。",
    "tokens": [
     {
-     "symbol": "淘金人生",
-     "chain": "bsc",
-     "ca": "0x3552533d8c0c36255a497ddee41980f83b9c7777",
-     "icon": "https://sgrs.debot.ai/logo/bafybeidkq665qexkg7qxrldewrybtrbbc6qwgvkeddcdstnd5hfxm5sxm4.png",
-     "mcap": 4938510.922945765
+     "symbol": "Binu",
+     "chain": "sol",
+     "ca": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
+     "icon": "https://sgrs.debot.ai/logo/757fb7201cd4e930a48992c607b9eaaa.webp",
+     "mcap": 16867.246945374798
     },
     {
-     "symbol": "一个世界2027",
-     "chain": "bsc",
-     "ca": "0x7f02771514fb15b0de3b21a11bf527da265d7777",
-     "icon": "https://sgrs.debot.ai/image/bf90c61a398ce2fc64003f8bb773c037.webp",
-     "mcap": 7502.7565337017295
+     "symbol": "BLOCK",
+     "chain": "sol",
+     "ca": "C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump",
+     "icon": "https://sgrs.debot.ai/logo/18b7582ee1433c95ed19399c381588ec.png",
+     "mcap": 5026.6869400000005
     },
     {
-     "symbol": "绵绵吉祥喜气洋洋",
-     "chain": "bsc",
-     "ca": "0x1ecb62fa38df6f2d7fbf08d4b8c2bd8044ff7777",
-     "icon": "https://sgrs.debot.ai/image/4f077c74ecbc7d7998683768fc462ab4.webp",
-     "mcap": 31071.90048
+     "symbol": "Lab",
+     "chain": "sol",
+     "ca": "1y6w5mM9xEpdgyWmHW66XMHwraPrmhni9cSHiLgPZHZ",
+     "icon": "https://sgrs.debot.ai/logo/858e1bdec780149e3c8468cfa9e8dcfd.webp",
+     "mcap": 22027.61764
     }
    ]
   },
   {
-   "name": "AI代理概念再被资金点名",
-   "desc": "ASSTRA挂GPT Astra 6.3名号吸量，GENOME以长句实验感命名蹭AI叙事，资金在Solana上对AI标签做快速轮动试探。",
+   "name": "AI代理题材在Solana持续发酵",
+   "desc": "GPT Astra 6.3、TryNoah.ai、Onchain Intelligence扎堆上线，AI代理概念仍在Solana和BSC双线发酵，资金偏爱有产品名的标的。",
    "tokens": [
     {
      "symbol": "ASSTRA",
      "chain": "sol",
      "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
      "icon": "FYjIk8_jfmdaxN4V",
-     "mcap": 734107
+     "mcap": 88012
     },
     {
-     "symbol": "GENOME",
+     "symbol": "NOAH",
      "chain": "sol",
-     "ca": "2ksgtqnKyEenS3t6rGwXm3pnqLTdCcYrCgxkYy5Tpump",
-     "icon": "https://sgrs.debot.ai/logo/69e4d246251c584a30c1d1493412e18b.webp",
-     "mcap": 3971.013345981535
+     "ca": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+     "icon": "https://sgrs.debot.ai/logo/cb40b1118ada0cff78570c8750a934a4.webp",
+     "mcap": 2719139.983741778
+    },
+    {
+     "symbol": "OI",
+     "chain": "bsc",
+     "ca": "0xfa7fdffb86a2d22c135d69b568f0195154bc7777",
+     "icon": "https://sgrs.debot.ai/image/8aa6ee09196c9e96e36be91881cccaf9.png",
+     "mcap": 3510.904639042285
     }
    ]
   },
   {
-   "name": "Robinhood新链早鸟抢筹",
-   "desc": "MUFFIN上线1小时即上榜，SPACECHIP、NANA维持中等量能，Robinhood侧流动性尚薄但抢跑资金已开始布局早期筹码。",
+   "name": "Robinhood新出场子先被试探",
+   "desc": "VELOUR上线26分钟就有1399K量，Robinhood这条新链的盘子在社区里被先手试探，资金规模不大但关注度集中。",
    "tokens": [
     {
-     "symbol": "MUFFIN",
+     "symbol": "VELOUR",
      "chain": "rb",
-     "ca": "0x80fe62b34ae017b782f3daca9798f3ab992d1e18",
-     "icon": "https://sgrs.debot.ai/logo/b327e8f94a4663b92f5b27577094fae0.png",
-     "mcap": 28089.78611
+     "ca": "0x6ec991f45a2f16b87c98a7388afebe9b1ee66f1a",
+     "icon": "https://sgrs.debot.ai/logo/1fac3e880684c3595272f85db42c816e.webp",
+     "mcap": 13853.239601262172
+    }
+   ]
+  },
+  {
+   "name": "老盘余温与动物系情绪盘",
+   "desc": "SHIBU、PNUT、Achi这类动物系和情绪盘仍在16小时到1天的窗口里维持量能，属于老盘余温下的情绪接力，资金偏短线。",
+   "tokens": [
+    {
+     "symbol": "SHIBU",
+     "chain": "sol",
+     "ca": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
+     "icon": "https://sgrs.debot.ai/logo/5ca5ea0652d1ee6924b6298f75638c15.png",
+     "mcap": 78004.31959315928
     },
     {
-     "symbol": "SPACECHIP",
-     "chain": "rb",
-     "ca": "0x79219da2058aa79367f3f712f9425fddbc6a1e18",
-     "icon": "https://sgrs.debot.ai/logo/82f8e67c4b80aacbb289b79ec63ae746.webp",
-     "mcap": 50931.91021520019
+     "symbol": "PNUT",
+     "chain": "sol",
+     "ca": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+     "icon": "https://cdn.dexscreener.com/cms/images/zO_5e6CKfQE7zL-c?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 1196
     },
     {
-     "symbol": "NANA",
-     "chain": "rb",
-     "ca": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
-     "icon": "https://sgrs.debot.ai/logo/6639772557da790ba6adb921b2d10b9d.webp",
-     "mcap": 1676179.0450000002
+     "symbol": "Achi",
+     "chain": "sol",
+     "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "icon": "https://sgrs.debot.ai/logo/fe17680f9dc5dc60303effa840c79081.webp",
+     "mcap": 176734.36933809167
     }
    ]
   }
