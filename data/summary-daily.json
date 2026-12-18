@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T10:01:27.865415+08:00",
+ "generated_at": "2026-12-18T15:04:46.834898+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,21 +54,62 @@
      "mcap": 1438433
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$Ollie 同名代币",
+     "hits": 4
+    },
+    {
+     "text": "#$KATAKANA 同名代币",
+     "hits": 3
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 3
+    },
+    {
+     "text": "#$宫百万 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Ollie",
+     "chain": "sol",
+     "ca": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/UbQtBkJSj-p31Fd1?width=800&height=800&quality=95&format=auto",
+     "mcap": 48794
+    },
+    {
+     "symbol": "$KATAKANA",
+     "chain": "sol",
+     "ca": "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump",
+     "hits": 3,
+     "mcap": 45964
+    },
+    {
+     "symbol": "$psyopcat",
+     "chain": "bsc",
+     "ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/rF9RvqO0_YOXD3VB?width=800&height=800&quality=95&format=auto",
+     "mcap": 12261
+    }
+   ]
   }
  },
  "tags": [
-  {
-   "text": "#$Ollie 同名代币",
-   "coin_symbol": "$Ollie",
-   "coin_ca": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#$KATAKANA 同名代币",
-   "coin_symbol": "$KATAKANA",
-   "coin_ca": "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump",
-   "coin_chain": "sol"
-  },
   {
    "text": "#动物Meme持续发酵",
    "coin_symbol": "$psyopcat",
@@ -76,9 +117,15 @@
    "coin_chain": "bsc"
   },
   {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$旺柴",
+   "coin_ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$Ollie",
-   "coin_ca": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
+   "coin_symbol": "$Decider",
+   "coin_ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
    "coin_chain": "sol"
   }
  ],
@@ -86,27 +133,21 @@
   "2026-12-18": {
    "tags": [
     {
-     "text": "#$Ollie 同名代币",
-     "coin_symbol": "$Ollie",
-     "coin_ca": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#$KATAKANA 同名代币",
-     "coin_symbol": "$KATAKANA",
-     "coin_ca": "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump",
-     "coin_chain": "sol"
-    },
-    {
      "text": "#动物Meme持续发酵",
      "coin_symbol": "$psyopcat",
      "coin_ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
      "coin_chain": "bsc"
     },
     {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$旺柴",
+     "coin_ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$Ollie",
-     "coin_ca": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
+     "coin_symbol": "$Decider",
+     "coin_ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
      "coin_chain": "sol"
     }
    ],
