@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T15:04:46.834898+08:00",
+ "generated_at": "2026-12-18T22:05:26.962229+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -107,25 +107,78 @@
      "mcap": 12261
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#$豆豆 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$RoboClaw 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$Ollie 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$psyopcat",
+     "chain": "bsc",
+     "ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/rF9RvqO0_YOXD3VB?width=800&height=800&quality=95&format=auto",
+     "mcap": 9284
+    },
+    {
+     "symbol": "$🛡️",
+     "chain": "bsc",
+     "ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
+     "hits": 3,
+     "mcap": 10466
+    },
+    {
+     "symbol": "$豆豆",
+     "chain": "bsc",
+     "ca": "0xa7fb28baeaf44d0dbd343a0668076add4a5c7777",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/zn7PqxJx4VQG7qRj?width=800&height=800&quality=95&format=auto",
+     "mcap": 31236
+    }
+   ]
   }
  },
  "tags": [
   {
    "text": "#动物Meme持续发酵",
-   "coin_symbol": "$psyopcat",
-   "coin_ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
+   "coin_symbol": "$🛡️",
+   "coin_ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
    "coin_chain": "bsc"
   },
   {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$旺柴",
-   "coin_ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+   "coin_symbol": "$ZGOAT",
+   "coin_ca": "0x43235d66062a28f8ead3c9d04b81f7b9f9f94444",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$Decider",
-   "coin_ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
+   "coin_symbol": "$BALL",
+   "coin_ca": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump",
    "coin_chain": "sol"
   }
  ],
@@ -134,20 +187,20 @@
    "tags": [
     {
      "text": "#动物Meme持续发酵",
-     "coin_symbol": "$psyopcat",
-     "coin_ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
+     "coin_symbol": "$🛡️",
+     "coin_ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
      "coin_chain": "bsc"
     },
     {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$旺柴",
-     "coin_ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+     "coin_symbol": "$ZGOAT",
+     "coin_ca": "0x43235d66062a28f8ead3c9d04b81f7b9f9f94444",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$Decider",
-     "coin_ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
+     "coin_symbol": "$BALL",
+     "coin_ca": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump",
      "coin_chain": "sol"
     }
    ],
@@ -177,7 +230,32 @@
      "hits": 2
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#$豆豆 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$RoboClaw 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$Ollie 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
