@@ -1,166 +1,138 @@
 {
- "updated_at": "2026-12-18T15:04:19.217+08:00",
+ "updated_at": "2026-12-18T22:04:54.550+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "BSC新盘批量点火",
-   "desc": "BSC今日新币密度惊人，资金在多个短时上线盘之间快速轮动，主打分钟级抢跑。",
+   "name": "Solana 早鸟批量点火",
+   "desc": "上线不足一小时就冲量，BALL、KUMAMON、FOX 轮番拉升，资金抢前排、赌开盘溢价，热度集中在 Solana 新盘。",
    "tokens": [
     {
-     "symbol": "LAURA",
-     "chain": "bsc",
-     "ca": "0xFf0063425a603d4450405cE65c97b5f2Fe6B5C74",
-     "icon": "https://cdn.dexscreener.com/cms/images/006i4XIxLY2ynpsK?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 17331590
+     "symbol": "BALL",
+     "chain": "sol",
+     "ca": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump",
+     "icon": "https://sgrs.debot.ai/logo/905c44b5e09cf9824240f9334fb695d9.webp",
+     "mcap": 99509.0201769534
     },
     {
-     "symbol": "旺柴",
-     "chain": "bsc",
-     "ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
-     "icon": "https://sgrs.debot.ai/image/d571e425902b7466f90d2d3603cf94f7.webp",
-     "mcap": 13502.427
+     "symbol": "KUMAMON",
+     "chain": "sol",
+     "ca": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
+     "icon": "https://sgrs.debot.ai/logo/df70d1e748153846f720ef972f3b0e0b.webp",
+     "mcap": 15864.47287623742
     },
     {
-     "symbol": "绿帽",
-     "chain": "bsc",
-     "ca": "0x457feb29f5119e9dd498bb27676e9cb0a2dfffff",
-     "icon": "https://sgrs.debot.ai/logo/5a0198cd1ee7eea3e78c2ddfc67f950a.webp",
-     "mcap": 2809.1787179999997
+     "symbol": "FOX",
+     "chain": "sol",
+     "ca": "751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreib5qetwoagagpcrr57pm7lgvoofxzbsrajedplzhffxmg2le2vrw4.webp",
+     "mcap": 2528.5150375693484
     }
    ]
   },
   {
-   "name": "Solana早鸟围猎",
-   "desc": "Solana新币上线即被早鸟围猎，Decider和NETWORK量能领先，资金偏好开盘即冲。",
+   "name": "动物系在 BSC 羊群抱团",
+   "desc": "ZGOAT、咩咩、善绵绵同题材扎堆，中文社群接力喊单，资金在羊群内部来回倒手，追的是群体情绪而非基本面。",
    "tokens": [
     {
-     "symbol": "Decider",
-     "chain": "sol",
-     "ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
-     "icon": "https://sgrs.debot.ai/logo/61e6ec8de05d5aae7286b478316f96eb.png",
-     "mcap": 17804.700942288724
-    },
-    {
-     "symbol": "NETWORK",
-     "chain": "sol",
-     "ca": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
-     "icon": "https://sgrs.debot.ai/logo/4246e9d39bc3620e3abb5efe05b23b1a.png",
-     "mcap": 55081.97028718633
-    },
-    {
-     "symbol": "ANIME",
-     "chain": "sol",
-     "ca": "9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump",
-     "icon": "https://sgrs.debot.ai/logo/7e2e2896bea7f8e8c67ee7062ddc31cc.webp",
-     "mcap": 6333.752397632414
-    }
-   ]
-  },
-  {
-   "name": "动物系与名人叙事回流",
-   "desc": "Pnut和旺柴等动物/名人系题材重新获得关注，社区情绪带动短线资金抱团。",
-   "tokens": [
-    {
-     "symbol": "Pnut",
-     "chain": "rb",
-     "ca": "0xa25b2ab5e74227445177479216626ccffc42019a",
-     "icon": "https://sgrs.debot.ai/logo/d7a576c1395a96cc22c342912c1c8769.png",
-     "mcap": 8016228.5309999995
-    },
-    {
-     "symbol": "旺柴",
+     "symbol": "ZGOAT",
      "chain": "bsc",
-     "ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
-     "icon": "https://sgrs.debot.ai/image/d571e425902b7466f90d2d3603cf94f7.webp",
-     "mcap": 13502.427
+     "ca": "0x43235d66062a28f8ead3c9d04b81f7b9f9f94444",
+     "icon": "https://sgrs.debot.ai/logo/f55c6873f01def258946e7999919ab2e.webp",
+     "mcap": 3612.934556
     },
     {
-     "symbol": "CLAWD",
-     "chain": "rb",
-     "ca": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
-     "icon": "https://sgrs.debot.ai/logo/1296f2eb6a38848be3fcaf48a6d54dbd.webp",
-     "mcap": 163555.5271
-    }
-   ]
-  },
-  {
-   "name": "中文盘情绪接力",
-   "desc": "中文命名新币密集上线，善绵绵、回首羊等承接情绪，资金呈现接力式扩散。",
-   "tokens": [
+     "symbol": "咩咩",
+     "chain": "bsc",
+     "ca": "0xf85482411b06e740222cbb4aeea043b69d9d7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreihv5ylp2ycivfdcsnwed7eklvlzgcazopmmdtpslnjufgrndx2qki.webp",
+     "mcap": 3695.185908
+    },
     {
      "symbol": "善绵绵",
      "chain": "bsc",
      "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
      "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
-     "mcap": 1244424.511
-    },
-    {
-     "symbol": "回首羊",
-     "chain": "bsc",
-     "ca": "0x2cb3259147c06e9a10d408e009875ad0cf5c7777",
-     "icon": "https://sgrs.debot.ai/logo/82cbfac334dd4ee119fff5aa22199ba7.webp",
-     "mcap": 15343.336679999999
-    },
-    {
-     "symbol": "Repeat",
-     "chain": "bsc",
-     "ca": "0x648f036a85b64a67e9821c940529cdf56b0a7777",
-     "icon": "https://sgrs.debot.ai/image/d912d7a5fb967331db0fd917091b5d6a.webp",
-     "mcap": 3348.986825
+     "mcap": 1274954.693
     }
    ]
   },
   {
-   "name": "Robinhood链新面孔试探",
-   "desc": "Robinhood链上MOBYLAH等新币开始出现，量能尚小但资金在试探新阵地。",
+   "name": "阴谋论题材借势狂欢",
+   "desc": "FAKE 以登月造假叙事速冲两百万量级，FOX 的哲学梗同步发酵，资金追逐的是话题度与转发量。",
    "tokens": [
     {
-     "symbol": "MOBYLAH",
-     "chain": "rb",
-     "ca": "0xeb21d3e922f1b72f33b3a9a591d3df6696dca6e8",
-     "icon": "https://sgrs.debot.ai/logo/46985f67797758ccb16217e269e19d45.webp",
-     "mcap": 7511.569261700283
+     "symbol": "FAKE",
+     "chain": "sol",
+     "ca": "6NFKA2miGnGC2kQkrA1D5nJGYzdeBpXvPrr1xJM1xTD7",
+     "icon": "https://sgrs.debot.ai/logo/bd67b56d23924f3504553d1622f23f95.webp",
+     "mcap": 5433.387933984211
     },
     {
-     "symbol": "CLAWD",
-     "chain": "rb",
-     "ca": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
-     "icon": "https://sgrs.debot.ai/logo/1296f2eb6a38848be3fcaf48a6d54dbd.webp",
-     "mcap": 163555.5271
-    },
-    {
-     "symbol": "Pnut",
-     "chain": "rb",
-     "ca": "0xa25b2ab5e74227445177479216626ccffc42019a",
-     "icon": "https://sgrs.debot.ai/logo/d7a576c1395a96cc22c342912c1c8769.png",
-     "mcap": 8016228.5309999995
+     "symbol": "FOX",
+     "chain": "sol",
+     "ca": "751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreib5qetwoagagpcrr57pm7lgvoofxzbsrajedplzhffxmg2le2vrw4.webp",
+     "mcap": 2528.5150375693484
     }
    ]
   },
   {
-   "name": "概念派长尾分散",
-   "desc": "SOMETHING、SINGULARITY等概念币量能中等，资金分散布局，缺乏主线抱团。",
+   "name": "中文盘像素谷慢热发酵",
+   "desc": "pixel 上线一天仍维持高量，中文盘走的是慢热路线，资金在社群内沉淀、反复做 T，而非一次性冲高。",
    "tokens": [
     {
-     "symbol": "SOMETHING",
+     "symbol": "pixel",
      "chain": "sol",
-     "ca": "8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump",
-     "icon": "https://sgrs.debot.ai/logo/37cbad67f9ea526ed443e51aea839d47.webp",
-     "mcap": 16260.57433619012
+     "ca": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+     "icon": "https://sgrs.debot.ai/logo/46e1d191ab8742302495b8361c7e15af.webp",
+     "mcap": 280224.81884445925
     },
     {
-     "symbol": "SINGULARITY",
+     "symbol": "Ponta",
      "chain": "sol",
-     "ca": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K",
-     "icon": "https://sgrs.debot.ai/logo/262b559e4fee3ac9567e62fa4d787048.png",
-     "mcap": 104244.39810973869
+     "ca": "CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea",
+     "icon": "https://sgrs.debot.ai/logo/2ea79da192a7c66fb59d4bd6003087c8.webp",
+     "mcap": 1899.8998501170845
+    }
+   ]
+  },
+  {
+   "name": "隐私与量子概念试水",
+   "desc": "Privacycat、FQG 以隐私与量子叙事切入，量级中等但上线即被扫货，资金在赌新概念能否接棒热点。",
+   "tokens": [
+    {
+     "symbol": "🛡️",
+     "chain": "bsc",
+     "ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
+     "icon": "https://sgrs.debot.ai/logo/f28227f9dcbd62cd5eb87e0d210e071b.webp",
+     "mcap": 12245.983600000001
     },
     {
-     "symbol": "404",
-     "chain": "sol",
-     "ca": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
-     "icon": "https://sgrs.debot.ai/logo/1f35fd3ee7df1654310fc457a91af0f6.webp",
-     "mcap": 78572.07533389538
+     "symbol": "FQG",
+     "chain": "bsc",
+     "ca": "0x04150a5ec753ba7ce9abbae396df0cbba43e7777",
+     "icon": "https://sgrs.debot.ai/image/e0adb3edc2de278e4887519033f88f0f.webp",
+     "mcap": 3226.416893
+    }
+   ]
+  },
+  {
+   "name": "老盘回炉与跨链接力",
+   "desc": "SAKURA、ASTEROID 等以太坊盘维持低量，资金从 Solana 新盘回流老题材，做的是跨链轮动与补涨。",
+   "tokens": [
+    {
+     "symbol": "SAKURA",
+     "chain": "bsc",
+     "ca": "0xf35894f2ae1396a1ec0d5d240ff34e14f637f268",
+     "icon": "https://assets.geckoterminal.com/rra79milzl8e8b84j5aagj3q3vu5",
+     "mcap": 1394651.747
+    },
+    {
+     "symbol": "ASTEROID",
+     "chain": "bsc",
+     "ca": "0x23421137c75bAA58353cfb0f358bC99Fe7299b10",
+     "icon": "https://cdn.dexscreener.com/cms/images/ZP3rZ-aPfnNKhjea?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 1440
     }
    ]
   }
