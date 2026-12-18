@@ -1,145 +1,166 @@
 {
- "updated_at": "2026-12-18T10:00:56.452+08:00",
+ "updated_at": "2026-12-18T15:04:19.217+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Ollie跨链三地同步点火",
-   "desc": "同名代币在Solana、Robinhood、BSC三链同时上线，Solana主战场44分钟吸金5300K，Robinhood跟单1383K，资金在赌跨链套利与叙事共振。",
+   "name": "BSC新盘批量点火",
+   "desc": "BSC今日新币密度惊人，资金在多个短时上线盘之间快速轮动，主打分钟级抢跑。",
    "tokens": [
     {
-     "symbol": "Ollie",
-     "chain": "sol",
-     "ca": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
-     "icon": "https://sgrs.debot.ai/logo/Qmdify4mXYLvmPaLitMmxzB8tUdc4YBbvvGsJYhw5mLxW8.webp",
-     "mcap": 7241.636366607148
+     "symbol": "LAURA",
+     "chain": "bsc",
+     "ca": "0xFf0063425a603d4450405cE65c97b5f2Fe6B5C74",
+     "icon": "https://cdn.dexscreener.com/cms/images/006i4XIxLY2ynpsK?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 17331590
     },
     {
-     "symbol": "Ollie",
-     "chain": "sol",
-     "ca": "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump",
-     "icon": "https://sgrs.debot.ai/logo/Qmdify4mXYLvmPaLitMmxzB8tUdc4YBbvvGsJYhw5mLxW8.webp",
-     "mcap": 7241.636366607148
+     "symbol": "旺柴",
+     "chain": "bsc",
+     "ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+     "icon": "https://sgrs.debot.ai/image/d571e425902b7466f90d2d3603cf94f7.webp",
+     "mcap": 13502.427
+    },
+    {
+     "symbol": "绿帽",
+     "chain": "bsc",
+     "ca": "0x457feb29f5119e9dd498bb27676e9cb0a2dfffff",
+     "icon": "https://sgrs.debot.ai/logo/5a0198cd1ee7eea3e78c2ddfc67f950a.webp",
+     "mcap": 2809.1787179999997
     }
    ]
   },
   {
-   "name": "Solana早鸟一小时抢跑潮",
-   "desc": "edge、EDGENET、psyopcat等新币上线不足1小时即冲上千万级成交，早鸟资金批量扫货，赌的是开盘前十分钟的流动性溢价。",
+   "name": "Solana早鸟围猎",
+   "desc": "Solana新币上线即被早鸟围猎，Decider和NETWORK量能领先，资金偏好开盘即冲。",
    "tokens": [
     {
-     "symbol": "edge",
+     "symbol": "Decider",
      "chain": "sol",
-     "ca": "84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump",
-     "icon": "https://sgrs.debot.ai/logo/36b27ce122c95acd8d5a520e9da54f56.webp",
-     "mcap": 1483.3794514321814
+     "ca": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
+     "icon": "https://sgrs.debot.ai/logo/61e6ec8de05d5aae7286b478316f96eb.png",
+     "mcap": 17804.700942288724
     },
     {
-     "symbol": "EDGENET",
+     "symbol": "NETWORK",
      "chain": "sol",
-     "ca": "Yw9aU7vJRyjVzdeHmrnJF1rH9egHTsLzwFdQ6Fnpump",
-     "icon": "https://sgrs.debot.ai/logo/c2a057ab3bab1b7c861ff950d0513b3d.webp",
-     "mcap": 1890.5796035892772
+     "ca": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
+     "icon": "https://sgrs.debot.ai/logo/4246e9d39bc3620e3abb5efe05b23b1a.png",
+     "mcap": 55081.97028718633
     },
     {
-     "symbol": "psyopcat",
-     "chain": "bsc",
-     "ca": "0x3636b425cf1ae63b3460ded96566e5c65d2d7777",
-     "icon": "https://sgrs.debot.ai/logo/0442eac3d2b8be2186b12e21c81885a7.webp",
-     "mcap": 9492.308965
+     "symbol": "ANIME",
+     "chain": "sol",
+     "ca": "9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump",
+     "icon": "https://sgrs.debot.ai/logo/7e2e2896bea7f8e8c67ee7062ddc31cc.webp",
+     "mcap": 6333.752397632414
     }
    ]
   },
   {
-   "name": "AI代理叙事接力GPT Astra",
-   "desc": "ASSTRA以GPT Astra 6.3名义上线近30小时仍维持2821K量，Groksia、Hexmind跟进，AI代理题材在Solana和ETH间接力，资金抱团不散。",
+   "name": "动物系与名人叙事回流",
+   "desc": "Pnut和旺柴等动物/名人系题材重新获得关注，社区情绪带动短线资金抱团。",
    "tokens": [
     {
-     "symbol": "ASSTRA",
-     "chain": "sol",
-     "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-     "icon": "FYjIk8_jfmdaxN4V",
-     "mcap": 2654
+     "symbol": "Pnut",
+     "chain": "rb",
+     "ca": "0xa25b2ab5e74227445177479216626ccffc42019a",
+     "icon": "https://sgrs.debot.ai/logo/d7a576c1395a96cc22c342912c1c8769.png",
+     "mcap": 8016228.5309999995
     },
     {
-     "symbol": "Groksia",
-     "chain": "sol",
-     "ca": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
-     "icon": "https://cdn.dexscreener.com/cms/images/dbdjbmZjdZ5Sg09Y?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1086
-    },
-    {
-     "symbol": "HEXMIND",
+     "symbol": "旺柴",
      "chain": "bsc",
-     "ca": "0x00AC95fba7e257f56c8B1ad6D7A8E741a537dAa1",
-     "icon": "https://cdn.dexscreener.com/cms/images/hznJ-LKHq7vuVC8i?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 17559
+     "ca": "0x17d7c0e676019b1e511ba1ed13782861454d7777",
+     "icon": "https://sgrs.debot.ai/image/d571e425902b7466f90d2d3603cf94f7.webp",
+     "mcap": 13502.427
+    },
+    {
+     "symbol": "CLAWD",
+     "chain": "rb",
+     "ca": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
+     "icon": "https://sgrs.debot.ai/logo/1296f2eb6a38848be3fcaf48a6d54dbd.webp",
+     "mcap": 163555.5271
     }
    ]
   },
   {
-   "name": "BSC中文盘羊群围猎",
-   "desc": "笨笨、善绵绵、癲噹等中文符号集中上线BSC，910K到558K量级，羊群效应明显，资金在短线情绪里快进快出。",
+   "name": "中文盘情绪接力",
+   "desc": "中文命名新币密集上线，善绵绵、回首羊等承接情绪，资金呈现接力式扩散。",
    "tokens": [
-    {
-     "symbol": "笨笨",
-     "chain": "bsc",
-     "ca": "0x2b457029a3e06fa619b84a5ef97a2e5128bf7777",
-     "icon": "https://sgrs.debot.ai/logo/5d1823d16132502fd273f5cc2324c530.webp",
-     "mcap": 20745.60147
-    },
     {
      "symbol": "善绵绵",
      "chain": "bsc",
      "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
      "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
-     "mcap": 933079.5543
+     "mcap": 1244424.511
     },
     {
-     "symbol": "癲噹",
+     "symbol": "回首羊",
      "chain": "bsc",
-     "ca": "0xce4393bd408fcdd6be4623d121c65036f32d7777",
-     "icon": "https://sgrs.debot.ai/image/ce63c3bc83605c593a6554f6d237e281.webp",
-     "mcap": 5109.620655000001
+     "ca": "0x2cb3259147c06e9a10d408e009875ad0cf5c7777",
+     "icon": "https://sgrs.debot.ai/logo/82cbfac334dd4ee119fff5aa22199ba7.webp",
+     "mcap": 15343.336679999999
+    },
+    {
+     "symbol": "Repeat",
+     "chain": "bsc",
+     "ca": "0x648f036a85b64a67e9821c940529cdf56b0a7777",
+     "icon": "https://sgrs.debot.ai/image/d912d7a5fb967331db0fd917091b5d6a.webp",
+     "mcap": 3348.986825
     }
    ]
   },
   {
-   "name": "NARRATIVE元叙事自我指涉",
-   "desc": "narrative coin直接以“叙事”为名上线BSC，902K量，资金在玩元叙事梗，KATAKANA跨Solana和BSC双链同步，赌的是符号本身的传播力。",
+   "name": "Robinhood链新面孔试探",
+   "desc": "Robinhood链上MOBYLAH等新币开始出现，量能尚小但资金在试探新阵地。",
    "tokens": [
     {
-     "symbol": "NARRATIVE",
-     "chain": "bsc",
-     "ca": "0xa0e5f543b06b3d6141046515f886dca95e6b7777",
-     "icon": "https://sgrs.debot.ai/image/1072659bb5dfcd83155b397f08869361.webp",
-     "mcap": 2809.77511
-    },
-    {
-     "symbol": "KATAKANA",
-     "chain": "sol",
-     "ca": "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump",
-     "icon": "https://sgrs.debot.ai/logo/411452bf4911b2962463764cef28a716.webp",
-     "mcap": 31922.51034645207
-    }
-   ]
-  },
-  {
-   "name": "圣诞CHADMAS情绪FOMO",
-   "desc": "Chaddy Christmas以圣诞梗上线51分钟吸金292K，PAWDE在Robinhood跟风，节日情绪驱动短线FOMO，资金量小但情绪浓度高。",
-   "tokens": [
-    {
-     "symbol": "CHADMAS",
-     "chain": "sol",
-     "ca": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/cZOW9JnPn8Mg6BO0?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 115696
-    },
-    {
-     "symbol": "PAWDE",
+     "symbol": "MOBYLAH",
      "chain": "rb",
-     "ca": "0x0493a635a66d8ec00327202ef4ff30e4e64e1e18",
-     "icon": "https://sgrs.debot.ai/logo/bafybeie6ffqxxp52jzcssnxm7qgix7knocgq2wlc425htgv6nbrmht3j5q.png",
-     "mcap": 29558.94932
+     "ca": "0xeb21d3e922f1b72f33b3a9a591d3df6696dca6e8",
+     "icon": "https://sgrs.debot.ai/logo/46985f67797758ccb16217e269e19d45.webp",
+     "mcap": 7511.569261700283
+    },
+    {
+     "symbol": "CLAWD",
+     "chain": "rb",
+     "ca": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
+     "icon": "https://sgrs.debot.ai/logo/1296f2eb6a38848be3fcaf48a6d54dbd.webp",
+     "mcap": 163555.5271
+    },
+    {
+     "symbol": "Pnut",
+     "chain": "rb",
+     "ca": "0xa25b2ab5e74227445177479216626ccffc42019a",
+     "icon": "https://sgrs.debot.ai/logo/d7a576c1395a96cc22c342912c1c8769.png",
+     "mcap": 8016228.5309999995
+    }
+   ]
+  },
+  {
+   "name": "概念派长尾分散",
+   "desc": "SOMETHING、SINGULARITY等概念币量能中等，资金分散布局，缺乏主线抱团。",
+   "tokens": [
+    {
+     "symbol": "SOMETHING",
+     "chain": "sol",
+     "ca": "8a9Uc9QbpeBGjLmaSz6nFtwXLVk9HDruSYyvnrhppump",
+     "icon": "https://sgrs.debot.ai/logo/37cbad67f9ea526ed443e51aea839d47.webp",
+     "mcap": 16260.57433619012
+    },
+    {
+     "symbol": "SINGULARITY",
+     "chain": "sol",
+     "ca": "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K",
+     "icon": "https://sgrs.debot.ai/logo/262b559e4fee3ac9567e62fa4d787048.png",
+     "mcap": 104244.39810973869
+    },
+    {
+     "symbol": "404",
+     "chain": "sol",
+     "ca": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
+     "icon": "https://sgrs.debot.ai/logo/1f35fd3ee7df1654310fc457a91af0f6.webp",
+     "mcap": 78572.07533389538
     }
    ]
   }
