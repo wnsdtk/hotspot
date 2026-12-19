@@ -1,138 +1,166 @@
 {
- "updated_at": "2026-12-18T22:04:54.550+08:00",
+ "updated_at": "2026-12-19T10:03:16.366+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 早鸟批量点火",
-   "desc": "上线不足一小时就冲量，BALL、KUMAMON、FOX 轮番拉升，资金抢前排、赌开盘溢价，热度集中在 Solana 新盘。",
+   "name": "Robinhood 上新即爆量",
+   "desc": "Robinhood 链上几分钟内连续上币，SHAREHOLDER 与 HOLDERS 双开抢跑，资金明显在赌平台流量红利，短线接力快进快出。",
    "tokens": [
     {
-     "symbol": "BALL",
-     "chain": "sol",
-     "ca": "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump",
-     "icon": "https://sgrs.debot.ai/logo/905c44b5e09cf9824240f9334fb695d9.webp",
-     "mcap": 99509.0201769534
+     "symbol": "SHAREHOLDER",
+     "chain": "rb",
+     "ca": "0x6ceda95ef5af9e5b3c8ea082c634b5d0f3f68e46",
+     "icon": "https://sgrs.debot.ai/logo/be8382d0b1179d93b2a9c94223ffdb8f.webp",
+     "mcap": 139775.8921
     },
     {
-     "symbol": "KUMAMON",
-     "chain": "sol",
-     "ca": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
-     "icon": "https://sgrs.debot.ai/logo/df70d1e748153846f720ef972f3b0e0b.webp",
-     "mcap": 15864.47287623742
+     "symbol": "HOLDERS",
+     "chain": "rb",
+     "ca": "0x4f94c58a883fd3120208a272ca7e78e088ac1e18",
+     "icon": "https://sgrs.debot.ai/logo/bafkreid7qma4qunvtwx2vu2zberuwvk442actltx5mb7ybesehealgmvsy.png",
+     "mcap": 33355.63294
     },
     {
-     "symbol": "FOX",
-     "chain": "sol",
-     "ca": "751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreib5qetwoagagpcrr57pm7lgvoofxzbsrajedplzhffxmg2le2vrw4.webp",
-     "mcap": 2528.5150375693484
+     "symbol": "AGI",
+     "chain": "rb",
+     "ca": "0xb273604af236a979ae5d2b9899ae5ef6a81a1e18",
+     "icon": "https://sgrs.debot.ai/logo/06304c70173b65c83def7fc282a774c7.webp",
+     "mcap": 373486.1833
     }
    ]
   },
   {
-   "name": "动物系在 BSC 羊群抱团",
-   "desc": "ZGOAT、咩咩、善绵绵同题材扎堆，中文社群接力喊单，资金在羊群内部来回倒手，追的是群体情绪而非基本面。",
+   "name": "Solana 老盘新名再点火",
+   "desc": "Solana 侧老题材换皮重发，RATTLESNAKE 与 Clavicular 半小时冲量，早鸟资金围猎新盘口，成交量集中在开盘前两小时。",
    "tokens": [
     {
-     "symbol": "ZGOAT",
-     "chain": "bsc",
-     "ca": "0x43235d66062a28f8ead3c9d04b81f7b9f9f94444",
-     "icon": "https://sgrs.debot.ai/logo/f55c6873f01def258946e7999919ab2e.webp",
-     "mcap": 3612.934556
+     "symbol": "RATTLESNAKE",
+     "chain": "sol",
+     "ca": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+     "icon": "https://sgrs.debot.ai/logo/f12fbbb1d9949999cb7b729a88e9f56e.webp",
+     "mcap": 25241.091876271596
     },
     {
-     "symbol": "咩咩",
-     "chain": "bsc",
-     "ca": "0xf85482411b06e740222cbb4aeea043b69d9d7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreihv5ylp2ycivfdcsnwed7eklvlzgcazopmmdtpslnjufgrndx2qki.webp",
-     "mcap": 3695.185908
+     "symbol": "Clavicular",
+     "chain": "sol",
+     "ca": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
+     "icon": "https://sgrs.debot.ai/logo/f86e447303fbe67cc4092abdd8724ed5.webp",
+     "mcap": 12619.056864666827
     },
     {
-     "symbol": "善绵绵",
-     "chain": "bsc",
-     "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
-     "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
-     "mcap": 1274954.693
+     "symbol": "SC",
+     "chain": "sol",
+     "ca": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump",
+     "icon": "https://sgrs.debot.ai/logo/bafybeidadry3vp7bx5uaowa4ycfpn5mds67jjbwor2c2khn3qikwh2vafq.png",
+     "mcap": 28479.50890057481
     }
    ]
   },
   {
-   "name": "阴谋论题材借势狂欢",
-   "desc": "FAKE 以登月造假叙事速冲两百万量级，FOX 的哲学梗同步发酵，资金追逐的是话题度与转发量。",
+   "name": "动物系与宠物叙事回潮",
+   "desc": "动物系继续吸金，Solana 上金毛与天使题材抱团，BSC 侧恶魔小猫、善绵绵以中文名承接情绪，资金在两条链之间来回切换。",
    "tokens": [
     {
-     "symbol": "FAKE",
+     "symbol": "Claude",
      "chain": "sol",
-     "ca": "6NFKA2miGnGC2kQkrA1D5nJGYzdeBpXvPrr1xJM1xTD7",
-     "icon": "https://sgrs.debot.ai/logo/bd67b56d23924f3504553d1622f23f95.webp",
-     "mcap": 5433.387933984211
+     "ca": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/CDe17gphYF1N36ZQ?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 287990
     },
     {
-     "symbol": "FOX",
+     "symbol": "ANGELS",
      "chain": "sol",
-     "ca": "751K78LodyVWupkcCAed9aSqvmpPVmTDfppnqbn2pump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreib5qetwoagagpcrr57pm7lgvoofxzbsrajedplzhffxmg2le2vrw4.webp",
-     "mcap": 2528.5150375693484
-    }
-   ]
-  },
-  {
-   "name": "中文盘像素谷慢热发酵",
-   "desc": "pixel 上线一天仍维持高量，中文盘走的是慢热路线，资金在社群内沉淀、反复做 T，而非一次性冲高。",
-   "tokens": [
-    {
-     "symbol": "pixel",
-     "chain": "sol",
-     "ca": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
-     "icon": "https://sgrs.debot.ai/logo/46e1d191ab8742302495b8361c7e15af.webp",
-     "mcap": 280224.81884445925
+     "ca": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+     "icon": "https://cdn.dexscreener.com/cms/images/XjC10cMakLARmLi3?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 138415
     },
     {
-     "symbol": "Ponta",
-     "chain": "sol",
-     "ca": "CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea",
-     "icon": "https://sgrs.debot.ai/logo/2ea79da192a7c66fb59d4bd6003087c8.webp",
-     "mcap": 1899.8998501170845
-    }
-   ]
-  },
-  {
-   "name": "隐私与量子概念试水",
-   "desc": "Privacycat、FQG 以隐私与量子叙事切入，量级中等但上线即被扫货，资金在赌新概念能否接棒热点。",
-   "tokens": [
-    {
-     "symbol": "🛡️",
+     "symbol": "恶魔小猫",
      "chain": "bsc",
-     "ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
-     "icon": "https://sgrs.debot.ai/logo/f28227f9dcbd62cd5eb87e0d210e071b.webp",
-     "mcap": 12245.983600000001
-    },
-    {
-     "symbol": "FQG",
-     "chain": "bsc",
-     "ca": "0x04150a5ec753ba7ce9abbae396df0cbba43e7777",
-     "icon": "https://sgrs.debot.ai/image/e0adb3edc2de278e4887519033f88f0f.webp",
-     "mcap": 3226.416893
+     "ca": "0xb47c50e7a2b125daa7d6a4c464fa306a75967777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeid4hz5vash7zztrvrhh4smybhuz5lbwmllfwfhdknaeg2lx6bahti.gif",
+     "mcap": 9081.099082
     }
    ]
   },
   {
-   "name": "老盘回炉与跨链接力",
-   "desc": "SAKURA、ASTEROID 等以太坊盘维持低量，资金从 Solana 新盘回流老题材，做的是跨链轮动与补涨。",
+   "name": "BSC 中文盘批量点火",
+   "desc": "BSC 新盘密集上线，马始皇、墩墩、布鲁伊以中文叙事快速起量，羊群式跟风明显，单币体量不大但上线密度高。",
+   "tokens": [
+    {
+     "symbol": "马始皇",
+     "chain": "bsc",
+     "ca": "0x02eac8bca758e3f1176c7892ec5fb658ce9a7777",
+     "icon": "https://sgrs.debot.ai/image/efd2515f8b181b9d3b629c7baa1468fe.webp",
+     "mcap": 12227.60059
+    },
+    {
+     "symbol": "墩墩",
+     "chain": "bsc",
+     "ca": "0x2b9fd550f72b9597d698c10f038afe5961b07777",
+     "icon": "https://sgrs.debot.ai/image/3e8cf4d066b61a7e7f507bef6d7b7463.webp",
+     "mcap": 3770.996967
+    },
+    {
+     "symbol": "布鲁伊",
+     "chain": "bsc",
+     "ca": "0x066d77fa299c9111de156b58d01af3a176327777",
+     "icon": "https://sgrs.debot.ai/image/a59764ac1770c6b1759eefd8b2be5903.png",
+     "mcap": 4053.2131039999995
+    }
+   ]
+  },
+  {
+   "name": "以太坊老梗慢热接力",
+   "desc": "ETH 侧节奏偏慢，SAKURA 与 FLOKIMAS 靠老梗复刻维持热度，资金量级小于 Solana，更像存量玩家的低吸接力。",
    "tokens": [
     {
      "symbol": "SAKURA",
      "chain": "bsc",
      "ca": "0xf35894f2ae1396a1ec0d5d240ff34e14f637f268",
      "icon": "https://assets.geckoterminal.com/rra79milzl8e8b84j5aagj3q3vu5",
-     "mcap": 1394651.747
+     "mcap": 4804144.11
     },
     {
-     "symbol": "ASTEROID",
+     "symbol": "FLOKIMAS",
      "chain": "bsc",
-     "ca": "0x23421137c75bAA58353cfb0f358bC99Fe7299b10",
-     "icon": "https://cdn.dexscreener.com/cms/images/ZP3rZ-aPfnNKhjea?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1440
+     "ca": "0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8",
+     "icon": "https://assets.geckoterminal.com/f0sz71w94v0np2rxgoacuprp1ccy",
+     "mcap": 588948.4899
+    },
+    {
+     "symbol": "PEPE6900",
+     "chain": "bsc",
+     "ca": "0xd19fE908F78718F2db1b9a46e4d4F6f368f8893D",
+     "icon": "https://cdn.dexscreener.com/cms/images/XEPExbvaQblQWYHD?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 177674
+    }
+   ]
+  },
+  {
+   "name": "AI 与代理概念试水",
+   "desc": "AI 代理叙事仍在试水，AGI 与 CLANKER 借概念吸量，但资金分散、持续性存疑，更多是短线情绪单。",
+   "tokens": [
+    {
+     "symbol": "AGI",
+     "chain": "rb",
+     "ca": "0xb273604af236a979ae5d2b9899ae5ef6a81a1e18",
+     "icon": "https://sgrs.debot.ai/logo/06304c70173b65c83def7fc282a774c7.webp",
+     "mcap": 373486.1833
+    },
+    {
+     "symbol": "CLANKER",
+     "chain": "sol",
+     "ca": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+     "icon": "GdA_uC2EkyeAcqMt",
+     "mcap": 209944
+    },
+    {
+     "symbol": "e/opt",
+     "chain": "sol",
+     "ca": "8xochELe6NSu6rY27L4JRJfEnbpoy8ZCGqh6ztzxpump",
+     "icon": "https://sgrs.debot.ai/logo/aa55ec7c1ded4c0bf689b010db8a43fc.webp",
+     "mcap": 38101.044871214144
     }
    ]
   }
