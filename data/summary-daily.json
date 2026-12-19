@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T15:01:58.764207+08:00",
+ "generated_at": "2026-12-19T22:02:11.097547+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -100,31 +100,62 @@
      "mcap": 7999
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#人物概念持续发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$🛡️",
+     "chain": "bsc",
+     "ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
+     "hits": 2,
+     "mcap": 49780
+    },
+    {
+     "symbol": "$法华经",
+     "chain": "bsc",
+     "ca": "0xe459b4ff8529ceb214ca9f42c35767536cbc7777",
+     "hits": 2,
+     "mcap": 200804
+    },
+    {
+     "symbol": "$Sun",
+     "chain": "bsc",
+     "ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
+     "hits": 1,
+     "mcap": 3282
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#人物概念持续发酵",
-   "coin_symbol": "$Sun",
-   "coin_ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
-   "coin_chain": "bsc"
-  },
-  {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$CATEMAS",
-   "coin_ca": "2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump",
-   "coin_chain": "sol"
-  },
-  {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$CZSun",
-   "coin_ca": "0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777",
+   "coin_symbol": "$祥绵绵",
+   "coin_ca": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-   "coin_ca": "9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd",
+   "coin_symbol": "$SHRINK",
+   "coin_ca": "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump",
    "coin_chain": "sol"
   }
  ],
@@ -132,27 +163,15 @@
   "2026-12-19": {
    "tags": [
     {
-     "text": "#人物概念持续发酵",
-     "coin_symbol": "$Sun",
-     "coin_ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
-     "coin_chain": "bsc"
-    },
-    {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$CATEMAS",
-     "coin_ca": "2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump",
-     "coin_chain": "sol"
-    },
-    {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$CZSun",
-     "coin_ca": "0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777",
+     "coin_symbol": "$祥绵绵",
+     "coin_ca": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-     "coin_ca": "9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd",
+     "coin_symbol": "$SHRINK",
+     "coin_ca": "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump",
      "coin_chain": "sol"
     }
    ],
@@ -182,7 +201,24 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#人物概念持续发酵",
+     "hits": 1
+    }
+   ]
   }
  }
 }
