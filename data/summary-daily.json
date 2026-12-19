@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T10:03:48.246006+08:00",
+ "generated_at": "2026-12-19T15:01:58.764207+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -55,25 +55,76 @@
      "mcap": 66893
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$CHEPE 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 2
+    },
+    {
+     "text": "#$LIA 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$CHEPE",
+     "chain": "sol",
+     "ca": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/zwULsRsUd9jTCuOi?width=800&height=800&quality=95&format=auto",
+     "mcap": 44414
+    },
+    {
+     "symbol": "$Santa",
+     "chain": "sol",
+     "ca": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/A39BNNS2lEOSRBbR?width=800&height=800&quality=95&format=auto",
+     "mcap": 61142
+    },
+    {
+     "symbol": "$恶魔小猫",
+     "chain": "bsc",
+     "ca": "0xb47c50e7a2b125daa7d6a4c464fa306a75967777",
+     "hits": 1,
+     "mcap": 7999
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$CHEPE 同名代币",
-   "coin_symbol": "$CHEPE",
-   "coin_ca": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+   "text": "#人物概念持续发酵",
+   "coin_symbol": "$Sun",
+   "coin_ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
+   "coin_chain": "bsc"
+  },
+  {
+   "text": "#动物Meme持续发酵",
+   "coin_symbol": "$CATEMAS",
+   "coin_ca": "2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump",
    "coin_chain": "sol"
   },
   {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$恶魔小猫",
-   "coin_ca": "0xb47c50e7a2b125daa7d6a4c464fa306a75967777",
+   "coin_symbol": "$CZSun",
+   "coin_ca": "0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$RATTLESNAKE",
-   "coin_ca": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+   "coin_symbol": "$ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+   "coin_ca": "9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd",
    "coin_chain": "sol"
   }
  ],
@@ -81,21 +132,27 @@
   "2026-12-19": {
    "tags": [
     {
-     "text": "#$CHEPE 同名代币",
-     "coin_symbol": "$CHEPE",
-     "coin_ca": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+     "text": "#人物概念持续发酵",
+     "coin_symbol": "$Sun",
+     "coin_ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
+     "coin_chain": "bsc"
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "coin_symbol": "$CATEMAS",
+     "coin_ca": "2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump",
      "coin_chain": "sol"
     },
     {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$恶魔小猫",
-     "coin_ca": "0xb47c50e7a2b125daa7d6a4c464fa306a75967777",
+     "coin_symbol": "$CZSun",
+     "coin_ca": "0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$RATTLESNAKE",
-     "coin_ca": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+     "coin_symbol": "$ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+     "coin_ca": "9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd",
      "coin_chain": "sol"
     }
    ],
