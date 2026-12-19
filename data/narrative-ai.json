@@ -1,166 +1,159 @@
 {
- "updated_at": "2026-12-19T15:01:30.305+08:00",
+ "updated_at": "2026-12-19T22:01:40.475+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "圣诞老人抢跑开盘狂欢",
-   "desc": "Santa上线4小时成交711万，节日题材被资金当作短线情绪入口，买单集中在新盘前几分钟。",
+   "name": "BSC 狗系开局即爆量",
+   "desc": "BDOG 上线不到 6 小时冲上 1689 万量，狗题材仍是 BSC 最省心的起盘模板，资金先抢头筹再等跟风盘接力。",
+   "tokens": [
+    {
+     "symbol": "BDOG",
+     "chain": "bsc",
+     "ca": "0x1145d4187E0e6856593BA692bd1Dbf3C0FCBb630",
+     "icon": "https://cdn.dexscreener.com/cms/images/lbkyuzCyCfRRPODK?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 2448376
+    },
+    {
+     "symbol": "ZGOAT",
+     "chain": "bsc",
+     "ca": "0x0b00494577C64b852a3530BD2069ea88E1B67777",
+     "icon": "https://cdn.dexscreener.com/cms/images/vyhan_rcOANars4H?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 48964
+    }
+   ]
+  },
+  {
+   "name": "绵绵三连中文盘围猎",
+   "desc": "善绵绵、祥绵绵、美祥善两日内密集上线，中文命名+吉祥寓意形成群落效应，资金在三条盘之间轮动抱团。",
+   "tokens": [
+    {
+     "symbol": "善绵绵",
+     "chain": "bsc",
+     "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+     "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
+     "mcap": 2845020.1799999997
+    },
+    {
+     "symbol": "祥绵绵",
+     "chain": "bsc",
+     "ca": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
+     "icon": "https://sgrs.debot.ai/logo/366987982a021c8379464d40141bfad2.webp",
+     "mcap": 470564.43253062794
+    },
+    {
+     "symbol": "美祥善",
+     "chain": "bsc",
+     "ca": "0x28fd545d116692e2fe74c084ae7a34ad54b67777",
+     "icon": "https://sgrs.debot.ai/image/8f1fbe5ba1731a73dd48d5182fe1c762.webp",
+     "mcap": 34033.30723
+    }
+   ]
+  },
+  {
+   "name": "Solana 分钟级抢跑潮",
+   "desc": "SHRINK、TAYA 上线不足一小时即放量，早鸟盘靠速度吃溢价，资金打一枪换一个，接力窗口极短。",
+   "tokens": [
+    {
+     "symbol": "SHRINK",
+     "chain": "sol",
+     "ca": "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump",
+     "icon": "https://sgrs.debot.ai/logo/781ef7395049249672b81504bc65d2d3.png",
+     "mcap": 14492.360508646212
+    },
+    {
+     "symbol": "TAYA",
+     "chain": "sol",
+     "ca": "F2FjTPd35nHb2MmJu9hG3JvDPMEwY7ZYToDhTRAHpump",
+     "icon": "https://sgrs.debot.ai/logo/97eb86684706c1552dec766b42c1624d.webp",
+     "mcap": 12065.850227981671
+    },
+    {
+     "symbol": "AGORA",
+     "chain": "sol",
+     "ca": "DdKqyLVGcjs6QHasEmjWY96iaUhMo4QPCdgwyCDPpump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifti6u37etw4uxra4et2eodiad4p7gh3n4xyk5n2y4y6jvqc2sauy.png",
+     "mcap": 1575.4788340269301
+    }
+   ]
+  },
+  {
+   "name": "圣诞题材提前扎堆",
+   "desc": "Santa、SANTAMUS、SCLAUDE 等圣诞变体同日出现，季节叙事被批量点火，热度靠话题蹭，资金分散押注。",
    "tokens": [
     {
      "symbol": "Santa",
      "chain": "sol",
      "ca": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
      "icon": "https://sgrs.debot.ai/logo/a66d0fd581458c58ed632055501caf7c.webp",
-     "mcap": 60027.45011033044
+     "mcap": 155272.2465297225
     },
     {
-     "symbol": "RATTLE",
+     "symbol": "SANTAMUS",
      "chain": "sol",
-     "ca": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-     "icon": "https://sgrs.debot.ai/logo/aba88c8017749f5bdd02a7b273055d56.webp",
-     "mcap": 156399.9810243314
+     "ca": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+     "icon": "cSHAOeD_Cha7Jdi-",
+     "mcap": 1538
     },
     {
-     "symbol": "BAWK",
+     "symbol": "SCLAUDE",
      "chain": "sol",
-     "ca": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
-     "icon": "LxmXWWlXHKvoCsj1",
-     "mcap": 172123
+     "ca": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+     "icon": "K3WKUF0KFi53l4i6",
+     "mcap": 1379
     }
    ]
   },
   {
-   "name": "超长乱码币名挑战注意力",
-   "desc": "Solana上26个单词拼成的超长符号1小时吸金685万，纯靠荒诞命名制造话题，资金快进快出。",
+   "name": "Robinhood 新场子试水",
+   "desc": "CFLYR 上线 19 分钟即 43 万量，TEVUKA、AGI 紧随，资金在新链上小仓位试探，赌的是早期流动性红利。",
    "tokens": [
     {
-     "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-     "chain": "sol",
-     "ca": "9mXns3GncG7TzX7FR9M7DFzpW7MLfhhP8enMnNhNZkkd",
-     "icon": "https://sgrs.debot.ai/logo/fcf9741a64231518b984d2e849189fd2.webp",
-     "mcap": 120816.40529969386
-    },
-    {
-     "symbol": "CATEMAS",
-     "chain": "sol",
-     "ca": "2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump",
-     "icon": "https://sgrs.debot.ai/logo/6800e9d3078cb850235022749227e3ba.webp",
-     "mcap": 24832.46928
-    },
-    {
-     "symbol": "Monktopuna",
-     "chain": "sol",
-     "ca": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/EjlNFqqYCLWJqIkh?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1527
-    }
-   ]
-  },
-  {
-   "name": "BSC金色CZ太阳批量点火",
-   "desc": "CZSun、Sun、太阳等同名变体十几分钟内密集上线，中文盘跟风抢跑，成交量迅速堆到千万级。",
-   "tokens": [
-    {
-     "symbol": "CZSun",
-     "chain": "bsc",
-     "ca": "0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777",
-     "icon": "https://sgrs.debot.ai/image/cfabefeffd670e3e6d3f16bd2b8cc4d5.png",
-     "mcap": 26252.32621
-    },
-    {
-     "symbol": "Sun",
-     "chain": "bsc",
-     "ca": "0x6f5fb28da64db7993dce74d72d428c10b7617777",
-     "icon": "https://sgrs.debot.ai/image/f1ea6cc17ba4d7c3eb81ac9f0e063ed2.webp",
-     "mcap": 4135.842428
-    },
-    {
-     "symbol": "太阳",
-     "chain": "bsc",
-     "ca": "0x5f008fa23063a8b0494f157d2da6e4c0df487777",
-     "icon": "https://sgrs.debot.ai/image/d690610cb27627ae90928f3a924f5763.webp",
-     "mcap": 2690.405984
-    }
-   ]
-  },
-  {
-   "name": "名人账户衍生盘围猎",
-   "desc": "Vitalyzd、Clavicular等名人相关符号趁热上线，资金赌的是话题扩散而非基本面。",
-   "tokens": [
-    {
-     "symbol": "Vitalyzd",
-     "chain": "sol",
-     "ca": "BDVHn9nMG4q83SoKKQEYHgSdD6Q1HBA4DME8CjgKpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreidipq5x5pjlhigpzhsaa6hp2qy6doggbfnvdozmgm7ydysytdqzdy.webp",
-     "mcap": 2263.0310433858845
-    },
-    {
-     "symbol": "Clavicular",
-     "chain": "sol",
-     "ca": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
-     "icon": "https://sgrs.debot.ai/logo/f86e447303fbe67cc4092abdd8724ed5.webp",
-     "mcap": 11673.096507225211
-    },
-    {
-     "symbol": "SC",
-     "chain": "sol",
-     "ca": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/jsvsqzEKDP2v0Sfq?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 62366
-    }
-   ]
-  },
-  {
-   "name": "Robinhood新链早鸟抱团",
-   "desc": "CORTEX、AGI、CLAWD在Robinhood链上集中出现，资金提前卡位新场所，成交量尚小但节奏紧凑。",
-   "tokens": [
-    {
-     "symbol": "CORTEX",
+     "symbol": "CFLYR",
      "chain": "rb",
-     "ca": "0x81219fee5c1f2394d08034c6609dee05d719af4a",
-     "icon": "https://sgrs.debot.ai/logo/bafkreihq4t5brwo6rbusvbd5lool6tqrjkqn4c5knjrbc52vlroodmcrby.png",
-     "mcap": 18976.084209999997
+     "ca": "0x108e592856b615df9a7835b2c61c7893d4ea2c74",
+     "icon": "https://sgrs.debot.ai/logo/QmUHfqfdC2npnkjpnai9vh5wXsedr9uggzMCafqmzHzG8J.png",
+     "mcap": 4998.084203756812
+    },
+    {
+     "symbol": "TEVUKA",
+     "chain": "rb",
+     "ca": "0x243ead6a9efc827ad135cd3ce6ef5bd65444de17",
+     "icon": "https://sgrs.debot.ai/logo/8e799c7e86f4dc55c73ea9396c9babe9.png",
+     "mcap": 10294.469060075706
     },
     {
      "symbol": "AGI",
      "chain": "rb",
      "ca": "0xb273604af236a979ae5d2b9899ae5ef6a81a1e18",
      "icon": "https://sgrs.debot.ai/logo/b5e8eed1a375048af98fbbb613e14104.webp",
-     "mcap": 483976.7607
-    },
-    {
-     "symbol": "CLAWD",
-     "chain": "rb",
-     "ca": "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
-     "icon": "https://sgrs.debot.ai/logo/1296f2eb6a38848be3fcaf48a6d54dbd.webp",
-     "mcap": 325399.0491
+     "mcap": 337053.5337
     }
    ]
   },
   {
-   "name": "财神善绵绵中文年味接力",
-   "desc": "财神YE、善绵绵、training等中文命名盘在BSC接力，资金沿节日与吉祥话题材轮动。",
+   "name": "AI 代理叙事慢热发酵",
+   "desc": "CLANKER、BAWK、INUTILITY 成交量中等但持续在线，AI 代理题材靠项目方叙事撑盘，资金偏耐心而非追涨。",
    "tokens": [
     {
-     "symbol": "财神YE",
-     "chain": "bsc",
-     "ca": "0x2bfbd3b1fb00c707e1a7baee422085986a217777",
-     "icon": "https://sgrs.debot.ai/image/e16f970deb026cca07d478875d065be4.webp",
-     "mcap": 5253.846316
+     "symbol": "CLANKER",
+     "chain": "sol",
+     "ca": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+     "icon": "GdA_uC2EkyeAcqMt",
+     "mcap": 2178
     },
     {
-     "symbol": "善绵绵",
-     "chain": "bsc",
-     "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
-     "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
-     "mcap": 935839.7307
+     "symbol": "BAWK",
+     "chain": "sol",
+     "ca": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+     "icon": "LxmXWWlXHKvoCsj1",
+     "mcap": 206092
     },
     {
-     "symbol": "training",
-     "chain": "bsc",
-     "ca": "0xd88e729e652097a4e0e56b5dcf9efcb336eb7777",
-     "icon": "https://sgrs.debot.ai/image/8ab2ff16674cf4fea43b17056ee5e256.webp",
-     "mcap": 4452.082388
+     "symbol": "INUTILITY",
+     "chain": "sol",
+     "ca": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+     "icon": "https://cdn.dexscreener.com/cms/images/b2osh-HUsColOSoy?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 243575
     }
    ]
   }
