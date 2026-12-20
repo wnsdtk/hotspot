@@ -1,152 +1,166 @@
 {
- "updated_at": "2026-12-20T15:03:47.018+08:00",
+ "updated_at": "2026-12-20T22:01:27.725+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Victor von Doom 跨链三地开花",
-   "desc": "同一个名人梗在 Solana、BSC、Robinhood 同步上线，资金在三条链上分散下注，谁先拉起来就追谁。",
+   "name": "Solana新盘极速轮动",
+   "desc": "上线不到一小时的币直接冲上榜首，资金在极短时间内完成建仓、拉盘、换手，抢跑情绪拉满。",
    "tokens": [
     {
-     "symbol": "Doom",
+     "symbol": "BOB",
      "chain": "sol",
-     "ca": "FzPdWUpUmub4Vy6ibuKdHoz7Xo73nMymox2bLsdDpump",
-     "icon": "https://sgrs.debot.ai/logo/542f1e16d2987460809212158e5229aa.webp",
-     "mcap": 3711.094841
+     "ca": "BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump",
+     "icon": "https://sgrs.debot.ai/logo/a00bcf5a14694250fe22b67091d966c2.webp",
+     "mcap": 11585.983509033234
     },
     {
-     "symbol": "VDOOM",
-     "chain": "rb",
-     "ca": "0xac96684abf2b19e7e28c8d84d9b2c661d0531e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreihurz7ddsxk42lxthdmfubyax6sdcvfr7m6l5blrrcp7tj3g6q4by.png",
-     "mcap": 28151.140620000002
+     "symbol": "LP",
+     "chain": "sol",
+     "ca": "GDf6y6bGu229SYyC5jn88LDXfaxtEYvLHmyv8F5Hpump",
+     "icon": "https://sgrs.debot.ai/logo/29c961e8b447cdb81f1fd280abde7fc3.png",
+     "mcap": 3174.0799536347035
     },
     {
-     "symbol": "Doom",
+     "symbol": "KIN3TIQ",
      "chain": "sol",
-     "ca": "FzPdWUpUmub4Vy6ibuKdHoz7Xo73nMymox2bLsdDpump",
-     "icon": "https://sgrs.debot.ai/logo/542f1e16d2987460809212158e5229aa.webp",
-     "mcap": 3711.094841
+     "ca": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+     "icon": "https://sgrs.debot.ai/logo/5b7691f92a6239da4f286ef394a6f32a.webp",
+     "mcap": 66204.79377662756
     }
    ]
   },
   {
-   "name": "Solana 早鸟盘批量点火",
-   "desc": "不到一小时扎堆上线的新盘，量能都在百万美元级，抢跑资金在开盘几分钟内完成建仓和出货。",
+   "name": "BSC发射台批量点火",
+   "desc": "多个发射台概念币在几小时内密集上线，同一赛道被批量点燃，资金抱团押注基础设施叙事。",
    "tokens": [
     {
-     "symbol": "ROGENTS",
-     "chain": "sol",
-     "ca": "28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump",
-     "icon": "https://sgrs.debot.ai/logo/56dd59dc0193fc0309b4362c37648b8a.png",
-     "mcap": 17214.346338898133
+     "symbol": "Skill Pad",
+     "chain": "bsc",
+     "ca": "0x5c2e50bc3775468c5c740969ae469f3bc9df7777",
+     "icon": "https://sgrs.debot.ai/image/55b2fd8468cdf1e7f202620691affdd8.webp",
+     "mcap": 51505.69522567883
     },
     {
-     "symbol": "fibonacci",
-     "chain": "sol",
-     "ca": "8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump",
-     "icon": "https://sgrs.debot.ai/logo/babd07129c506e70710749de1c17106f.webp",
-     "mcap": 7844.839388350953
+     "symbol": "QRL",
+     "chain": "bsc",
+     "ca": "0x4ff46e8b9e221774b111ba87afbb12bca5b97777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifc4rvv75hmfnjfroiua4ujzr6hz5nnx2ikpaann7rj7ggcnbq43u.webp",
+     "mcap": 104364.02080000001
     },
     {
-     "symbol": "PQC",
-     "chain": "sol",
-     "ca": "7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump",
-     "icon": "https://sgrs.debot.ai/logo/QmeFzCT8DUNPjGQxxGN2wNJXmbZFohCkjY73e3GbKSCn6G.webp",
-     "mcap": 8672.181231941824
+     "symbol": "RYNDER",
+     "chain": "bsc",
+     "ca": "0xb5e933721170fd8741a43e56e1be747e27877777",
+     "icon": "https://sgrs.debot.ai/image/192ba483d810f8dd02158fccb687d93a.png",
+     "mcap": 16143.73717
     }
    ]
   },
   {
-   "name": "AI 代理概念继续被围猎",
-   "desc": "Claude 系命名和 AgentFi 题材被反复消费，Robinhood 新盘也在蹭 AI 叙事，资金赌的是话题延续。",
+   "name": "以太坊老盘慢热接力",
+   "desc": "上线数小时甚至两天的ETH盘仍在持续吸量，资金不追新而是做接力，成交量稳居前列。",
    "tokens": [
-    {
-     "symbol": "Claudn't",
-     "chain": "sol",
-     "ca": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/Ad-AS1-uoe2A70kW?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 10765
-    },
-    {
-     "symbol": "AGENTFI",
-     "chain": "rb",
-     "ca": "0x939167f9ac61dee46d98225c9c479129e992b4bf",
-     "icon": "https://sgrs.debot.ai/logo/e14dbc0bfe95992e72fe4f0494c57314.webp",
-     "mcap": 13878.105777542778
-    },
-    {
-     "symbol": "Declaude",
-     "chain": "sol",
-     "ca": "9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5",
-     "icon": "https://sgrs.debot.ai/logo/c5dca8bf3c83194d2ded5d0b2b29c299.webp",
-     "mcap": 109517.05847081427
-    }
-   ]
-  },
-  {
-   "name": "BSC 羊群抱团冲新盘",
-   "desc": "中文社区集中扫货，善绵绵、影羊羊、祥绵绵同题材接力，资金在同一批羊系符号里来回倒手。",
-   "tokens": [
-    {
-     "symbol": "善绵绵",
-     "chain": "bsc",
-     "ca": "0x5384d176485abf7bfa98c97092771c6db24e7777",
-     "icon": "https://sgrs.debot.ai/logo/f56f40c81adbfb5ce48a6a685dd7204e.webp",
-     "mcap": 3513167.9359999998
-    },
-    {
-     "symbol": "影羊羊",
-     "chain": "bsc",
-     "ca": "0xc17c9daa77cf1098860f2b0dc39531414ca67777",
-     "icon": "https://sgrs.debot.ai/image/50cb9d3afd1ae57e637f1d2358062189.webp",
-     "mcap": 7898.923298000001
-    },
-    {
-     "symbol": "祥绵绵",
-     "chain": "bsc",
-     "ca": "0xc233b25a67bbe5978ef7de5a5c74129f78ce7777",
-     "icon": "https://sgrs.debot.ai/logo/366987982a021c8379464d40141bfad2.webp",
-     "mcap": 35496.90604092499
-    }
-   ]
-  },
-  {
-   "name": "动物系老梗在以太坊回温",
-   "desc": "FLOKIMAS 和 MEH 靠老牌动物 meme 的余温吸量，资金偏保守，只做短线波段不恋战。",
-   "tokens": [
-    {
-     "symbol": "FLOKIMAS",
-     "chain": "bsc",
-     "ca": "0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8",
-     "icon": "https://assets.geckoterminal.com/f0sz71w94v0np2rxgoacuprp1ccy",
-     "mcap": 6848390.85311417
-    },
     {
      "symbol": "MEH",
      "chain": "bsc",
      "ca": "0x244c8f3638815f31dba7f5a2e34a00ccffed81b8",
      "icon": "https://assets.geckoterminal.com/egqm8uqrkn7qv2rxcnvwxe4ylwy9",
-     "mcap": 4379100.51196625
+     "mcap": 4609768.2535366
+    },
+    {
+     "symbol": "TAC",
+     "chain": "bsc",
+     "ca": "0xc64f76d5048dd12ac0cb54228b5041e77c8d2586",
+     "icon": "https://assets.geckoterminal.com/yswbvc61p56nt738cvi828ori3y8",
+     "mcap": 8263002.70158501
+    },
+    {
+     "symbol": "ETHER",
+     "chain": "bsc",
+     "ca": "0x28cb370e56027eeeab4ce81dae411d18fb5b79f2",
+     "icon": "https://assets.geckoterminal.com/c3pjf8daru3gelgjr25is2znruoh",
+     "mcap": 2084497.01267279
     }
    ]
   },
   {
-   "name": "圣诞行情提前押注",
-   "desc": "Santa Claus Rally 和 Santana 打节日预期，资金提前埋伏，赌的是月底前的情绪窗口。",
+   "name": "动物系中文盘围猎",
+   "desc": "蜜蜂狗、量子羊等中文命名动物币扎堆BSC，社区羊群效应明显，短时成交量靠情绪推高。",
    "tokens": [
     {
-     "symbol": "SANTARALLY",
-     "chain": "sol",
-     "ca": "7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/FCVXAsmfA5jiDeG0?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1574
+     "symbol": "大头",
+     "chain": "bsc",
+     "ca": "0x044843d5524586d2a848a6b7d68ee591fccc7777",
+     "icon": "https://sgrs.debot.ai/image/5791f9d32249ae9eb1a6dba404bca0c5.webp",
+     "mcap": 8418.351417
     },
     {
-     "symbol": "SANTANA",
+     "symbol": "量子羊",
+     "chain": "bsc",
+     "ca": "0x15f178819349de92b49f2a8f6f51a17d2d657777",
+     "icon": "https://sgrs.debot.ai/image/016044fc67a2591a0754dd7a1902b91c.webp",
+     "mcap": 15436.733630689416
+    },
+    {
+     "symbol": "祥绵绵",
+     "chain": "bsc",
+     "ca": "0x3B2bc58F5172d8fbe164b9B90b8652c3Af157777",
+     "icon": "https://cdn.dexscreener.com/cms/images/4JCfayD-CB_q3VPh?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 2664
+    }
+   ]
+  },
+  {
+   "name": "AI与名人账户蹭热点",
+   "desc": "AI代理、名人名字衍生币扎堆上线，靠话题标签吸引眼球，资金快进快出博取情绪溢价。",
+   "tokens": [
+    {
+     "symbol": "BANT",
      "chain": "sol",
-     "ca": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-     "icon": "uTwl-9yFHCAp1EEA",
-     "mcap": 1721
+     "ca": "8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/iCNu2m-ZutqOAflQ?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 1237
+    },
+    {
+     "symbol": "FuckDario",
+     "chain": "sol",
+     "ca": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+     "icon": "https://cdn.dexscreener.com/cms/images/XPB1k4InK5tpX0kU?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 30920
+    },
+    {
+     "symbol": "Dariowa",
+     "chain": "bsc",
+     "ca": "0x584977087a9b3c19796b268871b4cc41b76d7777",
+     "icon": "https://sgrs.debot.ai/image/426c167fa478d09f54815f4f98d350ad.webp",
+     "mcap": 16015.990249999999
+    }
+   ]
+  },
+  {
+   "name": "游戏与IP题材早鸟埋伏",
+   "desc": "链游、GTA6框架等题材币在Solana低调上线，成交量不大但早鸟资金提前埋伏等待叙事发酵。",
+   "tokens": [
+    {
+     "symbol": "DOR",
+     "chain": "sol",
+     "ca": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump",
+     "icon": "https://sgrs.debot.ai/logo/042c2eb366745a5ab57d776a6057fdee.webp",
+     "mcap": 1669.8315083770226
+    },
+    {
+     "symbol": "FASTERMP",
+     "chain": "sol",
+     "ca": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump",
+     "icon": "https://cdn.dexscreener.com/cms/images/BNKNhILlJhQkbnKM?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 43866
+    },
+    {
+     "symbol": "INSTAR",
+     "chain": "sol",
+     "ca": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+     "icon": "https://sgrs.debot.ai/logo/f25e640d437144ad33b65f4579f00ad5.webp",
+     "mcap": 778227.1306762618
     }
    ]
   }
