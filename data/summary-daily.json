@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T10:01:20.206178+08:00",
+ "generated_at": "2026-12-20T15:04:17.527362+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -53,13 +53,70 @@
      "mcap": 5928.89
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 3
+    },
+    {
+     "text": "#$Ultimate 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Imagine",
+     "chain": "sol",
+     "ca": "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump",
+     "hits": 1,
+     "icon": "https://cdn.dexscreener.com/cms/images/GrIMV5qFr8V8vnvY?width=800&height=800&quality=95&format=auto",
+     "mcap": 5555
+    },
+    {
+     "symbol": "$Ultimate",
+     "chain": "bsc",
+     "ca": "0x191fcc522ad3a8339e5803b8eecadd593c977777",
+     "hits": 1,
+     "mcap": 8412
+    },
+    {
+     "symbol": "$LOLCOIN",
+     "chain": "sol",
+     "ca": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
+     "hits": 1,
+     "icon": "https://cdn.dexscreener.com/cms/images/JOyBI7UQlcK9ut27?width=800&height=800&quality=95&format=auto",
+     "mcap": 52202
+    }
+   ]
   }
  },
  "tags": [
   {
+   "text": "#$Doom 同名代币",
+   "coin_symbol": "$Doom",
+   "coin_ca": "FzPdWUpUmub4Vy6ibuKdHoz7Xo73nMymox2bLsdDpump",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$影羊羊",
+   "coin_ca": "0xc17c9daa77cf1098860f2b0dc39531414ca67777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$Imagine",
-   "coin_ca": "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump",
+   "coin_symbol": "$ROGENTS",
+   "coin_ca": "28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump",
    "coin_chain": "sol"
   }
  ],
@@ -67,9 +124,21 @@
   "2026-12-20": {
    "tags": [
     {
+     "text": "#$Doom 同名代币",
+     "coin_symbol": "$Doom",
+     "coin_ca": "FzPdWUpUmub4Vy6ibuKdHoz7Xo73nMymox2bLsdDpump",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$影羊羊",
+     "coin_ca": "0xc17c9daa77cf1098860f2b0dc39531414ca67777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$Imagine",
-     "coin_ca": "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump",
+     "coin_symbol": "$ROGENTS",
+     "coin_ca": "28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump",
      "coin_chain": "sol"
     }
    ],
