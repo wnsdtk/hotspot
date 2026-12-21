@@ -91,7 +91,13 @@ for (const [key, t] of Object.entries(store)) {
 // 新推文优先：用户正在看的最近推文先补全
 const candidates = Object.values(store)
   .filter((t) => t && typeof t === 'object' && needsEnrich(t))
-  .sort((a, b) => Date.parse(b.time || 0) - Date.parse(a.time || 0));
+  .sort((a, b) => {
+    // 先处理"引用推文但自己没有任何配图"的条目（这类最可能缺引用卡片图）
+    const am = a.kind === 'quote' && !(a.media || []).length ? 1 : 0;
+    const bm = b.kind === 'quote' && !(b.media || []).length ? 1 : 0;
+    if (am !== bm) return bm - am;
+    return Date.parse(b.time || 0) - Date.parse(a.time || 0);
+  });
 
 for (const t of candidates) {
   if (budget <= 0) break;
