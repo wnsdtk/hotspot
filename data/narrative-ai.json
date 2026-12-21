@@ -1,131 +1,152 @@
 {
- "updated_at": "2026-12-21T10:04:50.606+08:00",
+ "updated_at": "2026-12-21T15:03:51.813+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "ProbeBot 双链同发",
-   "desc": "Solana 与 Robinhood 上同名同分钟开盘，14M 量堆在 Solana 端，跨链套利资金在两边对倒抢价差。",
+   "name": "Solana 量子叙事集体点火",
+   "desc": "Quant、qBitcoin、QRL 等量子主题币密集上线，Solana 与 BSC 同步批量点火，资金抢跑做叙事共振。",
    "tokens": [
     {
-     "symbol": "PROBE",
+     "symbol": "Quant",
      "chain": "sol",
-     "ca": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
-     "icon": "https://sgrs.debot.ai/logo/d5aba0cc6bfbfaea06502e27a758d6af.webp",
-     "mcap": 108097.31667028932
+     "ca": "BzK8x5y33E9JpUL5wU7MrpiejFLBwYgbaouMLoobpump",
+     "icon": "https://sgrs.debot.ai/logo/90aff95b73385eb9772c456f42180839.webp",
+     "mcap": 38281.273950249066
     },
     {
-     "symbol": "PROBEBOT",
-     "chain": "rb",
-     "ca": "0x683509b3080e3c63d60fdbad5a5b308de3811e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreiaza5gvqtflidxc4umyguir5jls7htgfswbg63qybbre4pc4uptjq.webp",
-     "mcap": 31595.3849
-    }
-   ]
-  },
-  {
-   "name": "韩文老虎盘再燃",
-   "desc": "치즈호랑이 在 Solana 与 BSC 同步出现，7.3M 量集中在 Solana，韩文社区抱团接力，BSC 端只是跟风。",
-   "tokens": [
-    {
-     "symbol": "Cheese",
+     "symbol": "qBitcoin",
      "chain": "sol",
-     "ca": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-     "icon": "https://sgrs.debot.ai/logo/00103d2c7e98857f3224f38bb400eaab.webp",
-     "mcap": 302968.42344093596
+     "ca": "PYUMBu4NuwyLB6cbtZK5CT2fgNDF6K9Jurms6hUpump",
+     "icon": "https://sgrs.debot.ai/logo/bafybeic2xv36iqtxz3za7d3ztfv6cg4c452eak7dza2he4ku7bxnmupm2a.png",
+     "mcap": 2675.8891562023437
     },
     {
-     "symbol": "치즈호랑이",
+     "symbol": "QRL",
      "chain": "bsc",
-     "ca": "0x0ea3a93fadc9ca4986e5c9969587dd7a28ee7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreibtvnfjpv5xtdyeowftbpzszs5hx3vg4qkijroqavkxcvec7b6fpu.webp",
-     "mcap": 8830.488431
+     "ca": "0x4ff46e8b9e221774b111ba87afbb12bca5b97777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifc4rvv75hmfnjfroiua4ujzr6hz5nnx2ikpaann7rj7ggcnbq43u.webp",
+     "mcap": 454743.1032
     }
    ]
   },
   {
-   "name": "以太坊老盘慢热回流",
-   "desc": "TAC、WORK 上线千分钟仍在放量，资金从 Solana 新盘撤出后回头捡低吸，节奏慢但承接稳。",
+   "name": "Solana 经典币名复刻潮",
+   "desc": "SOLC、ETHCH 等用旧链名做 Meme 复刻，靠怀旧情绪和低价筹码吸引早鸟，成交量快速堆高。",
    "tokens": [
     {
-     "symbol": "TAC",
-     "chain": "bsc",
-     "ca": "0xc64f76d5048dd12ac0cb54228b5041e77c8d2586",
-     "icon": "https://assets.geckoterminal.com/yswbvc61p56nt738cvi828ori3y8",
-     "mcap": 1305709.94165879
-    },
-    {
-     "symbol": "WORK",
-     "chain": "bsc",
-     "ca": "0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-     "icon": "https://assets.geckoterminal.com/7ivz5mnggmyf7ligibmmv76k927e",
-     "mcap": 5732255.94
-    }
-   ]
-  },
-  {
-   "name": "Robinhood 名人账户围猎",
-   "desc": "DOOGLE、DAUGHTER 借名人叙事短时冲量，18 分钟开盘即被扫，散户追高、庄家分批出货。",
-   "tokens": [
-    {
-     "symbol": "DOOGLE",
-     "chain": "rb",
-     "ca": "0x4bde63678fd959de7ed1b072166306c6c5431e18",
-     "icon": "https://sgrs.debot.ai/logo/4b36098f2337c35d07a4e953b5f82768.webp",
-     "mcap": 134392.48669999998
-    },
-    {
-     "symbol": "DAUGHTER",
-     "chain": "rb",
-     "ca": "0x3cecdcf3a2e2347ebca1e5cdbecc77e7a03a1e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreie3mo7yrwfkzfbylf357i2gi4tu5oh6hfvqvwbkxm2e6pjinapudy.webp",
-     "mcap": 144486.3708
-    }
-   ]
-  },
-  {
-   "name": "AI 代理概念批量点火",
-   "desc": "humanoid、NISEAI、AGI 同题材密集上线，AI 代理叙事被反复翻炒，资金在同类间快速换仓。",
-   "tokens": [
-    {
-     "symbol": "humanoid",
+     "symbol": "SOLC",
      "chain": "sol",
-     "ca": "eap3gDJY1yLMGDYuyWf3cAtgCGYr36UbwrYDc46pump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreifjcflo3prwokhwdkwqxtvgdzmdkfirp3iynyjubt2erj42tfjwmq.png",
-     "mcap": 5853.475445999686
+     "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+     "icon": "https://sgrs.debot.ai/logo/7b38f5aa7c3541efff5c39fa1b9cc6dc.webp",
+     "mcap": 520523.5901554909
     },
     {
-     "symbol": "NISEAI",
+     "symbol": "ETHCH",
      "chain": "sol",
-     "ca": "EwkPf4TK4WYKsbnUE16jarJefQ9o2WY7ord4pnwbpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreid2pkgz7stic77q24cc4yu3z5w2qdrbonfrsozkxkaio4dedg2h3q.png",
-     "mcap": 70502.89865933056
-    },
-    {
-     "symbol": "AGI",
-     "chain": "rb",
-     "ca": "0xb273604af236a979ae5d2b9899ae5ef6a81a1e18",
-     "icon": "https://sgrs.debot.ai/logo/b5e8eed1a375048af98fbbb613e14104.webp",
-     "mcap": 380800.48605998704
+     "ca": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
+     "icon": "j_Hf-rOm_Us9Ri9m",
+     "mcap": 29097
     }
    ]
   },
   {
-   "name": "BSC 月亮猫羊群效应",
-   "desc": "MOONCAT 与月亮猫同题材双开，中文盘跟风涌入，1 小时量近 3M，典型羊群式追涨。",
+   "name": "BSC 中文盘半小时接力",
+   "desc": "小矮人、善绵绵、表弟等中文题材集中上线，BSC 羊群 27 分钟内接力下注，短周期高频轮动。",
    "tokens": [
     {
-     "symbol": "MOONCAT",
+     "symbol": "小矮人",
      "chain": "bsc",
-     "ca": "0x80c5c3e6d1fe5a5f0a130db5749eb88fb6497777",
-     "icon": "https://sgrs.debot.ai/image/66305ab5ef415e509ecdcae400fe290e.webp",
-     "mcap": 13899.39524
+     "ca": "0xb0b63d81dddfe8b2bcb91e069519dab8271e7777",
+     "icon": "https://sgrs.debot.ai/image/62ccbc334f1764bba91e27800a56f3e7.webp",
+     "mcap": 6126.153926
     },
     {
-     "symbol": "月亮猫",
+     "symbol": "善绵绵",
      "chain": "bsc",
-     "ca": "0x350ea5268f25777070bf73b854a4a09dbc377777",
-     "icon": "https://sgrs.debot.ai/logo/bafybeiarcc7gkqndix3ewmkdsxtkumbnb6yvg7mshestg6l2obeqma3hdi.webp",
-     "mcap": 2568.682545
+     "ca": "0xb4b2858a54d748799913feb6ca0bf96990497777",
+     "icon": "https://sgrs.debot.ai/image/15a47554160ce3676c7dad5051c609f1.webp",
+     "mcap": 3412.0725660000003
+    },
+    {
+     "symbol": "表弟",
+     "chain": "bsc",
+     "ca": "0x7e2319a09206b63e22333e9d3d8053b9c2d47777",
+     "icon": "https://sgrs.debot.ai/logo/fd9b95db191ad1b3ad95139382c1c408.webp",
+     "mcap": 6787.110487
+    }
+   ]
+  },
+  {
+   "name": "名人账户梗与政治情绪围猎",
+   "desc": "C2、FuckDario 借名人姓名和争议话题造梗，情绪驱动资金快速涌入，短线博弈为主。",
+   "tokens": [
+    {
+     "symbol": "C2",
+     "chain": "bsc",
+     "ca": "0xe03ef8e90b02f048b7091a706b65cb8f35717777",
+     "icon": "https://sgrs.debot.ai/image/7e5d3dd26febafe3b78ff8ff7e316c28.webp",
+     "mcap": 33082.13533
+    },
+    {
+     "symbol": "FuckDario",
+     "chain": "sol",
+     "ca": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+     "icon": "XPB1k4InK5tpX0kU",
+     "mcap": 10913
+    }
+   ]
+  },
+  {
+   "name": "AI 代理与量子挖矿双线并行",
+   "desc": "SCLAUDE、neuron、ANIMA 等 AI 代理题材与量子概念交替吸金，Solana 早鸟在两条线间切换。",
+   "tokens": [
+    {
+     "symbol": "SCLAUDE",
+     "chain": "sol",
+     "ca": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+     "icon": "TTXjNRcUghEA9d7y",
+     "mcap": 70257
+    },
+    {
+     "symbol": "neuron",
+     "chain": "sol",
+     "ca": "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/WecBe0CCgb3_YBYE?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 18900
+    },
+    {
+     "symbol": "ANIMA",
+     "chain": "sol",
+     "ca": "37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF",
+     "icon": "https://cdn.dexscreener.com/cms/images/vWOPe5ATS7XstHyw?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 9924
+    }
+   ]
+  },
+  {
+   "name": "动物系与游戏框架老梗回炉",
+   "desc": "FROGBOY、ZGOAT、FASTERMP 等动物和 GTA6 框架梗回炉，靠社区情绪维持成交量，资金抱团明显。",
+   "tokens": [
+    {
+     "symbol": "FROGBOY",
+     "chain": "sol",
+     "ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+     "icon": "https://sgrs.debot.ai/logo/afa579e6dc0afa9e6c964645667e888e.webp",
+     "mcap": 151952.003678079
+    },
+    {
+     "symbol": "ZGOAT",
+     "chain": "bsc",
+     "ca": "0x0b00494577c64b852a3530bd2069ea88e1b67777",
+     "icon": "https://sgrs.debot.ai/logo/ce39c33f4886e7439074b4d08b56864b.webp",
+     "mcap": 148446.0335
+    },
+    {
+     "symbol": "FASTERMP",
+     "chain": "sol",
+     "ca": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump",
+     "icon": "https://sgrs.debot.ai/logo/72f17b525c9f47e7391c7586b142c998.webp",
+     "mcap": 123612.3694623327
     }
    ]
   }
