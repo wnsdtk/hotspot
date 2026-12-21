@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T10:05:21.963732+08:00",
+ "generated_at": "2026-12-21T15:04:36.232963+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,19 +54,68 @@
      "mcap": 1310
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 3
+    },
+    {
+     "text": "#$DAUGHTER 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#$AGI 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$FROGBOY",
+     "chain": "sol",
+     "ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/oXBxUHIB-lwGIYOm?width=800&height=800&quality=95&format=auto",
+     "mcap": 157862
+    },
+    {
+     "symbol": "$C2",
+     "chain": "bsc",
+     "ca": "0xe03ef8e90b02f048b7091a706b65cb8f35717777",
+     "hits": 3,
+     "mcap": 36144
+    },
+    {
+     "symbol": "$DAUGHTER",
+     "chain": "sol",
+     "ca": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/ke46qMG_pDfhViQV?width=800&height=800&quality=95&format=auto",
+     "mcap": 203288
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$FROGBOY",
-   "coin_ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-   "coin_chain": "sol"
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$小矮人",
+   "coin_ca": "0xb0b63d81dddfe8b2bcb91e069519dab8271e7777",
+   "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$PROBE",
-   "coin_ca": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
+   "coin_symbol": "$Grem",
+   "coin_ca": "6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump",
    "coin_chain": "sol"
   }
  ],
@@ -74,15 +123,15 @@
   "2026-12-21": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$FROGBOY",
-     "coin_ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-     "coin_chain": "sol"
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$小矮人",
+     "coin_ca": "0xb0b63d81dddfe8b2bcb91e069519dab8271e7777",
+     "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$PROBE",
-     "coin_ca": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
+     "coin_symbol": "$Grem",
+     "coin_ca": "6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump",
      "coin_chain": "sol"
     }
    ],
