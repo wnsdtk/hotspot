@@ -1,166 +1,131 @@
 {
- "updated_at": "2026-12-20T22:01:27.725+08:00",
+ "updated_at": "2026-12-21T10:04:50.606+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘极速轮动",
-   "desc": "上线不到一小时的币直接冲上榜首，资金在极短时间内完成建仓、拉盘、换手，抢跑情绪拉满。",
+   "name": "ProbeBot 双链同发",
+   "desc": "Solana 与 Robinhood 上同名同分钟开盘，14M 量堆在 Solana 端，跨链套利资金在两边对倒抢价差。",
    "tokens": [
     {
-     "symbol": "BOB",
+     "symbol": "PROBE",
      "chain": "sol",
-     "ca": "BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump",
-     "icon": "https://sgrs.debot.ai/logo/a00bcf5a14694250fe22b67091d966c2.webp",
-     "mcap": 11585.983509033234
+     "ca": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
+     "icon": "https://sgrs.debot.ai/logo/d5aba0cc6bfbfaea06502e27a758d6af.webp",
+     "mcap": 108097.31667028932
     },
     {
-     "symbol": "LP",
-     "chain": "sol",
-     "ca": "GDf6y6bGu229SYyC5jn88LDXfaxtEYvLHmyv8F5Hpump",
-     "icon": "https://sgrs.debot.ai/logo/29c961e8b447cdb81f1fd280abde7fc3.png",
-     "mcap": 3174.0799536347035
-    },
-    {
-     "symbol": "KIN3TIQ",
-     "chain": "sol",
-     "ca": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
-     "icon": "https://sgrs.debot.ai/logo/5b7691f92a6239da4f286ef394a6f32a.webp",
-     "mcap": 66204.79377662756
+     "symbol": "PROBEBOT",
+     "chain": "rb",
+     "ca": "0x683509b3080e3c63d60fdbad5a5b308de3811e18",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiaza5gvqtflidxc4umyguir5jls7htgfswbg63qybbre4pc4uptjq.webp",
+     "mcap": 31595.3849
     }
    ]
   },
   {
-   "name": "BSC发射台批量点火",
-   "desc": "多个发射台概念币在几小时内密集上线，同一赛道被批量点燃，资金抱团押注基础设施叙事。",
+   "name": "韩文老虎盘再燃",
+   "desc": "치즈호랑이 在 Solana 与 BSC 同步出现，7.3M 量集中在 Solana，韩文社区抱团接力，BSC 端只是跟风。",
    "tokens": [
     {
-     "symbol": "Skill Pad",
-     "chain": "bsc",
-     "ca": "0x5c2e50bc3775468c5c740969ae469f3bc9df7777",
-     "icon": "https://sgrs.debot.ai/image/55b2fd8468cdf1e7f202620691affdd8.webp",
-     "mcap": 51505.69522567883
+     "symbol": "Cheese",
+     "chain": "sol",
+     "ca": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+     "icon": "https://sgrs.debot.ai/logo/00103d2c7e98857f3224f38bb400eaab.webp",
+     "mcap": 302968.42344093596
     },
     {
-     "symbol": "QRL",
+     "symbol": "치즈호랑이",
      "chain": "bsc",
-     "ca": "0x4ff46e8b9e221774b111ba87afbb12bca5b97777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreifc4rvv75hmfnjfroiua4ujzr6hz5nnx2ikpaann7rj7ggcnbq43u.webp",
-     "mcap": 104364.02080000001
-    },
-    {
-     "symbol": "RYNDER",
-     "chain": "bsc",
-     "ca": "0xb5e933721170fd8741a43e56e1be747e27877777",
-     "icon": "https://sgrs.debot.ai/image/192ba483d810f8dd02158fccb687d93a.png",
-     "mcap": 16143.73717
+     "ca": "0x0ea3a93fadc9ca4986e5c9969587dd7a28ee7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibtvnfjpv5xtdyeowftbpzszs5hx3vg4qkijroqavkxcvec7b6fpu.webp",
+     "mcap": 8830.488431
     }
    ]
   },
   {
-   "name": "以太坊老盘慢热接力",
-   "desc": "上线数小时甚至两天的ETH盘仍在持续吸量，资金不追新而是做接力，成交量稳居前列。",
+   "name": "以太坊老盘慢热回流",
+   "desc": "TAC、WORK 上线千分钟仍在放量，资金从 Solana 新盘撤出后回头捡低吸，节奏慢但承接稳。",
    "tokens": [
-    {
-     "symbol": "MEH",
-     "chain": "bsc",
-     "ca": "0x244c8f3638815f31dba7f5a2e34a00ccffed81b8",
-     "icon": "https://assets.geckoterminal.com/egqm8uqrkn7qv2rxcnvwxe4ylwy9",
-     "mcap": 4609768.2535366
-    },
     {
      "symbol": "TAC",
      "chain": "bsc",
      "ca": "0xc64f76d5048dd12ac0cb54228b5041e77c8d2586",
-     "icon": "https://assets.geckoterminal.com/yswbvc61p56nt738cvi828ori3y8",
-     "mcap": 8263002.70158501
+     "icon": "",
+     "mcap": 1305709.94165879
     },
     {
-     "symbol": "ETHER",
+     "symbol": "WORK",
      "chain": "bsc",
-     "ca": "0x28cb370e56027eeeab4ce81dae411d18fb5b79f2",
-     "icon": "https://assets.geckoterminal.com/c3pjf8daru3gelgjr25is2znruoh",
-     "mcap": 2084497.01267279
+     "ca": "0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
+     "icon": "",
+     "mcap": 5732255.94
     }
    ]
   },
   {
-   "name": "动物系中文盘围猎",
-   "desc": "蜜蜂狗、量子羊等中文命名动物币扎堆BSC，社区羊群效应明显，短时成交量靠情绪推高。",
+   "name": "Robinhood 名人账户围猎",
+   "desc": "DOOGLE、DAUGHTER 借名人叙事短时冲量，18 分钟开盘即被扫，散户追高、庄家分批出货。",
    "tokens": [
     {
-     "symbol": "大头",
-     "chain": "bsc",
-     "ca": "0x044843d5524586d2a848a6b7d68ee591fccc7777",
-     "icon": "https://sgrs.debot.ai/image/5791f9d32249ae9eb1a6dba404bca0c5.webp",
-     "mcap": 8418.351417
+     "symbol": "DOOGLE",
+     "chain": "rb",
+     "ca": "0x4bde63678fd959de7ed1b072166306c6c5431e18",
+     "icon": "https://sgrs.debot.ai/logo/4b36098f2337c35d07a4e953b5f82768.webp",
+     "mcap": 134392.48669999998
     },
     {
-     "symbol": "量子羊",
-     "chain": "bsc",
-     "ca": "0x15f178819349de92b49f2a8f6f51a17d2d657777",
-     "icon": "https://sgrs.debot.ai/image/016044fc67a2591a0754dd7a1902b91c.webp",
-     "mcap": 15436.733630689416
-    },
-    {
-     "symbol": "祥绵绵",
-     "chain": "bsc",
-     "ca": "0x3B2bc58F5172d8fbe164b9B90b8652c3Af157777",
-     "icon": "https://cdn.dexscreener.com/cms/images/4JCfayD-CB_q3VPh?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 2664
+     "symbol": "DAUGHTER",
+     "chain": "rb",
+     "ca": "0x3cecdcf3a2e2347ebca1e5cdbecc77e7a03a1e18",
+     "icon": "https://sgrs.debot.ai/logo/bafkreie3mo7yrwfkzfbylf357i2gi4tu5oh6hfvqvwbkxm2e6pjinapudy.webp",
+     "mcap": 144486.3708
     }
    ]
   },
   {
-   "name": "AI与名人账户蹭热点",
-   "desc": "AI代理、名人名字衍生币扎堆上线，靠话题标签吸引眼球，资金快进快出博取情绪溢价。",
+   "name": "AI 代理概念批量点火",
+   "desc": "humanoid、NISEAI、AGI 同题材密集上线，AI 代理叙事被反复翻炒，资金在同类间快速换仓。",
    "tokens": [
     {
-     "symbol": "BANT",
+     "symbol": "humanoid",
      "chain": "sol",
-     "ca": "8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/iCNu2m-ZutqOAflQ?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1237
+     "ca": "eap3gDJY1yLMGDYuyWf3cAtgCGYr36UbwrYDc46pump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifjcflo3prwokhwdkwqxtvgdzmdkfirp3iynyjubt2erj42tfjwmq.png",
+     "mcap": 5853.475445999686
     },
     {
-     "symbol": "FuckDario",
+     "symbol": "NISEAI",
      "chain": "sol",
-     "ca": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
-     "icon": "https://cdn.dexscreener.com/cms/images/XPB1k4InK5tpX0kU?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 30920
+     "ca": "EwkPf4TK4WYKsbnUE16jarJefQ9o2WY7ord4pnwbpump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreid2pkgz7stic77q24cc4yu3z5w2qdrbonfrsozkxkaio4dedg2h3q.png",
+     "mcap": 70502.89865933056
     },
     {
-     "symbol": "Dariowa",
-     "chain": "bsc",
-     "ca": "0x584977087a9b3c19796b268871b4cc41b76d7777",
-     "icon": "https://sgrs.debot.ai/image/426c167fa478d09f54815f4f98d350ad.webp",
-     "mcap": 16015.990249999999
+     "symbol": "AGI",
+     "chain": "rb",
+     "ca": "0xb273604af236a979ae5d2b9899ae5ef6a81a1e18",
+     "icon": "https://sgrs.debot.ai/logo/b5e8eed1a375048af98fbbb613e14104.webp",
+     "mcap": 380800.48605998704
     }
    ]
   },
   {
-   "name": "游戏与IP题材早鸟埋伏",
-   "desc": "链游、GTA6框架等题材币在Solana低调上线，成交量不大但早鸟资金提前埋伏等待叙事发酵。",
+   "name": "BSC 月亮猫羊群效应",
+   "desc": "MOONCAT 与月亮猫同题材双开，中文盘跟风涌入，1 小时量近 3M，典型羊群式追涨。",
    "tokens": [
     {
-     "symbol": "DOR",
-     "chain": "sol",
-     "ca": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump",
-     "icon": "https://sgrs.debot.ai/logo/042c2eb366745a5ab57d776a6057fdee.webp",
-     "mcap": 1669.8315083770226
+     "symbol": "MOONCAT",
+     "chain": "bsc",
+     "ca": "0x80c5c3e6d1fe5a5f0a130db5749eb88fb6497777",
+     "icon": "https://sgrs.debot.ai/image/66305ab5ef415e509ecdcae400fe290e.webp",
+     "mcap": 13899.39524
     },
     {
-     "symbol": "FASTERMP",
-     "chain": "sol",
-     "ca": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/BNKNhILlJhQkbnKM?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 43866
-    },
-    {
-     "symbol": "INSTAR",
-     "chain": "sol",
-     "ca": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-     "icon": "https://sgrs.debot.ai/logo/f25e640d437144ad33b65f4579f00ad5.webp",
-     "mcap": 778227.1306762618
+     "symbol": "月亮猫",
+     "chain": "bsc",
+     "ca": "0x350ea5268f25777070bf73b854a4a09dbc377777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeiarcc7gkqndix3ewmkdsxtkumbnb6yvg7mshestg6l2obeqma3hdi.webp",
+     "mcap": 2568.682545
     }
    ]
   }
