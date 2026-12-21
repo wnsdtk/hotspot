@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T22:02:27.315998+08:00",
+ "generated_at": "2026-12-21T23:02:43.429471+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -138,7 +138,7 @@
      "ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
      "hits": 5,
      "icon": "https://cdn.dexscreener.com/cms/images/oXBxUHIB-lwGIYOm?width=800&height=800&quality=95&format=auto",
-     "mcap": 146485
+     "mcap": 117821
     },
     {
      "symbol": "$MIRIN",
@@ -146,23 +146,29 @@
      "ca": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
      "hits": 3,
      "icon": "https://cdn.dexscreener.com/cms/images/oymxOMbrxh6XD1tP?width=800&height=800&quality=95&format=auto",
-     "mcap": 115893
+     "mcap": 81565
     },
     {
      "symbol": "$Timothée",
      "chain": "sol",
      "ca": "8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump",
      "hits": 2,
-     "mcap": 16869
+     "mcap": 14237
     }
    ]
   }
  },
  "tags": [
   {
-   "text": "#$MTRA 同名代币",
-   "coin_symbol": "$MTRA",
-   "coin_ca": "4gjZ5MwKFpTTWDitt77n7sxtHdjzNTnZCDzaTNMUecf2",
+   "text": "#$ADA 同名代币",
+   "coin_symbol": "$ADA",
+   "coin_ca": "3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#$Declaude 同名代币",
+   "coin_symbol": "$Declaude",
+   "coin_ca": "9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5",
    "coin_chain": "sol"
   },
   {
@@ -173,18 +179,24 @@
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$词元",
-   "coin_ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
-   "coin_chain": "bsc"
+   "coin_symbol": "$ADA",
+   "coin_ca": "3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump",
+   "coin_chain": "sol"
   }
  ],
  "history": {
   "2026-12-21": {
    "tags": [
     {
-     "text": "#$MTRA 同名代币",
-     "coin_symbol": "$MTRA",
-     "coin_ca": "4gjZ5MwKFpTTWDitt77n7sxtHdjzNTnZCDzaTNMUecf2",
+     "text": "#$ADA 同名代币",
+     "coin_symbol": "$ADA",
+     "coin_ca": "3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#$Declaude 同名代币",
+     "coin_symbol": "$Declaude",
+     "coin_ca": "9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5",
      "coin_chain": "sol"
     },
     {
@@ -195,9 +207,9 @@
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$词元",
-     "coin_ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
-     "coin_chain": "bsc"
+     "coin_symbol": "$ADA",
+     "coin_ca": "3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump",
+     "coin_chain": "sol"
     }
    ],
    "morning": [
