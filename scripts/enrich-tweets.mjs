@@ -146,8 +146,18 @@ if (!store || typeof store !== 'object' || Array.isArray(store)) {
   console.error('tweet-store.json missing or invalid; skip');
   process.exit(0);
 }
+const cleaned = new Set();
 for (const [key, t] of Object.entries(store)) {
   if (t && typeof t === 'object' && !t.id) t.id = key;
+  // fetch_loop 会给 media 为空的旧条目回填 Telegram 预览图；已经补全过
+  // 引用/回复媒体的条目，把这些会过期/重复的预览图去掉。
+  if (t && Array.isArray(t.media) && Array.isArray(t.parent_media) && t.parent_media.length) {
+    const media = t.media.filter((m) => m && !/telesco\.pe/i.test(String(m.url || '')));
+    if (media.length !== t.media.length) {
+      t.media = media;
+      cleaned.add(t.id || key);
+    }
+  }
 }
 
 const candidates = Object.values(store)
@@ -189,7 +199,9 @@ console.log('attempted:', attempted, '| updated:', updated, '| remaining:', Math
 
 // 把本轮及历史补全字段写回 data/*.json
 const touched = new Set();
-for (const t of Object.values(store)) if (t && t.id && t._fxDone) touched.add(t.id);
+for (const t of Object.values(store)) {
+  if (t && t.id && (t._fxDone || cleaned.has(t.id))) touched.add(t.id);
+}
 
 for (const path of FILES) {
   if (!existsSync(path)) continue;
