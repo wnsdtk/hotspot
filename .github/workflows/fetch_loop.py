@@ -321,10 +321,13 @@ def parse_post(msg, default_person):
         parent_text = body(i_orig + 1, i_time if i_time > i_orig else len(lines))
 
     parent_author, parent_handle = "", ""
-    joined = "\n".join(lines[:9])
-    mrel = re.search(r"(?:\u56de\u590d\u4e86|\u5f15\u7528\u4e86|\u8f6c\u63a8\u4e86)[^@\n]{0,60}@([A-Za-z0-9_]+)", joined)
+    # 注意：t.get_text("\n") 会把行内 <b>/<i>/<a> 拆成多行，
+    # 例如 "引用了" 和 "Binance @binance" 会分到相邻两行，
+    # 原来按行用 [^@\n] 匹配会失败。这里先把头部拼成一行再匹配。
+    head = re.sub(r"\s+", " ", " ".join(lines[:14]))
+    mrel = re.search(r"(?:\u56de\u590d\u4e86|\u5f15\u7528\u4e86|\u8f6c\u63a8\u4e86)\s*(.{0,60}?)\s*@([A-Za-z0-9_]+)", head)
     if mrel:
-        parent_author, parent_handle = "", mrel.group(1)
+        parent_author, parent_handle = mrel.group(1).strip(), mrel.group(2)
 
     zh_parts, en_parts = [], []
     in_en = False
