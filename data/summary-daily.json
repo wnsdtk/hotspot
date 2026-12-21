@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T15:04:36.232963+08:00",
+ "generated_at": "2026-12-21T22:02:27.315998+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -103,36 +103,101 @@
      "mcap": 203288
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 6
+    },
+    {
+     "text": "#$updog 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$MIRIN 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$FROGBOY",
+     "chain": "sol",
+     "ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/oXBxUHIB-lwGIYOm?width=800&height=800&quality=95&format=auto",
+     "mcap": 146485
+    },
+    {
+     "symbol": "$MIRIN",
+     "chain": "sol",
+     "ca": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/oymxOMbrxh6XD1tP?width=800&height=800&quality=95&format=auto",
+     "mcap": 115893
+    },
+    {
+     "symbol": "$Timothée",
+     "chain": "sol",
+     "ca": "8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump",
+     "hits": 2,
+     "mcap": 16869
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#BSC链新币最密集",
-   "coin_symbol": "$小矮人",
-   "coin_ca": "0xb0b63d81dddfe8b2bcb91e069519dab8271e7777",
-   "coin_chain": "bsc"
+   "text": "#$MTRA 同名代币",
+   "coin_symbol": "$MTRA",
+   "coin_ca": "4gjZ5MwKFpTTWDitt77n7sxtHdjzNTnZCDzaTNMUecf2",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#动物Meme持续发酵",
+   "coin_symbol": "$FROGBOY",
+   "coin_ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "coin_chain": "sol"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$Grem",
-   "coin_ca": "6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump",
-   "coin_chain": "sol"
+   "coin_symbol": "$词元",
+   "coin_ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
+   "coin_chain": "bsc"
   }
  ],
  "history": {
   "2026-12-21": {
    "tags": [
     {
-     "text": "#BSC链新币最密集",
-     "coin_symbol": "$小矮人",
-     "coin_ca": "0xb0b63d81dddfe8b2bcb91e069519dab8271e7777",
-     "coin_chain": "bsc"
+     "text": "#$MTRA 同名代币",
+     "coin_symbol": "$MTRA",
+     "coin_ca": "4gjZ5MwKFpTTWDitt77n7sxtHdjzNTnZCDzaTNMUecf2",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "coin_symbol": "$FROGBOY",
+     "coin_ca": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+     "coin_chain": "sol"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$Grem",
-     "coin_ca": "6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump",
-     "coin_chain": "sol"
+     "coin_symbol": "$词元",
+     "coin_ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
+     "coin_chain": "bsc"
     }
    ],
    "morning": [
@@ -161,7 +226,32 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 6
+    },
+    {
+     "text": "#$updog 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$MIRIN 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
