@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T10:03:04.423998+08:00",
+ "generated_at": "2026-12-22T15:05:06.835648+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -55,31 +55,73 @@
      "mcap": 15245
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 3
+    },
+    {
+     "text": "#$RUBY 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$総 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$屎币",
+     "chain": "bsc",
+     "ca": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/dNXfbKtEy0AY5KQX?width=800&height=800&quality=95&format=auto",
+     "mcap": 93562
+    },
+    {
+     "symbol": "$iiinu",
+     "chain": "sol",
+     "ca": "DmSwihRFWVyy6g8NJVzsXwsgxeBJuJ2WJC24NmFNpump",
+     "hits": 2,
+     "mcap": 3858
+    },
+    {
+     "symbol": "$RUBY",
+     "chain": "bsc",
+     "ca": "0x5f684a8f904ce1b3524275f6d588e20585eb7777",
+     "hits": 1,
+     "mcap": 6278
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$RUBY 同名代币",
-   "coin_symbol": "$RUBY",
-   "coin_ca": "0x5f684a8f904ce1b3524275f6d588e20585eb7777",
-   "coin_chain": "bsc"
-  },
-  {
-   "text": "#$総 同名代币",
-   "coin_symbol": "$総",
-   "coin_ca": "0x86bff3afa86695072a7166ba3d38f54d4df57777",
-   "coin_chain": "bsc"
-  },
-  {
    "text": "#动物Meme持续发酵",
-   "coin_symbol": "$屎币",
-   "coin_ca": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
+   "coin_symbol": "$FIESTA",
+   "coin_ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$FLOOR",
+   "coin_ca": "0x86e9fc9b0dc8cfa3750c8d1ae8ba179f75876666",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$Pilly",
-   "coin_ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "coin_symbol": "$RYOSHI",
+   "coin_ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
    "coin_chain": "sol"
   }
  ],
@@ -87,27 +129,21 @@
   "2026-12-22": {
    "tags": [
     {
-     "text": "#$RUBY 同名代币",
-     "coin_symbol": "$RUBY",
-     "coin_ca": "0x5f684a8f904ce1b3524275f6d588e20585eb7777",
-     "coin_chain": "bsc"
-    },
-    {
-     "text": "#$総 同名代币",
-     "coin_symbol": "$総",
-     "coin_ca": "0x86bff3afa86695072a7166ba3d38f54d4df57777",
-     "coin_chain": "bsc"
-    },
-    {
      "text": "#动物Meme持续发酵",
-     "coin_symbol": "$屎币",
-     "coin_ca": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
+     "coin_symbol": "$FIESTA",
+     "coin_ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$FLOOR",
+     "coin_ca": "0x86e9fc9b0dc8cfa3750c8d1ae8ba179f75876666",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$Pilly",
-     "coin_ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+     "coin_symbol": "$RYOSHI",
+     "coin_ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
      "coin_chain": "sol"
     }
    ],
