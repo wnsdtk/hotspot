@@ -1,152 +1,166 @@
 {
- "updated_at": "2026-12-21T22:01:39.971+08:00",
+ "updated_at": "2026-12-22T10:07:50.352+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "BSC 词元双胞胎抢跑",
-   "desc": "智与词元同题材前后脚上线，资金在两只票之间来回切换抢跑，量能迅速堆到千万级。",
+   "name": "Solana 新盘两小时冲量",
+   "desc": "Pilly 上线两小时即冲到全榜第一，Tumi、fun 紧随其后，资金在 Solana 新盘间快速点火接力，FOMO 情绪拉满。",
    "tokens": [
     {
-     "symbol": "智",
-     "chain": "bsc",
-     "ca": "0xae942effa58abccd226925ef80cc60fdd6d67777",
-     "icon": "https://sgrs.debot.ai/image/61b911806ac7a980a8a172ad8f41179d.webp",
-     "mcap": 18183.59975
+     "symbol": "Pilly",
+     "chain": "sol",
+     "ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+     "icon": "https://sgrs.debot.ai/logo/359bb90d6ef733cfb14d33f4f30ef4c5.webp",
+     "mcap": 763005.9209839237
     },
     {
-     "symbol": "词元",
-     "chain": "bsc",
-     "ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
-     "icon": "https://sgrs.debot.ai/image/378d8fd784f828c1473f15a9ea76537a.webp",
-     "mcap": 52492.62757
+     "symbol": "Tumi",
+     "chain": "sol",
+     "ca": "4CGowEQSdYbbi3yZTLzWzPF9uTrr5LquG3mmhwsnPMZf",
+     "icon": "https://sgrs.debot.ai/logo/ff269f04dd51b7b51c0071d125a2afe9.webp",
+     "mcap": 2111.497870476596
+    },
+    {
+     "symbol": "fun",
+     "chain": "sol",
+     "ca": "E5akQaeWm197CUMohPpnN2P3TkU7Sc7WKd6qVeuVpump",
+     "icon": "https://sgrs.debot.ai/logo/QmYWEnwdsZwpxqawPfU5dqQi6P69745dFbM5UyuncLn3zQ.webp",
+     "mcap": 32275.292305048413
     }
    ]
   },
   {
-   "name": "Solana 老叙事复活狂欢",
-   "desc": "SOLC 借 Solana Classic 之名点燃怀旧情绪，早鸟资金涌入，带动同类老梗币跟涨。",
+   "name": "经典复刻叙事回潮",
+   "desc": "SOLC、BNBC、CAKEC 等以「经典」命名的复刻盘集中上线，赌的是老名字的怀旧溢价，资金小批量试探性抢跑。",
    "tokens": [
     {
      "symbol": "SOLC",
      "chain": "sol",
      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
      "icon": "https://sgrs.debot.ai/logo/7b38f5aa7c3541efff5c39fa1b9cc6dc.webp",
-     "mcap": 916157.1946679925
+     "mcap": 1907009.2931591175
+    },
+    {
+     "symbol": "BNBC",
+     "chain": "bsc",
+     "ca": "0xF03E60EDcC6cE2776963B54F0BC118cAc4fb7777",
+     "icon": "https://cdn.dexscreener.com/cms/images/4IsfUqCi_PuFnvXk?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 54754
+    },
+    {
+     "symbol": "CAKEC",
+     "chain": "bsc",
+     "ca": "0x5527A7B4dA22DF7878912970e9745604C643056E",
+     "icon": "",
+     "mcap": 0
+    }
+   ]
+  },
+  {
+   "name": "长名梗币的荒诞狂欢",
+   "desc": "HarryPotterObamaSonic10Inu 这类超长名梗币 18 分钟吸走 440 万，靠离谱名字制造话题，短线资金围猎情绪盘。",
+   "tokens": [
+    {
+     "symbol": "BITCOIN",
+     "chain": "sol",
+     "ca": "GuXZxB1jZmvPfa7gk6LPBuPQcyViW4yz8gZ2CFuTETCH",
+     "icon": "https://sgrs.debot.ai/logo/bafkreihjc74f2whjsgqr44t3kcoiht7hbf2sol6lng57w67uwbmbdvc7k4.webp",
+     "mcap": 10346.959017089159
     },
     {
      "symbol": "MISANTHROPIC",
      "chain": "sol",
      "ca": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
      "icon": "Jc11UKlnO3BW_2of",
-     "mcap": 383327
+     "mcap": 1803
     },
     {
      "symbol": "BANTHROPIC",
      "chain": "sol",
      "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
      "icon": "4z4XC11jNioPoKn1",
-     "mcap": 2161813
+     "mcap": 1595615
     }
    ]
   },
   {
-   "name": "Robinhood 新链批量点火",
-   "desc": "SKYDIVE、SKYE、CRITTERZ 等分钟级上线即被围猎，资金在极短窗口内快进快出。",
+   "name": "芝士家族跨链抱团",
+   "desc": "Cheese、Chad Cheese、치즈호랑이 在 Solana 与以太坊同时开炒，同一题材多链铺开，资金抱团做板块轮动。",
    "tokens": [
     {
-     "symbol": "SKYDIVE",
-     "chain": "rb",
-     "ca": "0x450001c7bf1b40b306a42d807f2a496643ce1e18",
-     "icon": "https://sgrs.debot.ai/logo/8da2407ee5b299e26ba5ab9c6754d350.webp",
-     "mcap": 22850.30359
+     "symbol": "Cheese",
+     "chain": "bsc",
+     "ca": "0x7ce818db6be19f45972aa116ad2f3d098855106d",
+     "icon": "https://assets.geckoterminal.com/5r4id07gzm1d6fv0fpdyuxz3m5pe",
+     "mcap": 14177733.3919381
     },
     {
-     "symbol": "SKYE",
-     "chain": "rb",
-     "ca": "0xeabadf5dacecdade257428d057a6065771ba1e18",
-     "icon": "https://sgrs.debot.ai/logo/25dce856b94b05330bb52b1558ae0ccc.png",
-     "mcap": 61006.28844
-    },
-    {
-     "symbol": "CRITTERZ",
-     "chain": "rb",
-     "ca": "0x55226ff0d48a6d635755da5c265ad93058121e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreicave62c47u7mpwu5jed66suuxzjpwasbdv2bokjdsfeh62ebnxqq.png",
-     "mcap": 40257.01051
-    }
-   ]
-  },
-  {
-   "name": "MTRA 跨链同名接力",
-   "desc": "Tragedy 与 MacroTragedy 在 Solana 和 Robinhood 同步发酵，同名叙事被资金接力炒作。",
-   "tokens": [
-    {
-     "symbol": "MTRA",
+     "symbol": "CC",
      "chain": "sol",
-     "ca": "3nygvmSVa9VgPMSGezets7RseN4CJT6QfnqvHXizpump",
-     "icon": "https://sgrs.debot.ai/logo/8dda4739ba7c0b463f83a09e16593da0.webp",
-     "mcap": 5269.669228729235
-    },
-    {
-     "symbol": "MTRA",
-     "chain": "sol",
-     "ca": "3nygvmSVa9VgPMSGezets7RseN4CJT6QfnqvHXizpump",
-     "icon": "https://sgrs.debot.ai/logo/8dda4739ba7c0b463f83a09e16593da0.webp",
-     "mcap": 5269.669228729235
-    }
-   ]
-  },
-  {
-   "name": "动物系中文盘抱团",
-   "desc": "鳄小将、羊币、MEOW 等动物题材在 BSC 集中出现，中文社区资金抱团推高短时量能。",
-   "tokens": [
-    {
-     "symbol": "鳄小将",
-     "chain": "bsc",
-     "ca": "0x73f9e7508087e29a158c83072a3da9e640c37777",
-     "icon": "https://sgrs.debot.ai/logo/649a6aa63ad87d641f444ee015511842.webp",
-     "mcap": 9703.113251
-    },
-    {
-     "symbol": "羊币",
-     "chain": "bsc",
-     "ca": "0x345BdC03De5F4Deb953ab85A1851eDBD9c207777",
-     "icon": "https://cdn.dexscreener.com/cms/images/oTh2Ifwqa-q4gpgV?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 2233
-    },
-    {
-     "symbol": "MEOW",
-     "chain": "bsc",
-     "ca": "0x9045fed8f2e2b557a1a701731c7fbbd07da37777",
-     "icon": "https://sgrs.debot.ai/logo/604f523ec3dd336d297b1701edb1c987.webp",
-     "mcap": 3750.645617
-    }
-   ]
-  },
-  {
-   "name": "以太坊老梗币慢热回流",
-   "desc": "WORK、ULTIMATE、Cheese 等以太坊老梗币成交温和放大，资金从新链回流做补涨。",
-   "tokens": [
-    {
-     "symbol": "WORK",
-     "chain": "bsc",
-     "ca": "0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-     "icon": "https://assets.geckoterminal.com/7ivz5mnggmyf7ligibmmv76k927e",
-     "mcap": 4988392.745
-    },
-    {
-     "symbol": "ULTIMATE",
-     "chain": "bsc",
-     "ca": "0xcc4e173760b7444a0ed069d25a66ac91e9ccec60",
-     "icon": "https://assets.geckoterminal.com/9ecnjpm069nwc1fbba37myvafp4b",
-     "mcap": 4781379.546
+     "ca": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+     "icon": "0VHS6ZVoMBLkgU7R",
+     "mcap": 422856
     },
     {
      "symbol": "Cheese",
-     "chain": "sol",
-     "ca": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-     "icon": "https://sgrs.debot.ai/logo/00103d2c7e98857f3224f38bb400eaab.webp",
-     "mcap": 665042.1124656489
+     "chain": "bsc",
+     "ca": "0x7ce818db6be19f45972aa116ad2f3d098855106d",
+     "icon": "https://assets.geckoterminal.com/5r4id07gzm1d6fv0fpdyuxz3m5pe",
+     "mcap": 14177733.3919381
+    }
+   ]
+  },
+  {
+   "name": "BSC 中文盘羊群起航",
+   "desc": "羊帆起航、词元、屎币等中文命名盘在 BSC 密集上线，44 分钟即成交 80 万，中文社区羊群效应明显。",
+   "tokens": [
+    {
+     "symbol": "羊帆起航",
+     "chain": "bsc",
+     "ca": "0x93e287a9fd52542724e677ff63e3faa68b587777",
+     "icon": "https://sgrs.debot.ai/image/0928a300ba3279e85f8bc2afc72de675.webp",
+     "mcap": 13193.367900000001
+    },
+    {
+     "symbol": "词元",
+     "chain": "bsc",
+     "ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
+     "icon": "https://sgrs.debot.ai/image/378d8fd784f828c1473f15a9ea76537a.webp",
+     "mcap": 55946.794389999995
+    },
+    {
+     "symbol": "屎币",
+     "chain": "bsc",
+     "ca": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
+     "icon": "https://sgrs.debot.ai/logo/8ca415121bc12a222f87a29b57173eb5.webp",
+     "mcap": 87878.67619959355
+    }
+   ]
+  },
+  {
+   "name": "Robinhood 新场子的早期试探",
+   "desc": "SHAREHOLDER、RUBY、DOOGLE 在 Robinhood 链上小规模成交，量级不大但上新密集，属于新场子的早鸟试水。",
+   "tokens": [
+    {
+     "symbol": "SHAREHOLDER",
+     "chain": "rb",
+     "ca": "0x810616152f4b44cde594a710f9a7df32f1531e18",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibor4ea4q7iza2o5zlliayh2t2wn72eusfn35kh5dyr544ecuppi4.webp",
+     "mcap": 58924.50348
+    },
+    {
+     "symbol": "RUBY",
+     "chain": "bsc",
+     "ca": "0x5f684a8f904ce1b3524275f6d588e20585eb7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreieisluglj3evl75hmbynp4p4fmz6kolt2mxxpsytij76hlj5ukcpi.webp",
+     "mcap": 6347.540067000001
+    },
+    {
+     "symbol": "DOOGLE",
+     "chain": "rb",
+     "ca": "0x4bde63678fd959de7ed1b072166306c6c5431e18",
+     "icon": "https://sgrs.debot.ai/logo/4b36098f2337c35d07a4e953b5f82768.webp",
+     "mcap": 118828.38900883861
     }
    ]
   }
