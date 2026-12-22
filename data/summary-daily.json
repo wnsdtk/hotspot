@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T15:05:06.835648+08:00",
+ "generated_at": "2026-12-22T22:02:08.567647+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -103,25 +103,71 @@
      "mcap": 6278
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 3
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$FIESTA",
+     "chain": "sol",
+     "ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/G0iKY9fa6upFzp_e?width=800&height=800&quality=95&format=auto",
+     "mcap": 23034
+    },
+    {
+     "symbol": "$RYOSHI",
+     "chain": "sol",
+     "ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+     "hits": 2,
+     "mcap": 212308
+    },
+    {
+     "symbol": "$同行者",
+     "chain": "bsc",
+     "ca": "0xd0b1923241c08986614ac647e8ff76737dbe7777",
+     "hits": 2,
+     "mcap": 4938
+    }
+   ]
   }
  },
  "tags": [
   {
+   "text": "#$1SHARE 同名代币",
+   "coin_symbol": "$1SHARE",
+   "coin_ca": "0x3caeac757f6382fb461603ac7b38e539a8377777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#动物Meme持续发酵",
-   "coin_symbol": "$FIESTA",
-   "coin_ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
-   "coin_chain": "sol"
+   "coin_symbol": "$OI",
+   "coin_ca": "0xf102371c200b7aa34d823275ff38afc90c407777",
+   "coin_chain": "bsc"
   },
   {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$FLOOR",
-   "coin_ca": "0x86e9fc9b0dc8cfa3750c8d1ae8ba179f75876666",
+   "coin_symbol": "$1SHARE",
+   "coin_ca": "0x3caeac757f6382fb461603ac7b38e539a8377777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$RYOSHI",
-   "coin_ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+   "coin_symbol": "$Grinch",
+   "coin_ca": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
    "coin_chain": "sol"
   }
  ],
@@ -129,21 +175,27 @@
   "2026-12-22": {
    "tags": [
     {
+     "text": "#$1SHARE 同名代币",
+     "coin_symbol": "$1SHARE",
+     "coin_ca": "0x3caeac757f6382fb461603ac7b38e539a8377777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#动物Meme持续发酵",
-     "coin_symbol": "$FIESTA",
-     "coin_ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
-     "coin_chain": "sol"
+     "coin_symbol": "$OI",
+     "coin_ca": "0xf102371c200b7aa34d823275ff38afc90c407777",
+     "coin_chain": "bsc"
     },
     {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$FLOOR",
-     "coin_ca": "0x86e9fc9b0dc8cfa3750c8d1ae8ba179f75876666",
+     "coin_symbol": "$1SHARE",
+     "coin_ca": "0x3caeac757f6382fb461603ac7b38e539a8377777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$RYOSHI",
-     "coin_ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+     "coin_symbol": "$Grinch",
+     "coin_ca": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
      "coin_chain": "sol"
     }
    ],
@@ -173,7 +225,20 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 3
+    }
+   ]
   }
  }
 }
