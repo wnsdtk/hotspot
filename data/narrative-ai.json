@@ -1,166 +1,159 @@
 {
- "updated_at": "2026-12-22T10:07:50.352+08:00",
+ "updated_at": "2026-12-22T15:04:31.898+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 新盘两小时冲量",
-   "desc": "Pilly 上线两小时即冲到全榜第一，Tumi、fun 紧随其后，资金在 Solana 新盘间快速点火接力，FOMO 情绪拉满。",
-   "tokens": [
-    {
-     "symbol": "Pilly",
-     "chain": "sol",
-     "ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-     "icon": "https://sgrs.debot.ai/logo/359bb90d6ef733cfb14d33f4f30ef4c5.webp",
-     "mcap": 763005.9209839237
-    },
-    {
-     "symbol": "Tumi",
-     "chain": "sol",
-     "ca": "4CGowEQSdYbbi3yZTLzWzPF9uTrr5LquG3mmhwsnPMZf",
-     "icon": "https://sgrs.debot.ai/logo/ff269f04dd51b7b51c0071d125a2afe9.webp",
-     "mcap": 2111.497870476596
-    },
-    {
-     "symbol": "fun",
-     "chain": "sol",
-     "ca": "E5akQaeWm197CUMohPpnN2P3TkU7Sc7WKd6qVeuVpump",
-     "icon": "https://sgrs.debot.ai/logo/QmYWEnwdsZwpxqawPfU5dqQi6P69745dFbM5UyuncLn3zQ.webp",
-     "mcap": 32275.292305048413
-    }
-   ]
-  },
-  {
-   "name": "经典复刻叙事回潮",
-   "desc": "SOLC、BNBC、CAKEC 等以「经典」命名的复刻盘集中上线，赌的是老名字的怀旧溢价，资金小批量试探性抢跑。",
+   "name": "Solana老币怀旧潮",
+   "desc": "Solana Classic、Meteora Classic、SolTorrent等名字带“经典”的币集中上线，资金在追一个“老Solana”的集体记忆，成交额与上线时间高度集中。",
    "tokens": [
     {
      "symbol": "SOLC",
      "chain": "sol",
      "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
      "icon": "https://sgrs.debot.ai/logo/7b38f5aa7c3541efff5c39fa1b9cc6dc.webp",
-     "mcap": 1907009.2931591175
+     "mcap": 1236130.7907752239
     },
     {
-     "symbol": "BNBC",
-     "chain": "bsc",
-     "ca": "0xF03E60EDcC6cE2776963B54F0BC118cAc4fb7777",
-     "icon": "https://cdn.dexscreener.com/cms/images/4IsfUqCi_PuFnvXk?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 54754
+     "symbol": "METC",
+     "chain": "sol",
+     "ca": "NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump",
+     "icon": "https://sgrs.debot.ai/logo/819620f42d3e1eafa5b78b061e4dac2b.webp",
+     "mcap": 1322.4398588147938
     },
     {
-     "symbol": "CAKEC",
-     "chain": "bsc",
-     "ca": "0x5527A7B4dA22DF7878912970e9745604C643056E",
-     "icon": "",
-     "mcap": 0
+     "symbol": "SOLT",
+     "chain": "sol",
+     "ca": "CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/l3kMlntp0MLLAHQI?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 18497
     }
    ]
   },
   {
-   "name": "长名梗币的荒诞狂欢",
-   "desc": "HarryPotterObamaSonic10Inu 这类超长名梗币 18 分钟吸走 440 万，靠离谱名字制造话题，短线资金围猎情绪盘。",
+   "name": "AI代理叙事再度点火",
+   "desc": "Banthropic、OpenAI Voyager、GPT-Ada等AI题材币在Solana与BSC同步冒头，资金抢的是“AI代理”概念的新鲜感，而非产品落地。",
    "tokens": [
-    {
-     "symbol": "BITCOIN",
-     "chain": "sol",
-     "ca": "GuXZxB1jZmvPfa7gk6LPBuPQcyViW4yz8gZ2CFuTETCH",
-     "icon": "https://sgrs.debot.ai/logo/bafkreihjc74f2whjsgqr44t3kcoiht7hbf2sol6lng57w67uwbmbdvc7k4.webp",
-     "mcap": 10346.959017089159
-    },
-    {
-     "symbol": "MISANTHROPIC",
-     "chain": "sol",
-     "ca": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-     "icon": "Jc11UKlnO3BW_2of",
-     "mcap": 1803
-    },
     {
      "symbol": "BANTHROPIC",
      "chain": "sol",
      "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
      "icon": "4z4XC11jNioPoKn1",
-     "mcap": 1595615
+     "mcap": 1039325
+    },
+    {
+     "symbol": "GPT-Ada",
+     "chain": "bsc",
+     "ca": "0xAB307ec8025E394383483a5849321F031B4B7777",
+     "icon": "https://cdn.dexscreener.com/cms/images/gE6CoO1ukd_r-aEq?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 177113
     }
    ]
   },
   {
-   "name": "芝士家族跨链抱团",
-   "desc": "Cheese、Chad Cheese、치즈호랑이 在 Solana 与以太坊同时开炒，同一题材多链铺开，资金抱团做板块轮动。",
+   "name": "动物系与芝士围猎",
+   "desc": "Fiesta Dog、Pilly、Cheese、Chad Cheese等动物与芝士梗币扎堆，Solana和以太坊同时被点燃，短线资金在低市值里快速轮动。",
    "tokens": [
     {
-     "symbol": "Cheese",
-     "chain": "bsc",
-     "ca": "0x7ce818db6be19f45972aa116ad2f3d098855106d",
-     "icon": "https://assets.geckoterminal.com/5r4id07gzm1d6fv0fpdyuxz3m5pe",
-     "mcap": 14177733.3919381
-    },
-    {
-     "symbol": "CC",
+     "symbol": "FIESTA",
      "chain": "sol",
-     "ca": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-     "icon": "0VHS6ZVoMBLkgU7R",
-     "mcap": 422856
+     "ca": "9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS",
+     "icon": "https://sgrs.debot.ai/logo/3dea11ddd2296c2d3f856ac1c4998e90.webp",
+     "mcap": 96788.33707021727
+    },
+    {
+     "symbol": "Pilly",
+     "chain": "sol",
+     "ca": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+     "icon": "https://sgrs.debot.ai/logo/359bb90d6ef733cfb14d33f4f30ef4c5.webp",
+     "mcap": 1055843.3335316286
     },
     {
      "symbol": "Cheese",
      "chain": "bsc",
      "ca": "0x7ce818db6be19f45972aa116ad2f3d098855106d",
      "icon": "https://assets.geckoterminal.com/5r4id07gzm1d6fv0fpdyuxz3m5pe",
-     "mcap": 14177733.3919381
+     "mcap": 11911660.8608625
     }
    ]
   },
   {
-   "name": "BSC 中文盘羊群起航",
-   "desc": "羊帆起航、词元、屎币等中文命名盘在 BSC 密集上线，44 分钟即成交 80 万，中文社区羊群效应明显。",
+   "name": "BSC中文盘批量点火",
+   "desc": "滚雪球、陈仁、羊帆起航、坐以待币等中文叙事币在BSC密集上线，社区羊群效应明显，资金以小单快进快出为主。",
    "tokens": [
+    {
+     "symbol": "滚雪球",
+     "chain": "bsc",
+     "ca": "0x714593348db0bdf8952820c03a045fc024747777",
+     "icon": "https://sgrs.debot.ai/image/b3f3c1449821527949e3422499978697.webp",
+     "mcap": 24731.616620150275
+    },
+    {
+     "symbol": "ZC",
+     "chain": "bsc",
+     "ca": "0xe426240d3ea633a71d4bc79ef4ccaac701a27777",
+     "icon": "https://sgrs.debot.ai/image/bab3ca4dea3abe17667f7be3fa8eb24b.webp",
+     "mcap": 42914.00204
+    },
     {
      "symbol": "羊帆起航",
      "chain": "bsc",
-     "ca": "0x93e287a9fd52542724e677ff63e3faa68b587777",
-     "icon": "https://sgrs.debot.ai/image/0928a300ba3279e85f8bc2afc72de675.webp",
-     "mcap": 13193.367900000001
-    },
-    {
-     "symbol": "词元",
-     "chain": "bsc",
-     "ca": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
-     "icon": "https://sgrs.debot.ai/image/378d8fd784f828c1473f15a9ea76537a.webp",
-     "mcap": 55946.794389999995
-    },
-    {
-     "symbol": "屎币",
-     "chain": "bsc",
-     "ca": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
-     "icon": "https://sgrs.debot.ai/logo/8ca415121bc12a222f87a29b57173eb5.webp",
-     "mcap": 87878.67619959355
+     "ca": "0x1d210D6A3d56987564C9674be65d0Ba748317777",
+     "icon": "https://cdn.dexscreener.com/cms/images/O1vn1dfFEniqLPDp?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 210123
     }
    ]
   },
   {
-   "name": "Robinhood 新场子的早期试探",
-   "desc": "SHAREHOLDER、RUBY、DOOGLE 在 Robinhood 链上小规模成交，量级不大但上新密集，属于新场子的早鸟试水。",
+   "name": "Robinhood名人账户跟风",
+   "desc": "Trump Account Fund、The Shareholder、Ollie等在Robinhood链上冒头，蹭名人账户与股东叙事，资金追的是事件热度而非基本面。",
    "tokens": [
+    {
+     "symbol": "TA",
+     "chain": "rb",
+     "ca": "0x635dc100a188460eb1f403ccd12563a6914b3d61",
+     "icon": "https://sgrs.debot.ai/logo/a3f77fa59c07cccc75947d897504ddb8.webp",
+     "mcap": 2680.721713
+    },
     {
      "symbol": "SHAREHOLDER",
      "chain": "rb",
-     "ca": "0x810616152f4b44cde594a710f9a7df32f1531e18",
-     "icon": "https://sgrs.debot.ai/logo/bafkreibor4ea4q7iza2o5zlliayh2t2wn72eusfn35kh5dyr544ecuppi4.webp",
-     "mcap": 58924.50348
+     "ca": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+     "icon": "https://sgrs.debot.ai/logo/6c0be3389df17ccd4c1de099d61b56ae.png",
+     "mcap": 319761.5211
     },
     {
-     "symbol": "RUBY",
-     "chain": "bsc",
-     "ca": "0x5f684a8f904ce1b3524275f6d588e20585eb7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreieisluglj3evl75hmbynp4p4fmz6kolt2mxxpsytij76hlj5ukcpi.webp",
-     "mcap": 6347.540067000001
-    },
-    {
-     "symbol": "DOOGLE",
+     "symbol": "OLLIE",
      "chain": "rb",
-     "ca": "0x4bde63678fd959de7ed1b072166306c6c5431e18",
-     "icon": "https://sgrs.debot.ai/logo/4b36098f2337c35d07a4e953b5f82768.webp",
-     "mcap": 118828.38900883861
+     "ca": "0xe224fc068445e8fd0d09db5e80d645d379a1c9a9",
+     "icon": "https://sgrs.debot.ai/logo/6b67958659362523c877e6334be6db31.webp",
+     "mcap": 3453.8065819999997
+    }
+   ]
+  },
+  {
+   "name": "Solana早鸟抢跑新盘",
+   "desc": "RYOSHI、oli、stan等上线不足数小时的Solana新币成交额迅速冲高，早鸟资金在开盘阶段抢跑，接力盘紧随其后。",
+   "tokens": [
+    {
+     "symbol": "RYOSHI",
+     "chain": "sol",
+     "ca": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiad7h7k2dtcrfccmiuewawubtkbonikmyaqx2ksvo7y2fd3nq24p4.webp",
+     "mcap": 59084.48703037589
+    },
+    {
+     "symbol": "oli",
+     "chain": "sol",
+     "ca": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+     "icon": "https://sgrs.debot.ai/logo/cb3506497bcf8d2f5d95b53d1ecc7ae8.webp",
+     "mcap": 72092.84904784105
+    },
+    {
+     "symbol": "stan",
+     "chain": "sol",
+     "ca": "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump",
+     "icon": "https://sgrs.debot.ai/logo/78afcdd13e6792088a11376ecf3908ed.webp",
+     "mcap": 12907.616362289558
     }
    ]
   }
