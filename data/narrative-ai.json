@@ -1,166 +1,159 @@
 {
- "updated_at": "2026-12-23T15:02:54.825+08:00",
+ "updated_at": "2026-12-23T22:02:32.560+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 新币批量点火",
-   "desc": "上线不到一小时的四个 Solana 新盘同时放量，资金在早期池子里抢跑，DOOM 与 FOOD 半小时内各吸走数百万。",
+   "name": "BSC新盘批量点火，无为与Bringer抢跑",
+   "desc": "BSC上新盘密集上线，无为59分钟前上线即冲到1600万量，Bringer14分钟前上线1292万，资金抢跑特征明显。",
    "tokens": [
     {
-     "symbol": "DOOM",
-     "chain": "sol",
-     "ca": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
-     "icon": "https://sgrs.debot.ai/logo/32fa558aeba4e851dde61e02f61991aa.webp",
-     "mcap": 53012.9627080739
+     "symbol": "无为",
+     "chain": "bsc",
+     "ca": "0x60175e49155720c9bb229fdf366bd73fadca7777",
+     "icon": "https://sgrs.debot.ai/logo/e604cfc526b0cedffa7f8b4bfe5aaafb.webp",
+     "mcap": 162103.2193
     },
     {
-     "symbol": "FOOD",
-     "chain": "sol",
-     "ca": "9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump",
-     "icon": "https://sgrs.debot.ai/logo/ac1118401c719759ab4eead81d147581.webp",
-     "mcap": 2430.2629186403265
+     "symbol": "Bringer",
+     "chain": "bsc",
+     "ca": "0xf4216435955b6d9d1f05e8194b34a6e6ba7d7777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeifcmfc3wrpx6wgdx6khjziuo2n2hslitv2mvzmf7obrywq6n2eany.png",
+     "mcap": 24475.31429
     },
     {
-     "symbol": "BILLION",
-     "chain": "sol",
-     "ca": "7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump",
-     "icon": "https://sgrs.debot.ai/logo/93adf3b1376c19d79bdc4b6b15b872bf.webp",
-     "mcap": 5609.225600665676
+     "symbol": "大佬",
+     "chain": "bsc",
+     "ca": "0x5c2c6bead077aa13dcec17bf97a7bf4e0f0affff",
+     "icon": "https://sgrs.debot.ai/logo/662c306a9e82daedf267d3abc2db5a31.webp",
+     "mcap": 2560.640211
     }
    ]
   },
   {
-   "name": "BSC 中文盘羊群效应",
-   "desc": "中文命名币扎堆上线，散户跟风冲盘，67CAT 与我是羊开盘即被围猎，空气币靠情绪续命。",
+   "name": "币圈女王何一人设盘引爆中文社区",
+   "desc": "以何一为题材的币圈女王4小时前上线即354万量，中文盘情绪拉满，大佬、美美等跟风盘同步活跃。",
    "tokens": [
     {
-     "symbol": "67CAT",
+     "symbol": "币圈女王",
      "chain": "bsc",
-     "ca": "0xcacb12b6d472ac9c3e53be2294853c4510087777",
-     "icon": "https://sgrs.debot.ai/logo/30dbb69c4d0fcd7eb1cbf73b34a50931.gif",
-     "mcap": 5109.75867
+     "ca": "0x356bb6bded8f1a9e7d8a334542b635449feb7777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeib46uqoxdivlrtwntmfdileg6ebsmdqdlnld3wxbwovo2ophyq2ey.png",
+     "mcap": 5819.669507
     },
     {
-     "symbol": "我是羊",
+     "symbol": "大佬",
      "chain": "bsc",
-     "ca": "0xfd9781b7a27c94e2f3b5c73982c1318b45f77777",
-     "icon": "https://sgrs.debot.ai/logo/a20bbb66903b086ad5979f563d46d1f4.webp",
-     "mcap": 10980.282879999999
+     "ca": "0x5c2c6bead077aa13dcec17bf97a7bf4e0f0affff",
+     "icon": "https://sgrs.debot.ai/logo/662c306a9e82daedf267d3abc2db5a31.webp",
+     "mcap": 2560.640211
     },
     {
-     "symbol": "空气币",
+     "symbol": "美美",
      "chain": "bsc",
-     "ca": "0xf743d5f2389cbdaea06f6f36f5c0b4eb208f7777",
-     "icon": "https://sgrs.debot.ai/logo/716490dee9cf0ad6681177adda9849c7.webp",
-     "mcap": 85403.23349
+     "ca": "0xa64ccc229f0798ee328ad23c69e2b557557d7777",
+     "icon": "https://sgrs.debot.ai/logo/b24b321513ea43632191a535073dd92f.webp",
+     "mcap": 57631.897750000004
     }
    ]
   },
   {
-   "name": "圣诞主题动物系接力",
-   "desc": "节日叙事叠加动物 meme，老盘 SWEENY、SANTAPEPE 与新盘 Grinch 形成接力，资金在圣诞标签间轮动。",
+   "name": "Shoggoth跨链双开，Solana与Robinhood同步围猎",
+   "desc": "Shoggoth在Solana和Robinhood同分钟上线，Solana侧279万量、Robinhood侧130万量，资金跨链同步围猎。",
    "tokens": [
     {
-     "symbol": "SWEENY",
+     "symbol": "Shoggoth",
      "chain": "sol",
-     "ca": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-     "icon": "5WR232oydpDOQA7s",
-     "mcap": 1434
+     "ca": "CLWT27jMG8swFfzD7KyECfXngreVMpbByhtHHBBXpump",
+     "icon": "https://sgrs.debot.ai/logo/Qmc6zNWFUH3wRAowJFxnfMHSEDpscT8ktLkNnP8Wk9Sbq9.webp",
+     "mcap": 28376.268662192935
     },
     {
-     "symbol": "SANTAPEPE",
-     "chain": "bsc",
-     "ca": "0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
-     "icon": "https://assets.geckoterminal.com/r06epbgu1zorhps590m825frox16",
-     "mcap": 5094114.698
-    },
-    {
-     "symbol": "Grinch",
+     "symbol": "Shoggoth",
      "chain": "sol",
-     "ca": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-     "icon": "https://sgrs.debot.ai/logo/8b7ba014006a59bc8ee891cc4dfd6f64.webp",
-     "mcap": 354790.9859281421
+     "ca": "CLWT27jMG8swFfzD7KyECfXngreVMpbByhtHHBBXpump",
+     "icon": "https://sgrs.debot.ai/logo/Qmc6zNWFUH3wRAowJFxnfMHSEDpscT8ktLkNnP8Wk9Sbq9.webp",
+     "mcap": 28376.268662192935
     }
    ]
   },
   {
-   "name": "ETH 老币回魂补涨",
-   "desc": "以太坊侧上线十余小时的经典盘 FLOKIMAS、TOGO 被重新点燃，资金从 Solana 溢出寻找低价筹码。",
+   "name": "Solana早鸟扎堆，Monkey与SOLC接力老梗",
+   "desc": "Solana上新盘扎堆，MonkeyCoin上线22小时258万量，SOLC两天231万量，老梗盘靠早鸟资金接力。",
+   "tokens": [
+    {
+     "symbol": "Monkey",
+     "chain": "sol",
+     "ca": "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump",
+     "icon": "https://sgrs.debot.ai/logo/a88e68cad9e13f84a2c5fb3e020a4bf4.webp",
+     "mcap": 441293.7386669157
+    },
+    {
+     "symbol": "SOLC",
+     "chain": "sol",
+     "ca": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+     "icon": "https://sgrs.debot.ai/logo/7b38f5aa7c3541efff5c39fa1b9cc6dc.webp",
+     "mcap": 1970329.8397761127
+    },
+    {
+     "symbol": "GTS",
+     "chain": "sol",
+     "ca": "2EAmH1VuWSULtmNP7zVk3tvbAECmGo5q3GMPsay7u62G",
+     "icon": "https://sgrs.debot.ai/logo/d2061096aa0e86022a7f7dabc1ce3454.webp",
+     "mcap": 2002.453009999998
+    }
+   ]
+  },
+  {
+   "name": "ETH老盘回锅，FLOKIMAS与wojak吃情绪余温",
+   "desc": "ETH侧FLOKIMAS上线1609分钟仍有283万量，wojak2595分钟193万量，老盘回锅吃情绪余温。",
    "tokens": [
     {
      "symbol": "FLOKIMAS",
      "chain": "bsc",
      "ca": "0x64f44194251a92e8649899e0567ad95bf9e3edf4",
      "icon": "https://assets.geckoterminal.com/pr7g0pcz3ewwep5lchtjwy0co7tg",
-     "mcap": 4089240.664
+     "mcap": 7934729.06863689
     },
     {
-     "symbol": "TOGO",
+     "symbol": "wojak",
      "chain": "bsc",
-     "ca": "0x9052a51567bd81d008903217959ed660c4287529",
-     "icon": "https://assets.geckoterminal.com/tkb6ybeykifb3gw5g6a1cny8b77e",
-     "mcap": 14189125.031685
+     "ca": "0x2bfdc4da0a803431259421255324c13661f65472",
+     "icon": "https://assets.geckoterminal.com/ac0i8b5qtzm8cacgy9vqin5vb0ka",
+     "mcap": 5609638.836
     },
     {
-     "symbol": "ETHC",
+     "symbol": "Pepemas",
      "chain": "bsc",
-     "ca": "0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
-     "icon": "https://assets.geckoterminal.com/x91vd7pdrm7j5ogovghc2qjbp5in",
-     "mcap": 1061487.73660773
+     "ca": "0xb850c561552f3fddbbad818d21350d37a01c3741",
+     "icon": "",
+     "mcap": 2353555.10206135
     }
    ]
   },
   {
-   "name": "Robinhood 新链抢跑",
-   "desc": "Robinhood 链上 ARTCOIN 三十分钟冲上百万量，CURL 紧随其后，早鸟资金在冷门链上博取先手。",
+   "name": "Robinhood新场子试水，TRUMPCOIN与NOCA蹭名人",
+   "desc": "Robinhood侧TRUMPCOIN上线1小时106万量，NOCA27分钟30万量，新场子靠名人题材试水。",
    "tokens": [
     {
-     "symbol": "ARTCOIN",
+     "symbol": "TRUMPCOIN",
      "chain": "rb",
-     "ca": "0xdc84e461965925bdbbf5436dbf02d00f8e2db4de",
-     "icon": "https://sgrs.debot.ai/logo/bafkreideu424fwbh6oychlblutbrcimhkdf7f4g5gpz6kflibag57k5wm4.png",
-     "mcap": 28902.61509
+     "ca": "0xec341fadc20701a2948187827e757f42a90be56a",
+     "icon": "https://cdn.dexscreener.com/cms/images/_YighQY29nIq0l--?quality=95&size=lg",
+     "mcap": 258853.7336
     },
     {
-     "symbol": "CURL",
+     "symbol": "NOCA",
      "chain": "rb",
-     "ca": "0x460915002b0f94dbeac1533858b36e6a202a8c5f",
-     "icon": "https://sgrs.debot.ai/logo/bafkreicnfxt7jsnz5tcmbsf22ojb4ah5ets5dhm4nnl4ks33dg4piwlbo4.png",
-     "mcap": 47864.32172
+     "ca": "0x6f8b64b1b7a393ec4ab507527b63e3eec1ca1e18",
+     "icon": "https://sgrs.debot.ai/logo/211b43aadb7953f419374aa911085e3a.webp",
+     "mcap": 23434.77866
     },
     {
-     "symbol": "TREASURE",
+     "symbol": "OLWEN",
      "chain": "rb",
-     "ca": "0xaaaef86840b4a7a0f5f1786ea478671f3bcef998",
-     "icon": "https://sgrs.debot.ai/logo/34599ca8d163e038b97117cf9ed58125.webp",
-     "mcap": 8894.084667000001
-    }
-   ]
-  },
-  {
-   "name": "AI 代理与工具币回温",
-   "desc": "botbook、CLANKER 等工具类代币成交回暖，AI 代理题材在 meme 狂欢间隙被资金抱团。",
-   "tokens": [
-    {
-     "symbol": "botbook",
-     "chain": "sol",
-     "ca": "ESkDZ93ZHVzHthJMuosNYZny1rDhUNVZ9VGaCrsEpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/lc2T3-wAPkm8SLYW?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 54835
-    },
-    {
-     "symbol": "CLANKER",
-     "chain": "sol",
-     "ca": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-     "icon": "-t6HZ_7pONodwwr3",
-     "mcap": 1512
-    },
-    {
-     "symbol": "ACCELERATE",
-     "chain": "sol",
-     "ca": "BcH58UQD6JJpJ75iitrurMMUSd3WGSiwqtWo6rUUpump",
-     "icon": "https://sgrs.debot.ai/logo/d7bbb891c36ec56c9d7e22c875603a10.webp",
-     "mcap": 1757.0962051853649
+     "ca": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
+     "icon": "https://cdn.dexscreener.com/cms/images/C7kDRT4XNgqkhDtJ?quality=95&size=lg",
+     "mcap": 105364.28594999999
     }
    ]
   }
