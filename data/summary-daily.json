@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T10:01:37.079012+08:00",
+ "generated_at": "2026-12-23T15:03:25.640782+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -55,6 +55,53 @@
      "mcap": 112688
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$ORYX 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$GCAT 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$🛡️",
+     "chain": "bsc",
+     "ca": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
+     "hits": 5,
+     "mcap": 47266
+    },
+    {
+     "symbol": "$Sophisticat",
+     "chain": "sol",
+     "ca": "FabCmrSGF1TFf9FzYpvEwi4Ugftn5E7Nfred3nJWRCAT",
+     "hits": 1,
+     "mcap": 11854
+    },
+    {
+     "symbol": "$猫神",
+     "chain": "bsc",
+     "ca": "0x6126a0b0136e387fd58a89a5f359115d2c947777",
+     "hits": 1,
+     "mcap": 13432
+    }
+   ]
   }
  },
  "tags": [
@@ -65,9 +112,15 @@
    "coin_chain": "bsc"
   },
   {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$67CAT",
+   "coin_ca": "0xcacb12b6d472ac9c3e53be2294853c4510087777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$Sophisticat",
-   "coin_ca": "FabCmrSGF1TFf9FzYpvEwi4Ugftn5E7Nfred3nJWRCAT",
+   "coin_symbol": "$DOOM",
+   "coin_ca": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
    "coin_chain": "sol"
   }
  ],
@@ -81,9 +134,15 @@
      "coin_chain": "bsc"
     },
     {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$67CAT",
+     "coin_ca": "0xcacb12b6d472ac9c3e53be2294853c4510087777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$Sophisticat",
-     "coin_ca": "FabCmrSGF1TFf9FzYpvEwi4Ugftn5E7Nfred3nJWRCAT",
+     "coin_symbol": "$DOOM",
+     "coin_ca": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
      "coin_chain": "sol"
     }
    ],
