@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T15:03:37.132488+08:00",
+ "generated_at": "2026-12-24T22:03:28.931484+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -107,19 +107,59 @@
      "mcap": 54944
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#$湖心 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$爱",
+     "chain": "bsc",
+     "ca": "0x9f8cd885392343feb86734a3f88796ef5acb7777",
+     "hits": 3,
+     "mcap": 49367
+    },
+    {
+     "symbol": "$树懒",
+     "chain": "bsc",
+     "ca": "0xd446faf5039ffce761656662e8d8353ca05b7777",
+     "hits": 2,
+     "mcap": 5517
+    },
+    {
+     "symbol": "$SA",
+     "chain": "sol",
+     "ca": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+     "hits": 1,
+     "icon": "https://cdn.dexscreener.com/cms/images/k3raQ_8-gxpuVcbX?width=800&height=800&quality=95&format=auto",
+     "mcap": 31759
+    }
+   ]
   }
  },
  "tags": [
   {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$爱",
-   "coin_ca": "0x9f8cd885392343feb86734a3f88796ef5acb7777",
+   "coin_symbol": "$666",
+   "coin_ca": "0x739543b7765947c74dd8c48d842765e0ca837777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$SA",
-   "coin_ca": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+   "coin_symbol": "$Christ",
+   "coin_ca": "AYNAVUrUywyGCfJNX5iwexBtsZLkFtWXgAUYpVFhpump",
    "coin_chain": "sol"
   }
  ],
@@ -128,14 +168,14 @@
    "tags": [
     {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$爱",
-     "coin_ca": "0x9f8cd885392343feb86734a3f88796ef5acb7777",
+     "coin_symbol": "$666",
+     "coin_ca": "0x739543b7765947c74dd8c48d842765e0ca837777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$SA",
-     "coin_ca": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+     "coin_symbol": "$Christ",
+     "coin_ca": "AYNAVUrUywyGCfJNX5iwexBtsZLkFtWXgAUYpVFhpump",
      "coin_chain": "sol"
     }
    ],
@@ -165,7 +205,20 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#$湖心 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
