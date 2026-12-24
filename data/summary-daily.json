@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T10:00:32.728519+08:00",
+ "generated_at": "2026-12-24T15:03:37.132488+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,19 +54,72 @@
      "mcap": 10662
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$LEAR 同名代币",
+     "hits": 4
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$DAUGHTER 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$L 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$LEAR",
+     "chain": "sol",
+     "ca": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+     "hits": 7,
+     "icon": "https://cdn.dexscreener.com/cms/images/HE4jUb4m5-r3Vyop?width=800&height=800&quality=95&format=auto",
+     "mcap": 280498
+    },
+    {
+     "symbol": "$花兒",
+     "chain": "bsc",
+     "ca": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
+     "hits": 3,
+     "mcap": 209573
+    },
+    {
+     "symbol": "$DAUGHTER",
+     "chain": "sol",
+     "ca": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/ke46qMG_pDfhViQV?width=800&height=800&quality=95&format=auto",
+     "mcap": 54944
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$Mameshiba",
-   "coin_ca": "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump",
-   "coin_chain": "sol"
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$爱",
+   "coin_ca": "0x9f8cd885392343feb86734a3f88796ef5acb7777",
+   "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$BRO",
-   "coin_ca": "2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump",
+   "coin_symbol": "$SA",
+   "coin_ca": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
    "coin_chain": "sol"
   }
  ],
@@ -74,15 +127,15 @@
   "2026-12-24": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$Mameshiba",
-     "coin_ca": "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump",
-     "coin_chain": "sol"
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$爱",
+     "coin_ca": "0x9f8cd885392343feb86734a3f88796ef5acb7777",
+     "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$BRO",
-     "coin_ca": "2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump",
+     "coin_symbol": "$SA",
+     "coin_ca": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
      "coin_chain": "sol"
     }
    ],
