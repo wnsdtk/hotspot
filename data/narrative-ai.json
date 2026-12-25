@@ -1,159 +1,166 @@
 {
- "updated_at": "2026-12-25T15:05:23.828+08:00",
+ "updated_at": "2026-12-25T22:03:49.754+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana终端系新盘批量点火",
-   "desc": "Jelly与Zec两代终端叙事同台，上线即冲量，资金抢跑龙头、跟风盘接力，Solana早鸟在赌下一个终端梗。",
+   "name": "Solana终端系批量点火",
+   "desc": "JellyTerminal与ZecTerminal同属终端叙事，上线即被抢筹，资金在Solana新盘间快速接力，FOMO情绪明显。",
    "tokens": [
     {
      "symbol": "JELLYT",
      "chain": "sol",
      "ca": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
      "icon": "https://sgrs.debot.ai/logo/6dbd1c7c9b720dbaa8df71376352c94f.webp",
-     "mcap": 238244.88553838493
+     "mcap": 1368825.2338214014
     },
     {
      "symbol": "ZECT",
      "chain": "sol",
      "ca": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
      "icon": "GTn8q1c7Zfds0wWm",
-     "mcap": 385232
+     "mcap": 455590
     },
     {
-     "symbol": "JA",
+     "symbol": "STAMP",
      "chain": "sol",
-     "ca": "C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump",
-     "icon": "https://sgrs.debot.ai/logo/0ce9055baa5512dd67fd12a096e13d14.webp",
-     "mcap": 21129.364392927066
+     "ca": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
+     "icon": "https://cdn.dexscreener.com/cms/images/Qm4CN5EgBjbNtjqa?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 31727
     }
    ]
   },
   {
-   "name": "圣诞动物梗在以太坊回锅",
-   "desc": "老盘FLOKIMAS、KEKIMAS、RIZOMAS、GRINCHMAS集体复活，圣诞动物系在ETH上抱团拉量，游资博节日记忆点。",
+   "name": "情绪代币集体狂欢",
+   "desc": "Help Eva、HELP SOMEBODY、Jellyheart一小时级新盘扎堆，名字直给情绪，散户围猎式买入，成交量瞬间冲高。",
+   "tokens": [
+    {
+     "symbol": "Eva",
+     "chain": "sol",
+     "ca": "A1xzawrsSWJh1hGTcbRTs4UZaUhoZfmRXjrt5Wzspump",
+     "icon": "https://sgrs.debot.ai/logo/de88da45baa395dd96e11119c0c55b30.webp",
+     "mcap": 42272.58761224438
+    },
+    {
+     "symbol": "HELP",
+     "chain": "sol",
+     "ca": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+     "icon": "https://sgrs.debot.ai/logo/5bfe550b62c3e9ecefd6502f50d3cd79.webp",
+     "mcap": 2785746.6170320357
+    },
+    {
+     "symbol": "Jellyheart",
+     "chain": "sol",
+     "ca": "GhrU1SQnmxkLTy7MdjVpxHCxzTyWsR3sau737NSzpump",
+     "icon": "https://sgrs.debot.ai/logo/39b8018976e27e189000d5d89e9e7684.webp",
+     "mcap": 2179.3253396355776
+    }
+   ]
+  },
+  {
+   "name": "以太坊节日梗抱团",
+   "desc": "FLOKIMAS、GRINCHMAS、KEKIUS延续节日与名人梗，ETH资金抱团老叙事，成交靠前但节奏偏慢。",
    "tokens": [
     {
      "symbol": "FLOKIMAS",
      "chain": "bsc",
      "ca": "0x915ba2df37b30fa5d316321866b19003dc466283",
      "icon": "https://assets.geckoterminal.com/p8u83xrf8e7sfxqc1889z5cfdzcw",
-     "mcap": 16008506.76
-    },
-    {
-     "symbol": "KEKIMAS",
-     "chain": "bsc",
-     "ca": "0x99342b88c4fa3b53b4d21ef2fc70480ceaf1b03d",
-     "icon": "https://assets.geckoterminal.com/lapyj3l31jbihuigqdsy2u011wf4",
-     "mcap": 1470667.2457947
+     "mcap": 24184113.9206873
     },
     {
      "symbol": "GRINCHMAS",
      "chain": "bsc",
      "ca": "0x34f20855911cc65b3f763bfaa6748207966b423e",
      "icon": "https://assets.geckoterminal.com/tp6l4nyajbbhhg2oksxy2bs11k6r",
-     "mcap": 1668980.47762932
+     "mcap": 3324175.01360073
+    },
+    {
+     "symbol": "KEKIUS",
+     "chain": "bsc",
+     "ca": "0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
+     "icon": "https://assets.geckoterminal.com/qj8g5xmv5ru30jo2hxwplf8wolf2",
+     "mcap": 3250958.92793632
     }
    ]
   },
   {
-   "name": "BSC中文盘围猎徐明星",
-   "desc": "讨徐檄文与「我们」同源双开，借OKX创始人话题引流，中文社区情绪化下注，短线资金快进快出。",
+   "name": "BSC中文盘羊群效应",
+   "desc": "爷们、花兒、咯咯优学等中文符号密集上线，BSC羊群跟风扫货，小盘快速轮动，资金呈批量点火特征。",
    "tokens": [
     {
-     "symbol": "讨徐檄文",
+     "symbol": "爷们",
      "chain": "bsc",
-     "ca": "0x19c59040e965eacba64d169f75bf4dce9d947777",
-     "icon": "https://sgrs.debot.ai/logo/50508c4f8f46852cf3ddf6a2937fb244.webp",
-     "mcap": 15602.882839999998
+     "ca": "0xe87651D18Be0b03e76912F0f3D83e69B57607777",
+     "icon": "https://cdn.dexscreener.com/cms/images/ZTkq8RntaOWu9eXU?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 68921
     },
     {
-     "symbol": "我们",
+     "symbol": "花兒",
      "chain": "bsc",
-     "ca": "0x7567ec61bccf766d66095f9528a79b1573907777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreigsow35vev4m7xu2lweftvzytu5zwznjqmsga57o4pkqeyvgrv6dy.webp",
-     "mcap": 6641.988875
+     "ca": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreif4dxz522geadspwendnuclhgirxsmw4ih72d32jibskrvoiq3grm.webp",
+     "mcap": 101365.307
+    },
+    {
+     "symbol": "咯咯优学",
+     "chain": "bsc",
+     "ca": "0xce9f5d7ddaac59e159f6bcecd92e638580cc7777",
+     "icon": "https://sgrs.debot.ai/logo/6a42e9e2e7f60e01b42501df768e6ea5.webp",
+     "mcap": 27788.08659
     }
    ]
   },
   {
-   "name": "Solana超短命盘轮番狂欢",
-   "desc": "Fronke、tumble、witch上线十几分钟即破两百万量，典型Solana赌场节奏，早鸟抢筹、接盘方接力，FOMO明显。",
+   "name": "隐私叙事借势Zec",
+   "desc": "Zcashers、4ZKORE蹭Zec热度，BSC与Solana同步开跑，资金试探性抢跑，量能中等但话题集中。",
    "tokens": [
     {
-     "symbol": "Fronke",
-     "chain": "sol",
-     "ca": "3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump",
-     "icon": "https://sgrs.debot.ai/logo/98866ab390adb3fe7c825edcc60fd3f1.webp",
-     "mcap": 20999.832762044356
+     "symbol": "Zcashers",
+     "chain": "bsc",
+     "ca": "0x120c76986e3ddb8867a7f29e3c69d256d1fb7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibraedvefpl2ivpnwt6ty2f3o7q744eg3xuiv2dxxlohaj2ixx7hm.webp",
+     "mcap": 10230.54349
     },
     {
-     "symbol": "tumble",
-     "chain": "sol",
-     "ca": "Ar2sM1r3rcvdXWED5ybZZsrjhhH17cdMcFVzgW8Rpump",
-     "icon": "https://sgrs.debot.ai/logo/bafybeicgasakbttmut7msh24rdyia43n73rrao274ou6qr7ij6oaci2a7a.png",
-     "mcap": 7477.438926
+     "symbol": "4ZKORE",
+     "chain": "bsc",
+     "ca": "0x8f62231967e84fffb7025fda779c4f85b202ffff",
+     "icon": "https://sgrs.debot.ai/logo/ad39620abca78a22be198a9085472472.webp",
+     "mcap": 80272.58898277632
     },
     {
-     "symbol": "witch",
+     "symbol": "ZECT",
      "chain": "sol",
-     "ca": "ArWMi2SVKmusEqT227vPDHVJNRcdvengf4aj38J2pump",
-     "icon": "https://sgrs.debot.ai/logo/c1281bbd79e9eaf54f3d75c38cbfcbfd.webp",
-     "mcap": 7345.52902
+     "ca": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+     "icon": "GTn8q1c7Zfds0wWm",
+     "mcap": 455590
     }
    ]
   },
   {
-   "name": "BSC亲情梗与湖心叙事",
-   "desc": "宫百万、女兒、花兒、湖心主打中文情感梗，BSC羊群跟单，中小资金分散点火，靠社区情绪维持热度。",
+   "name": "社交与AI代理新实验",
+   "desc": "human social、PQAGENTS主打社交与代理概念，上线极短即获关注，早期资金押注叙事差异化。",
    "tokens": [
     {
-     "symbol": "宫百万",
-     "chain": "bsc",
-     "ca": "0x30f24107fcbe41958c692db1f4225fc9b8837777",
-     "icon": "https://sgrs.debot.ai/logo/fb627b5e411605812c6523bf8c71bbf3.webp",
-     "mcap": 9390.236128999999
-    },
-    {
-     "symbol": "女兒",
-     "chain": "bsc",
-     "ca": "0x354a7de2fd26513749d454264bf5cea636f37777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreie3fcles3zu2kmuqja5c6t4bwgc7o4fjjqx52mspsb7arwgwighdq.png",
-     "mcap": 457051.5035
-    },
-    {
-     "symbol": "湖心",
-     "chain": "bsc",
-     "ca": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreiexshlf4nvirvwa7tydp2tiwgtrdzywasp6up2yfnldwizw5xa7wa.webp",
-     "mcap": 158168.2408
-    }
-   ]
-  },
-  {
-   "name": "AI代理与未来题材试水",
-   "desc": "SKYNET、Ultron、Solana 2099押注AI与科幻设定，资金试探性建仓，量能中等，等待叙事发酵。",
-   "tokens": [
-    {
-     "symbol": "SKYNET",
-     "chain": "bsc",
-     "ca": "0x5991d1fa9c817f65cd92eb0dca1093cdc7c30c50",
-     "icon": "https://assets.geckoterminal.com/f82vfk2y1nqo2xl6xh1hs7swn529",
-     "mcap": 3601547.46744458
-    },
-    {
-     "symbol": "Ultron",
+     "symbol": "humanso",
      "chain": "sol",
-     "ca": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-     "icon": "Zixu_dYenv6CU5je",
-     "mcap": 90162
+     "ca": "7Qaza867qrzUj6aaw4z73PLjjyjqFNmMm6kDuy1epump",
+     "icon": "https://sgrs.debot.ai/logo/13be6fa661d4a879fcc149932b08cab0.webp",
+     "mcap": 1687.2541098257739
     },
     {
-     "symbol": "2099",
-     "chain": "sol",
-     "ca": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-     "icon": "https://sgrs.debot.ai/logo/96db44612979aa8601d09d6ed4455cbf.webp",
-     "mcap": 172610.95622464447
+     "symbol": "PQA",
+     "chain": "bsc",
+     "ca": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
+     "icon": "https://cdn.dexscreener.com/cms/images/0xo1PNrJmsprqJzp?quality=95&size=lg",
+     "mcap": 57147.10074
+    },
+    {
+     "symbol": "FAMY",
+     "chain": "bsc",
+     "ca": "0x8B527D2BCC2c9b4D995Bac537E19338eCfd6ffFF",
+     "icon": "https://cdn.dexscreener.com/cms/images/-ZsR4OlRF_klmztY?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 2679.49
     }
    ]
   }
