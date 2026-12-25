@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T10:01:05.792894+08:00",
+ "generated_at": "2026-12-25T15:00:22.451349+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -53,36 +53,81 @@
      "mcap": 51996
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$LEAR 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#$币圈女王 何一提及发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$LEAR",
+     "chain": "sol",
+     "ca": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/HE4jUb4m5-r3Vyop?width=800&height=800&quality=95&format=auto",
+     "mcap": 78202
+    },
+    {
+     "symbol": "$2099",
+     "chain": "sol",
+     "ca": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/wf0Q_XVrwzUKVpVR?width=800&height=800&quality=95&format=auto",
+     "mcap": 180028
+    },
+    {
+     "symbol": "$讨徐檄文",
+     "chain": "bsc",
+     "ca": "0x19c59040e965eacba64d169f75bf4dce9d947777",
+     "hits": 2,
+     "mcap": 16716
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$币圈女王 何一提及发酵",
-   "coin_symbol": "$币圈女王",
-   "coin_ca": "0x356bb6bded8f1a9e7d8a334542b635449feb7777",
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$宫百万",
+   "coin_ca": "0x30f24107fcbe41958c692db1f4225fc9b8837777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$COINCHAIN",
-   "coin_ca": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
-   "coin_chain": "sol"
+   "coin_symbol": "$宫百万",
+   "coin_ca": "0x30f24107fcbe41958c692db1f4225fc9b8837777",
+   "coin_chain": "bsc"
   }
  ],
  "history": {
   "2026-12-25": {
    "tags": [
     {
-     "text": "#$币圈女王 何一提及发酵",
-     "coin_symbol": "$币圈女王",
-     "coin_ca": "0x356bb6bded8f1a9e7d8a334542b635449feb7777",
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$宫百万",
+     "coin_ca": "0x30f24107fcbe41958c692db1f4225fc9b8837777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$COINCHAIN",
-     "coin_ca": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
-     "coin_chain": "sol"
+     "coin_symbol": "$宫百万",
+     "coin_ca": "0x30f24107fcbe41958c692db1f4225fc9b8837777",
+     "coin_chain": "bsc"
     }
    ],
    "morning": [
