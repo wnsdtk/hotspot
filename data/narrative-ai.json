@@ -1,166 +1,138 @@
 {
- "updated_at": "2026-12-25T22:03:49.754+08:00",
+ "updated_at": "2026-12-26T10:03:20.179+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana终端系批量点火",
-   "desc": "JellyTerminal与ZecTerminal同属终端叙事，上线即被抢筹，资金在Solana新盘间快速接力，FOMO情绪明显。",
+   "name": "同名双链竞价，Solana 先手 BSC 接力",
+   "desc": "Pyon 在 Solana 与 BSC 同步开盘，Solana 侧先吃满量后资金顺势切到 BSC 补涨，典型的跨链同名抢跑局。",
    "tokens": [
     {
-     "symbol": "JELLYT",
+     "symbol": "Pyon",
      "chain": "sol",
-     "ca": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-     "icon": "https://sgrs.debot.ai/logo/6dbd1c7c9b720dbaa8df71376352c94f.webp",
-     "mcap": 1368825.2338214014
-    },
-    {
-     "symbol": "ZECT",
-     "chain": "sol",
-     "ca": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-     "icon": "GTn8q1c7Zfds0wWm",
-     "mcap": 455590
-    },
-    {
-     "symbol": "STAMP",
-     "chain": "sol",
-     "ca": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
-     "icon": "https://cdn.dexscreener.com/cms/images/Qm4CN5EgBjbNtjqa?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 31727
+     "ca": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibdis4ujily7x54tpplp3dnqbmc2kzwboshzoa62x4opt3zjjizbu.webp",
+     "mcap": 135282.29110794392
     }
    ]
   },
   {
-   "name": "情绪代币集体狂欢",
-   "desc": "Help Eva、HELP SOMEBODY、Jellyheart一小时级新盘扎堆，名字直给情绪，散户围猎式买入，成交量瞬间冲高。",
+   "name": "PEPE 系老梗三链开花",
+   "desc": "PEPE++ 在 Solana、BSC、Ethereum 三链同时上线，靠老 IP 认知度吸量，Solana 侧量能最大，其余两链跟风。",
    "tokens": [
     {
-     "symbol": "Eva",
+     "symbol": "PEPE++",
      "chain": "sol",
-     "ca": "A1xzawrsSWJh1hGTcbRTs4UZaUhoZfmRXjrt5Wzspump",
-     "icon": "https://sgrs.debot.ai/logo/de88da45baa395dd96e11119c0c55b30.webp",
-     "mcap": 42272.58761224438
+     "ca": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+     "icon": "https://sgrs.debot.ai/logo/90f72f6bee5cba3a467d9c2229e44210.webp",
+     "mcap": 120596.00209717096
+    }
+   ]
+  },
+  {
+   "name": "圣诞主题+AI 代理，Solana 新盘批量点火",
+   "desc": "CI、Tappy、AISMC 几乎同分钟上线，节日题材与 AI 概念混搭，短时冲量后看谁能留下承接盘。",
+   "tokens": [
+    {
+     "symbol": "CI",
+     "chain": "sol",
+     "ca": "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/WDk-cm1xv9PUonbR?quality=95&size=lg",
+     "mcap": 23482.322703754297
     },
+    {
+     "symbol": "Tappy",
+     "chain": "sol",
+     "ca": "ESuuQPuWKM49nKLENjKE5DpE25cCYJQYfW8xKxqftapy",
+     "icon": "https://sgrs.debot.ai/logo/11dac9f8ffc9675065f9645d9023aa8f.webp",
+     "mcap": 1315.9107729415748
+    },
+    {
+     "symbol": "AISMC",
+     "chain": "sol",
+     "ca": "5Nk97HBRz1WXcSSvaNQuQ1UBgcAVE457sbkd5HJPpump",
+     "icon": "https://sgrs.debot.ai/logo/bafybeic6dm2wocfsatqecfu2kflt2ecwchzovblmtnt76u7v6an224qz5a.png",
+     "mcap": 1434.81903537697
+    }
+   ]
+  },
+  {
+   "name": "Help Somebody 梗币群起围猎",
+   "desc": "HELP、wobbles、DOGEHELP 围绕同一句梗分批冒头，资金在同类叙事间来回切换，接力痕迹明显。",
+   "tokens": [
     {
      "symbol": "HELP",
      "chain": "sol",
      "ca": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
      "icon": "https://sgrs.debot.ai/logo/5bfe550b62c3e9ecefd6502f50d3cd79.webp",
-     "mcap": 2785746.6170320357
+     "mcap": 1426442.4082658829
     },
     {
-     "symbol": "Jellyheart",
+     "symbol": "wobbles",
      "chain": "sol",
-     "ca": "GhrU1SQnmxkLTy7MdjVpxHCxzTyWsR3sau737NSzpump",
-     "icon": "https://sgrs.debot.ai/logo/39b8018976e27e189000d5d89e9e7684.webp",
-     "mcap": 2179.3253396355776
+     "ca": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+     "icon": "ZgUxpjnDbLzYvOhj",
+     "mcap": 86665
+    },
+    {
+     "symbol": "DOGEHELP",
+     "chain": "sol",
+     "ca": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
+     "icon": "s9olNasTFYNuXyfW",
+     "mcap": 1258
     }
    ]
   },
   {
-   "name": "以太坊节日梗抱团",
-   "desc": "FLOKIMAS、GRINCHMAS、KEKIUS延续节日与名人梗，ETH资金抱团老叙事，成交靠前但节奏偏慢。",
+   "name": "ETH 老盘回潮，长线题材补票",
+   "desc": "FLOKIMAS、RIZOMAS、ASTERMAS 上线已超一天仍维持量能，属于 ETH 侧慢热型题材，资金偏抱团而非抢跑。",
    "tokens": [
     {
      "symbol": "FLOKIMAS",
      "chain": "bsc",
      "ca": "0x915ba2df37b30fa5d316321866b19003dc466283",
-     "icon": "https://assets.geckoterminal.com/p8u83xrf8e7sfxqc1889z5cfdzcw",
-     "mcap": 24184113.9206873
+     "icon": "",
+     "mcap": 17918688.9381998
     },
     {
-     "symbol": "GRINCHMAS",
+     "symbol": "RIZOMAS",
      "chain": "bsc",
-     "ca": "0x34f20855911cc65b3f763bfaa6748207966b423e",
-     "icon": "https://assets.geckoterminal.com/tp6l4nyajbbhhg2oksxy2bs11k6r",
-     "mcap": 3324175.01360073
+     "ca": "0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
+     "icon": "",
+     "mcap": 5518374.65211563
     },
     {
-     "symbol": "KEKIUS",
+     "symbol": "ASTERMAS",
      "chain": "bsc",
-     "ca": "0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
-     "icon": "https://assets.geckoterminal.com/qj8g5xmv5ru30jo2hxwplf8wolf2",
-     "mcap": 3250958.92793632
+     "ca": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
+     "icon": "",
+     "mcap": 9883899.64302918
     }
    ]
   },
   {
-   "name": "BSC中文盘羊群效应",
-   "desc": "爷们、花兒、咯咯优学等中文符号密集上线，BSC羊群跟风扫货，小盘快速轮动，资金呈批量点火特征。",
+   "name": "BSC 中文盘羊群，情绪化命名扎堆",
+   "desc": "撸子、殘句、湖心、女兒等中文命名集中上线，量能普遍偏小，靠社区情绪和群内喊单驱动，典型羊群盘。",
    "tokens": [
     {
-     "symbol": "爷们",
+     "symbol": "撸子",
      "chain": "bsc",
-     "ca": "0xe87651D18Be0b03e76912F0f3D83e69B57607777",
-     "icon": "https://cdn.dexscreener.com/cms/images/ZTkq8RntaOWu9eXU?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 68921
+     "ca": "0x53f6d61e5aa97c391382e7aea7a02b3f6887ffff",
+     "icon": "https://sgrs.debot.ai/logo/ca34abaad0f01e5a6baacccd9bf85a6b.webp",
+     "mcap": 3663.78784
     },
     {
-     "symbol": "花兒",
+     "symbol": "殘句",
      "chain": "bsc",
-     "ca": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreif4dxz522geadspwendnuclhgirxsmw4ih72d32jibskrvoiq3grm.webp",
-     "mcap": 101365.307
+     "ca": "0x0dff13e9a466e4ccd23fbf6719e5ffb406ce7777",
+     "icon": "https://sgrs.debot.ai/logo/7f34f1c9dc1f653d3548b3e09bf082c9.webp",
+     "mcap": 3893.2041769999996
     },
     {
-     "symbol": "咯咯优学",
+     "symbol": "湖心",
      "chain": "bsc",
-     "ca": "0xce9f5d7ddaac59e159f6bcecd92e638580cc7777",
-     "icon": "https://sgrs.debot.ai/logo/6a42e9e2e7f60e01b42501df768e6ea5.webp",
-     "mcap": 27788.08659
-    }
-   ]
-  },
-  {
-   "name": "隐私叙事借势Zec",
-   "desc": "Zcashers、4ZKORE蹭Zec热度，BSC与Solana同步开跑，资金试探性抢跑，量能中等但话题集中。",
-   "tokens": [
-    {
-     "symbol": "Zcashers",
-     "chain": "bsc",
-     "ca": "0x120c76986e3ddb8867a7f29e3c69d256d1fb7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreibraedvefpl2ivpnwt6ty2f3o7q744eg3xuiv2dxxlohaj2ixx7hm.webp",
-     "mcap": 10230.54349
-    },
-    {
-     "symbol": "4ZKORE",
-     "chain": "bsc",
-     "ca": "0x8f62231967e84fffb7025fda779c4f85b202ffff",
-     "icon": "https://sgrs.debot.ai/logo/ad39620abca78a22be198a9085472472.webp",
-     "mcap": 80272.58898277632
-    },
-    {
-     "symbol": "ZECT",
-     "chain": "sol",
-     "ca": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-     "icon": "GTn8q1c7Zfds0wWm",
-     "mcap": 455590
-    }
-   ]
-  },
-  {
-   "name": "社交与AI代理新实验",
-   "desc": "human social、PQAGENTS主打社交与代理概念，上线极短即获关注，早期资金押注叙事差异化。",
-   "tokens": [
-    {
-     "symbol": "humanso",
-     "chain": "sol",
-     "ca": "7Qaza867qrzUj6aaw4z73PLjjyjqFNmMm6kDuy1epump",
-     "icon": "https://sgrs.debot.ai/logo/13be6fa661d4a879fcc149932b08cab0.webp",
-     "mcap": 1687.2541098257739
-    },
-    {
-     "symbol": "PQA",
-     "chain": "bsc",
-     "ca": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
-     "icon": "https://cdn.dexscreener.com/cms/images/0xo1PNrJmsprqJzp?quality=95&size=lg",
-     "mcap": 57147.10074
-    },
-    {
-     "symbol": "FAMY",
-     "chain": "bsc",
-     "ca": "0x8B527D2BCC2c9b4D995Bac537E19338eCfd6ffFF",
-     "icon": "https://cdn.dexscreener.com/cms/images/-ZsR4OlRF_klmztY?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 2679.49
+     "ca": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiexshlf4nvirvwa7tydp2tiwgtrdzywasp6up2yfnldwizw5xa7wa.webp",
+     "mcap": 39471.14805
     }
    ]
   }
