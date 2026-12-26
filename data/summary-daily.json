@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T15:01:14.170800+08:00",
+ "generated_at": "2026-12-26T22:03:01.504562+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -103,31 +103,67 @@
      "mcap": 36371
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#$LIBRE 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$HELP 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Freenet",
+     "chain": "sol",
+     "ca": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/W9QWGXz3dQ5U2KSb?width=800&height=800&quality=95&format=auto",
+     "mcap": 230093
+    },
+    {
+     "symbol": "$安娜",
+     "chain": "bsc",
+     "ca": "0x5cee3b9187d41485315f67570657e6e54ae67777",
+     "hits": 2,
+     "mcap": 24828
+    },
+    {
+     "symbol": "$LIBRE",
+     "chain": "sol",
+     "ca": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
+     "hits": 1,
+     "mcap": 28233
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$LIBRE 同名代币",
-   "coin_symbol": "$LIBRE",
-   "coin_ca": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$PEPE++",
-   "coin_ca": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
-   "coin_chain": "sol"
-  },
-  {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$傻绵绵",
-   "coin_ca": "0x7aad5ff24520f1d455c308751fbbd255598b7777",
+   "coin_symbol": "$MEMOZ",
+   "coin_ca": "0x03951dd60cbe6e19658fd86a9edc8c3c0d137777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$FlyTrader",
-   "coin_ca": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+   "coin_symbol": "$SHEEP",
+   "coin_ca": "CXc7m6zUR6ZgPUqNMaa5K275C8hvsvsVv9ZavnHFpump",
    "coin_chain": "sol"
   }
  ],
@@ -135,27 +171,15 @@
   "2026-12-26": {
    "tags": [
     {
-     "text": "#$LIBRE 同名代币",
-     "coin_symbol": "$LIBRE",
-     "coin_ca": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$PEPE++",
-     "coin_ca": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
-     "coin_chain": "sol"
-    },
-    {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$傻绵绵",
-     "coin_ca": "0x7aad5ff24520f1d455c308751fbbd255598b7777",
+     "coin_symbol": "$MEMOZ",
+     "coin_ca": "0x03951dd60cbe6e19658fd86a9edc8c3c0d137777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$FlyTrader",
-     "coin_ca": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+     "coin_symbol": "$SHEEP",
+     "coin_ca": "CXc7m6zUR6ZgPUqNMaa5K275C8hvsvsVv9ZavnHFpump",
      "coin_chain": "sol"
     }
    ],
@@ -181,7 +205,28 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#$LIBRE 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$HELP 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
