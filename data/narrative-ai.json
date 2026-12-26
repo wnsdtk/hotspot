@@ -1,145 +1,159 @@
 {
- "updated_at": "2026-12-26T15:00:43.916+08:00",
+ "updated_at": "2026-12-26T22:02:28.997+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 开盘即巅峰，资金围猎新叙事",
-   "desc": "Solana 新盘上线即爆量，FlyTrader 与 CUBAN 短时吸金超千万美金，资金抢跑特征明显，追高情绪浓。",
+   "name": "Solana新盘批量点火",
+   "desc": "半小时内连开多盘，SHEEP、SCREENR上线即冲量，资金在Solana上抢前排，典型早鸟接力。",
    "tokens": [
+    {
+     "symbol": "SHEEP",
+     "chain": "sol",
+     "ca": "CXc7m6zUR6ZgPUqNMaa5K275C8hvsvsVv9ZavnHFpump",
+     "icon": "https://sgrs.debot.ai/logo/b42b3a4c4f7252874d6ebeef40374910.webp",
+     "mcap": 3182.877342145938
+    },
+    {
+     "symbol": "SCREENR",
+     "chain": "sol",
+     "ca": "5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump",
+     "icon": "https://sgrs.debot.ai/logo/0832f3cfdb71ce7fb621a977498b79c6.webp",
+     "mcap": 10656.722379999914
+    },
+    {
+     "symbol": "call",
+     "chain": "sol",
+     "ca": "5AJffwq1UhRBGkwjdfEXBCZE1jG5L51KzKpaffnKH6ok",
+     "icon": "https://sgrs.debot.ai/logo/bafybeigddsc4vqelymhkekngg3ttgl2ab2f7iykr5b3jfuwvjunt7ymytu.png",
+     "mcap": 1878.856787993751
+    }
+   ]
+  },
+  {
+   "name": "Freenet题材抱团抢跑",
+   "desc": "Dexfreener与Freenet同题材扎堆上线，量能集中，资金押注叙事共振，早盘换手极快。",
+   "tokens": [
+    {
+     "symbol": "Dexfreener",
+     "chain": "sol",
+     "ca": "7TUFq4Kod77kSv75mtyuLQjBzHsR4pTmS679fWH7pump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiaczeumcton5ob7lm2pflya4ddry6j6iwc4n2nkfyf2kmwmrnnlhm.png",
+     "mcap": 10603.76867
+    },
+    {
+     "symbol": "Freenet",
+     "chain": "sol",
+     "ca": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+     "icon": "https://sgrs.debot.ai/logo/4ad1dcbccb84d3910ca0bb11aba932e0.webp",
+     "mcap": 228175.86065369815
+    },
     {
      "symbol": "FlyTrader",
      "chain": "sol",
      "ca": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
      "icon": "https://sgrs.debot.ai/logo/e4c88fd6872e039d4dd144a3480b1b8c.webp",
-     "mcap": 57629.12371938003
-    },
-    {
-     "symbol": "CUBAN",
-     "chain": "sol",
-     "ca": "C2mxecfqh5YSVfsnEzGP52dHtPyCbWF8HgX1GCrEpump",
-     "icon": "https://sgrs.debot.ai/logo/82bfd1622ed6d55b5cfc5802abef6816.webp",
-     "mcap": 53415.93148027567
-    },
-    {
-     "symbol": "FMM",
-     "chain": "sol",
-     "ca": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-     "icon": "https://sgrs.debot.ai/logo/fa8675bb4a36a487ff5617a61ff891eb.webp",
-     "mcap": 76275.19199307087
+     "mcap": 164374.16274235997
     }
    ]
   },
   {
-   "name": "古巴自由叙事跨链共振，Solana 与 BSC 同步点火",
-   "desc": "LIBRE 在 Solana 与 BSC 双链同步上线，古巴自由主题引发跨链跟风，资金在两条链上分头接力。",
+   "name": "BSC中文盘集体开火",
+   "desc": "MEMOZ、美绵绵、炫舞银一小时齐发，中文社群羊群效应明显，短时冲量后快速分化。",
    "tokens": [
     {
-     "symbol": "LIBRE",
-     "chain": "sol",
-     "ca": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreifhpvzzqyyrcsecqvkt4jczgsqleoirj5jsxtxzozkgjeuwkzenkm.png",
-     "mcap": 43134.19707810879
+     "symbol": "MEMOZ",
+     "chain": "bsc",
+     "ca": "0x03951dd60cbe6e19658fd86a9edc8c3c0d137777",
+     "icon": "https://sgrs.debot.ai/logo/a8cd842d84e6431d611fbfceb4860382.webp",
+     "mcap": 28579.09816
     },
     {
-     "symbol": "FMM",
-     "chain": "sol",
-     "ca": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-     "icon": "https://sgrs.debot.ai/logo/fa8675bb4a36a487ff5617a61ff891eb.webp",
-     "mcap": 76275.19199307087
+     "symbol": "美绵绵",
+     "chain": "bsc",
+     "ca": "0x3759283d321367af504b5127a7cf9dc0fd6a7777",
+     "icon": "https://cdn.dexscreener.com/cms/images/aEO_WNhWEAT4hiIA?quality=95&size=lg",
+     "mcap": 61970.4917543652
+    },
+    {
+     "symbol": "炫舞银",
+     "chain": "bsc",
+     "ca": "0x36d81ef2d4ecddc95da0e5d2591cc05c7bf77777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeihv25a2ddnk6iibwcu5dixcsarlmock5j43kigcpc4iha22ionuki.png",
+     "mcap": 6284.021882
     }
    ]
   },
   {
-   "name": "BSC 中文盘羊群效应，土味梗批量发酵",
-   "desc": "傻绵绵、许昭、我要一杯等中文土味梗集中上线，BSC 散户羊群跟风，短时成交活跃但持续性存疑。",
+   "name": "ETH老盘余温围猎",
+   "desc": "FUKU与ASTERMAS上线已超20小时仍有量，属于老盘二次拉升，资金在低位围猎补涨。",
    "tokens": [
     {
-     "symbol": "傻绵绵",
+     "symbol": "FUKU",
      "chain": "bsc",
-     "ca": "0x7aad5ff24520f1d455c308751fbbd255598b7777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreigkvjsszcamfokcfokqlbpu36r5ibocbjso23r2khibrssqgwtpmy.webp",
-     "mcap": 41981.103350000005
-    },
-    {
-     "symbol": "许昭",
-     "chain": "bsc",
-     "ca": "0x7bbe960ad794aa9e3cd3caa981bebb398f967777",
-     "icon": "https://sgrs.debot.ai/logo/1aa375777cd81237ce4b460dd75d9ab3.webp",
-     "mcap": 36268.0305
-    },
-    {
-     "symbol": "我要一杯",
-     "chain": "bsc",
-     "ca": "0xfCC265f0fffeF948A5Cf98cD2942846701567777",
-     "icon": "https://cdn.dexscreener.com/cms/images/qy4uo5nOg-0GXjuy?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 51988
-    }
-   ]
-  },
-  {
-   "name": "以太坊老盘回锅，FLOKIMAS 领衔补涨",
-   "desc": "FLOKIMAS 与 ASTERMAS 上线已超一天，成交量仍居前列，属老盘回锅补涨，资金在 ETH 侧做轮动。",
-   "tokens": [
-    {
-     "symbol": "FLOKIMAS",
-     "chain": "bsc",
-     "ca": "0x915ba2df37b30fa5d316321866b19003dc466283",
-     "icon": "https://assets.geckoterminal.com/p8u83xrf8e7sfxqc1889z5cfdzcw",
-     "mcap": 3147480.50915331
+     "ca": "0xea3e3e4e2bd9e7d01987f4e46c729d5fe7883fca",
+     "icon": "https://assets.geckoterminal.com/8vttym3tw9mmuql162xasf7t0s47",
+     "mcap": 8901690.66417478
     },
     {
      "symbol": "ASTERMAS",
      "chain": "bsc",
      "ca": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
-     "icon": "https://assets.geckoterminal.com/gzlm0xkdea08pdvgui7cytoydr65",
-     "mcap": 13305795.8148405
+     "icon": "https://assets.geckoterminal.com/u46yx2s2bhlld2nrkgeaeujdx9vw",
+     "mcap": 10208743.9189063
     }
    ]
   },
   {
-   "name": "PEPE++ 双链复制， meme 接力情绪蔓延",
-   "desc": "PEPE++ 在 ETH 与 Solana 双链同步上线，meme 复制玩法延续，资金在两条链间做价差与接力。",
+   "name": "动物系羊群情绪狂欢",
+   "desc": "火羊、ZEAL、蚊子等动物符号扎堆，BSC与Solana双线开花，情绪驱动为主，追高需谨慎。",
    "tokens": [
     {
-     "symbol": "PEPE++",
+     "symbol": "火羊",
      "chain": "bsc",
-     "ca": "0x145E4Aaf4413DC64c70aD8230E200d62d17D3624",
-     "icon": "https://cdn.dexscreener.com/cms/images/FibfxAT4ibS92ltv?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 170740
+     "ca": "0x27c9b63e13e8b6ac176e26c13a4cfbcaace07777",
+     "icon": "https://sgrs.debot.ai/logo/36466a9cfa7e6c37b46676cd185117f2.webp",
+     "mcap": 8252.270188
     },
     {
-     "symbol": "PEPE++",
+     "symbol": "ZEAL",
+     "chain": "sol",
+     "ca": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
+     "icon": "https://cdn.dexscreener.com/cms/images/asNJXSD_gGQrobSW?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 1174
+    },
+    {
+     "symbol": "蚊子",
      "chain": "bsc",
-     "ca": "0x145E4Aaf4413DC64c70aD8230E200d62d17D3624",
-     "icon": "https://cdn.dexscreener.com/cms/images/FibfxAT4ibS92ltv?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 170740
+     "ca": "0xe925d12e3aedbeee9c58321427d5951d65367777",
+     "icon": "https://sgrs.debot.ai/logo/4e43ac8777053cba5cf01dad9de1f445.png",
+     "mcap": 23312.825520000002
     }
    ]
   },
   {
-   "name": "日系与宗教题材小众试水，BSC 跟风盘零星点火",
-   "desc": "Pyon、BIBLE 等日系与宗教题材小盘试水，BSC 侧 Pyon 跟风上线，资金量小、以试探性点火为主。",
+   "name": "工具类代币接力叙事",
+   "desc": "JELLYT、FMM、GPAD等工具盘陆续上线，资金押注功能型叙事，量能中等但话题延续性强。",
    "tokens": [
     {
-     "symbol": "Pyon",
+     "symbol": "JELLYT",
      "chain": "sol",
-     "ca": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/AYuH7SSBcoj6BjHQ?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 41572
+     "ca": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+     "icon": "https://sgrs.debot.ai/logo/6dbd1c7c9b720dbaa8df71376352c94f.webp",
+     "mcap": 259630.00165665054
     },
     {
-     "symbol": "BIBLE",
+     "symbol": "FMM",
      "chain": "sol",
-     "ca": "3bu2JcFLAnrDNM4HeXR33TEHqBV2aGpYEFN4K1H6pump",
-     "icon": "https://sgrs.debot.ai/logo/ad54ada3bb6f2943cb384a5c434b937f.webp",
-     "mcap": 16951.221818607886
+     "ca": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
+     "icon": "https://sgrs.debot.ai/logo/fa8675bb4a36a487ff5617a61ff891eb.webp",
+     "mcap": 43608.015779583046
     },
     {
-     "symbol": "Pyon",
-     "chain": "sol",
-     "ca": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/AYuH7SSBcoj6BjHQ?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 41572
+     "symbol": "GPAD",
+     "chain": "bsc",
+     "ca": "0xe7aFE9b928A564b8af81A453CCa0CAf9ad91991E",
+     "icon": "https://cdn.dexscreener.com/cms/images/a6WjmD8DSgmZ4p0n?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 20871
     }
    ]
   }
