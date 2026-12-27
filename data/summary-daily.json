@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T10:01:49.305397+08:00",
+ "generated_at": "2026-12-27T15:02:15.010430+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,24 +54,88 @@
      "mcap": 19177
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 4
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 2
+    },
+    {
+     "text": "#$BabyGrok 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Bhutanese",
+     "chain": "bsc",
+     "ca": "0x81cb6990b8c5f8888ff1b1a04183efb651867777",
+     "hits": 2,
+     "mcap": 78602
+    },
+    {
+     "symbol": "$BabyGrok",
+     "chain": "sol",
+     "ca": "2L6Zx6dHWsDMya78DryRkpM2EorziUHDm2iXySWRpump",
+     "hits": 2,
+     "mcap": 12350.13
+    },
+    {
+     "symbol": "$QPUMP",
+     "chain": "sol",
+     "ca": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
+     "hits": 1,
+     "icon": "https://cdn.dexscreener.com/cms/images/E8hYqUhcKQt_i6v4?width=800&height=800&quality=95&format=auto",
+     "mcap": 5012
+    }
+   ]
   }
  },
  "tags": [
   {
+   "text": "#动物Meme持续发酵",
+   "coin_symbol": "$七",
+   "coin_ca": "0x55e66e4c4ea425cda2e7a3d8a46f911a8c577777",
+   "coin_chain": "bsc"
+  },
+  {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$量子狗",
+   "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$QPUMP",
-   "coin_ca": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
-   "coin_chain": "sol"
+   "coin_symbol": "$量子狗",
+   "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+   "coin_chain": "bsc"
   }
  ],
  "history": {
   "2026-12-27": {
    "tags": [
     {
+     "text": "#动物Meme持续发酵",
+     "coin_symbol": "$七",
+     "coin_ca": "0x55e66e4c4ea425cda2e7a3d8a46f911a8c577777",
+     "coin_chain": "bsc"
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$量子狗",
+     "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$QPUMP",
-     "coin_ca": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
-     "coin_chain": "sol"
+     "coin_symbol": "$量子狗",
+     "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "coin_chain": "bsc"
     }
    ],
    "morning": [
