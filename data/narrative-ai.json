@@ -1,138 +1,159 @@
 {
- "updated_at": "2026-12-27T15:01:43.676+08:00",
+ "updated_at": "2026-12-27T22:02:00.076+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "量子狗带飞BSC狗系",
-   "desc": "上线仅17分钟、成交量破500万，量子狗把BSC狗系情绪重新点燃，资金疯狂抢跑，连带同名的量子猫、七一起被抬起来。",
+   "name": "Solana 五千万级抢跑新盘",
+   "desc": "上线不到一小时就冲到数千万量级，早期地址密集抢筹，资金在开盘窗口内快速换手。",
+   "tokens": [
+    {
+     "symbol": "IRA",
+     "chain": "sol",
+     "ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/hDL5q3grk_fURijj?quality=95&size=lg",
+     "mcap": 9631.442323530518
+    },
+    {
+     "symbol": "XPAIR",
+     "chain": "sol",
+     "ca": "Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump",
+     "icon": "https://sgrs.debot.ai/logo/7fbb8d6958b985ae75bbbc750ebf17e7.webp",
+     "mcap": 38202.543358436815
+    },
+    {
+     "symbol": "QAC",
+     "chain": "sol",
+     "ca": "7BD5wqcubr4ocT6X9Y4z8dPUJDKk47EzfYwM7gTvpump",
+     "icon": "https://sgrs.debot.ai/logo/QmbMLH6k661uaaE2rDKBEPCurcgSTCZswjcgWthqjNPYDB.png",
+     "mcap": 7342.350994904144
+    }
+   ]
+  },
+  {
+   "name": "BSC 羊年吉祥物集体狂欢",
+   "desc": "春晚吉祥物叠加羊年彩头，中文盘批量点火，散户跟风接力，成交额迅速堆高。",
+   "tokens": [
+    {
+     "symbol": "善美祥",
+     "chain": "bsc",
+     "ca": "0x24370adf0326a4261c92a3d2c173fa9062d8ffff",
+     "icon": "https://cdn.dexscreener.com/cms/images/0cgZBDMk_erRa4C3?quality=95&size=lg",
+     "mcap": 297998.64547000645
+    },
+    {
+     "symbol": "羊羊得亿",
+     "chain": "bsc",
+     "ca": "0xaa03c05fc485acbc72880d8f480e6f0b58387777",
+     "icon": "https://sgrs.debot.ai/logo/81b1fd7d0af67be66787070d7e963e75.webp",
+     "mcap": 24383.644080000002
+    },
+    {
+     "symbol": "安羊你啊",
+     "chain": "bsc",
+     "ca": "0x0e54a2b3dd301f8d4b7e239e4f639fa4eee77777",
+     "icon": "https://sgrs.debot.ai/logo/751b6285f050ad1a9fec004c5144574e.webp",
+     "mcap": 4940.936267
+    }
+   ]
+  },
+  {
+   "name": "AI 与量子概念批量点火",
+   "desc": "量子、AI 叙事被反复套用，BSC 与 Solana 同步起盘，资金追逐新符号而非基本面。",
    "tokens": [
     {
      "symbol": "量子狗",
      "chain": "bsc",
      "ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-     "icon": "https://sgrs.debot.ai/logo/cb4872caf09e4e328a168f5229809204.png",
-     "mcap": 93681.15845
+     "icon": "https://sgrs.debot.ai/logo/535257a6cc4d7144934f69b73d78b422.webp",
+     "mcap": 244767.89239999998
     },
     {
-     "symbol": "量子猫",
-     "chain": "bsc",
-     "ca": "0x6038cb05addb5cf78edec23aa734b593c0867777",
-     "icon": "https://sgrs.debot.ai/logo/4f38e9dadd96f2b65ee03679f1bcdc15.webp",
-     "mcap": 11824.85419
+     "symbol": "QAC",
+     "chain": "sol",
+     "ca": "7BD5wqcubr4ocT6X9Y4z8dPUJDKk47EzfYwM7gTvpump",
+     "icon": "https://sgrs.debot.ai/logo/QmbMLH6k661uaaE2rDKBEPCurcgSTCZswjcgWthqjNPYDB.png",
+     "mcap": 7342.350994904144
     },
     {
-     "symbol": "七",
+     "symbol": "AIBURN",
      "chain": "bsc",
-     "ca": "0xddaf5363911af523816e186b9e81e99be7ca7777",
-     "icon": "https://sgrs.debot.ai/logo/9514a09831cf14b718c22c5de7b98669.png",
-     "mcap": 15448.888909999998
+     "ca": "0xBe12d16c2d8e7C04C4a7CED17195509347D67777",
+     "icon": "https://cdn.dexscreener.com/cms/images/GN8DsStNUn4mcz_w?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 2764
     }
    ]
   },
   {
-   "name": "Solana猫头鹰与海豹的动物狂欢",
-   "desc": "Baby Hedwig以678万量领跑，Rogalik The Seal、mewzilla接力，动物系在Solana形成抱团效应，散户FOMO追高。",
+   "name": "以太坊老币回炉再造",
+   "desc": "ETH 链上一批低价 meme 重新活跃，成交量集中在少数几个符号，资金抱团做短线。",
+   "tokens": [
+    {
+     "symbol": "PEPEX",
+     "chain": "bsc",
+     "ca": "0x527466a950b89585a3cde35f79b01a29312fb9ff",
+     "icon": "https://assets.geckoterminal.com/wenb07kht4atn5dgbaemxh8hrefq",
+     "mcap": 2551967.19013987
+    },
+    {
+     "symbol": "FINE",
+     "chain": "bsc",
+     "ca": "0x36bac0fbac38696274d660ead92a17a69a8264fc",
+     "icon": "https://assets.geckoterminal.com/g90o128iomq7kih4zwdfrne38uw7",
+     "mcap": 1243072.92862617
+    },
+    {
+     "symbol": "P3P3",
+     "chain": "bsc",
+     "ca": "0x42e1e9b51fd5233af6a4dae21d3d34ffbb51fa08",
+     "icon": "https://assets.geckoterminal.com/icei79o8kns8ux4btfe6mloocybc",
+     "mcap": 1080058.32997018
+    }
+   ]
+  },
+  {
+   "name": "Robinhood 名人账户蹭热度",
+   "desc": "名人相关符号在 Robinhood 链上快速上线，量能不大但话题性强，属于事件驱动型短炒。",
+   "tokens": [
+    {
+     "symbol": "OLIVIA",
+     "chain": "rb",
+     "ca": "0x7ebde78c3a7e264e516e03a4dfbde9b702631e18",
+     "icon": "https://sgrs.debot.ai/logo/bafkreicr7ag43bhiuolia2y4w3aqaabsosxoulnlphkclrrkmwr6xvwwcq.webp",
+     "mcap": 23633.74239
+    },
+    {
+     "symbol": "IRA",
+     "chain": "sol",
+     "ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/hDL5q3grk_fURijj?quality=95&size=lg",
+     "mcap": 9631.442323530518
+    }
+   ]
+  },
+  {
+   "name": "动物系与极简符号的围猎",
+   "desc": "猫狗鸟等动物符号继续被批量复制，配合极简数字命名，靠低门槛吸引链上猎手。",
    "tokens": [
     {
      "symbol": "Hedwig",
      "chain": "sol",
      "ca": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
      "icon": "https://sgrs.debot.ai/logo/1e6073e3c4f51783bcd6f7f6a8e41074.webp",
-     "mcap": 202484.66503568945
-    },
-    {
-     "symbol": "Rogalik",
-     "chain": "sol",
-     "ca": "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/fuM-V5hTB4wM8M0g?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 113494
+     "mcap": 511703.1550416247
     },
     {
      "symbol": "mewzilla",
      "chain": "sol",
      "ca": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/Qi8TBpHYFsFjGdz-?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 17173
-    }
-   ]
-  },
-  {
-   "name": "特朗普概念币轮番上桌",
-   "desc": "TrumpIRA上线13分钟就冲到163万，Trump $250紧随其后，名人账户叙事在Solana持续发酵，资金快进快出。",
-   "tokens": [
-    {
-     "symbol": "TrumpIRA",
-     "chain": "sol",
-     "ca": "3fEhGJT8Py4ro8af4pJjGRrc5D5uohVPtxshGeMJpump",
-     "icon": "https://sgrs.debot.ai/logo/0d79946da54d60ee99f6932479be59e9.webp",
-     "mcap": 11106.18462
+     "icon": "Qi8TBpHYFsFjGdz-",
+     "mcap": 35945
     },
     {
-     "symbol": "250",
-     "chain": "sol",
-     "ca": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump",
-     "icon": "aAS1jMA_fxUGZhk7",
-     "mcap": 1295
-    }
-   ]
-  },
-  {
-   "name": "SOMETHING与EARLY早鸟抢跑",
-   "desc": "两个上线1小时的Solana新币双双破300万量，名字自带“早”和“某物”的模糊感，吸引早鸟盘批量点火。",
-   "tokens": [
-    {
-     "symbol": "SOMETHING",
-     "chain": "sol",
-     "ca": "2wmNDUsLPxA7YaXwuDbLSNoQUGik8HmpprjGVmPipump",
-     "icon": "https://sgrs.debot.ai/logo/1d792280379c55921815493b7179b04d.webp",
-     "mcap": 1677.3161346203913
-    },
-    {
-     "symbol": "EARLY",
-     "chain": "sol",
-     "ca": "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/pNMFoF3cR3YImeiQ?quality=95&size=lg",
-     "mcap": 4583.010649971787
-    }
-   ]
-  },
-  {
-   "name": "不丹与正念之城的文化题材",
-   "desc": "Bhutanese以218万量领衔，GMC格勒普正念之城跟涨，BSC上出现文化/地名系小盘，资金试探性接力。",
-   "tokens": [
-    {
-     "symbol": "Bhutanese",
+     "symbol": "1",
      "chain": "bsc",
-     "ca": "0x81cb6990b8c5f8888ff1b1a04183efb651867777",
-     "icon": "https://sgrs.debot.ai/logo/a46b7eeb43aac4916bb475e551406944.webp",
-     "mcap": 91585.22725
-    },
-    {
-     "symbol": "GMC",
-     "chain": "bsc",
-     "ca": "0xe81440043716426d2c87806c1d8c5023700cffff",
-     "icon": "https://sgrs.debot.ai/logo/8c0798d26a241f6858478ac6e02d2523.webp",
-     "mcap": 5360.374
-    }
-   ]
-  },
-  {
-   "name": "一美元与一SOL的价值梗",
-   "desc": "1PILLY和1SOL用“一美元/一SOL”做梗，上线数小时仍有百万级成交，属于老梗新炒的慢热型资金盘。",
-   "tokens": [
-    {
-     "symbol": "1PILLY",
-     "chain": "sol",
-     "ca": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
-     "icon": "48k2KeDE7z3BK-wI",
-     "mcap": 1427
-    },
-    {
-     "symbol": "1SOL",
-     "chain": "sol",
-     "ca": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
-     "icon": "4j8wowPziHNhQfor",
-     "mcap": 2232
+     "ca": "0x7fe935a5074a420a2a95443198d0ae4eed2cbde9",
+     "icon": "https://assets.geckoterminal.com/uatjgg6kqrvvy6awe7hhw888r0rn",
+     "mcap": 2072993.68
     }
    ]
   }
