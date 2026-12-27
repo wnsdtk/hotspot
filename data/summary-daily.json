@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T15:02:15.010430+08:00",
+ "generated_at": "2026-12-27T22:02:33.991510+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -94,48 +94,90 @@
      "mcap": 5012
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 3
+    },
+    {
+     "text": "#$ETF500 马斯克提及发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$NeMo 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$量子狗",
+     "chain": "bsc",
+     "ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "hits": 6,
+     "icon": "https://cdn.dexscreener.com/cms/images/u7mUiiqmuxgRwtzT?width=800&height=800&quality=95&format=auto",
+     "mcap": 247042
+    },
+    {
+     "symbol": "$PQA",
+     "chain": "bsc",
+     "ca": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/0xo1PNrJmsprqJzp?width=800&height=800&quality=95&format=auto",
+     "mcap": 185994
+    },
+    {
+     "symbol": "$BQC",
+     "chain": "bsc",
+     "ca": "0x39910c31b1b4a9ade424ac65a6bc162f52ab7777",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/PgH6KS6bpfIgpzc5?width=800&height=800&quality=95&format=auto",
+     "mcap": 16181
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$七",
-   "coin_ca": "0x55e66e4c4ea425cda2e7a3d8a46f911a8c577777",
-   "coin_chain": "bsc"
-  },
-  {
-   "text": "#BSC链新币最密集",
-   "coin_symbol": "$量子狗",
-   "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-   "coin_chain": "bsc"
+   "text": "#$IRA 同名代币",
+   "coin_symbol": "$IRA",
+   "coin_ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+   "coin_chain": "sol"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$量子狗",
-   "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-   "coin_chain": "bsc"
+   "coin_symbol": "$IRA",
+   "coin_ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+   "coin_chain": "sol"
   }
  ],
  "history": {
   "2026-12-27": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$七",
-     "coin_ca": "0x55e66e4c4ea425cda2e7a3d8a46f911a8c577777",
-     "coin_chain": "bsc"
-    },
-    {
-     "text": "#BSC链新币最密集",
-     "coin_symbol": "$量子狗",
-     "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-     "coin_chain": "bsc"
+     "text": "#$IRA 同名代币",
+     "coin_symbol": "$IRA",
+     "coin_ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+     "coin_chain": "sol"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$量子狗",
-     "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-     "coin_chain": "bsc"
+     "coin_symbol": "$IRA",
+     "coin_ca": "JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump",
+     "coin_chain": "sol"
     }
    ],
    "morning": [
@@ -164,7 +206,32 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 6
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 3
+    },
+    {
+     "text": "#$ETF500 马斯克提及发酵",
+     "hits": 1
+    },
+    {
+     "text": "#$NeMo 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
