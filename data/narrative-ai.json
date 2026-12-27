@@ -1,159 +1,124 @@
 {
- "updated_at": "2026-12-26T22:02:28.997+08:00",
+ "updated_at": "2026-12-27T10:01:12.811+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新盘批量点火",
-   "desc": "半小时内连开多盘，SHEEP、SCREENR上线即冲量，资金在Solana上抢前排，典型早鸟接力。",
+   "name": "Solana 开盘即爆量",
+   "desc": "两小时前上的 QPUMP 和 IF 直接冲上成交量榜首，资金追新不追老，早鸟盘抢筹情绪拉满。",
    "tokens": [
     {
-     "symbol": "SHEEP",
+     "symbol": "QPUMP",
      "chain": "sol",
-     "ca": "CXc7m6zUR6ZgPUqNMaa5K275C8hvsvsVv9ZavnHFpump",
-     "icon": "https://sgrs.debot.ai/logo/b42b3a4c4f7252874d6ebeef40374910.webp",
-     "mcap": 3182.877342145938
+     "ca": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
+     "icon": "https://sgrs.debot.ai/logo/bafybeied7avu7ptrj6ktjxnko67ypvzer3otum7z77pvp734o4jxgeztby.png",
+     "mcap": 91839.11369695768
     },
     {
-     "symbol": "SCREENR",
+     "symbol": "IF",
      "chain": "sol",
-     "ca": "5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump",
-     "icon": "https://sgrs.debot.ai/logo/0832f3cfdb71ce7fb621a977498b79c6.webp",
-     "mcap": 10656.722379999914
-    },
-    {
-     "symbol": "call",
-     "chain": "sol",
-     "ca": "5AJffwq1UhRBGkwjdfEXBCZE1jG5L51KzKpaffnKH6ok",
-     "icon": "https://sgrs.debot.ai/logo/bafybeigddsc4vqelymhkekngg3ttgl2ab2f7iykr5b3jfuwvjunt7ymytu.png",
-     "mcap": 1878.856787993751
+     "ca": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump",
+     "icon": "https://sgrs.debot.ai/logo/114c4e058792a3e3041d330524e02841.webp",
+     "mcap": 21690.133717966764
     }
    ]
   },
   {
-   "name": "Freenet题材抱团抢跑",
-   "desc": "Dexfreener与Freenet同题材扎堆上线，量能集中，资金押注叙事共振，早盘换手极快。",
+   "name": "BSC 政策题材围猎",
+   "desc": "GMC 和 Takin 都蹭不丹国家叙事，17 小时前上的 GMC 还能撑住 400 万量，说明有资金在赌地缘题材。",
    "tokens": [
     {
-     "symbol": "Dexfreener",
-     "chain": "sol",
-     "ca": "7TUFq4Kod77kSv75mtyuLQjBzHsR4pTmS679fWH7pump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreiaczeumcton5ob7lm2pflya4ddry6j6iwc4n2nkfyf2kmwmrnnlhm.png",
-     "mcap": 10603.76867
+     "symbol": "GMC",
+     "chain": "bsc",
+     "ca": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
+     "icon": "https://sgrs.debot.ai/logo/66fe132a1119294f2a7c9b1cdc12a777.webp",
+     "mcap": 905343.1116000001
     },
     {
-     "symbol": "Freenet",
+     "symbol": "Takin",
+     "chain": "bsc",
+     "ca": "0xa86faec5755c02bb7593e13e18f91e31bd1d7777",
+     "icon": "https://sgrs.debot.ai/logo/f79d6d905a01970700972774eef29806.webp",
+     "mcap": 16365.272429999999
+    }
+   ]
+  },
+  {
+   "name": "哈利波特梗批量点火",
+   "desc": "HOLDR 和 HARRY 几乎同时上线，半小时内各自砸出 200 万以上成交量，典型的 Solana 短时接力。",
+   "tokens": [
+    {
+     "symbol": "HOLDR",
      "chain": "sol",
-     "ca": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-     "icon": "https://sgrs.debot.ai/logo/4ad1dcbccb84d3910ca0bb11aba932e0.webp",
-     "mcap": 228175.86065369815
+     "ca": "CRHGayLNbAyd6z1AHNsuaRQ3HNbUXeRExNJ3gp4Vpump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreidonbam4vpatzzgd4xh6jgidjhulfqujdbju7ajglpdnaoxo6jx3m.png",
+     "mcap": 31954.26722231748
+    },
+    {
+     "symbol": "HARRY",
+     "chain": "sol",
+     "ca": "4ccfNJ8hrM5o2PSrZ74L4bjGDBBCKKvWvXfZ1DGNpump",
+     "icon": "https://sgrs.debot.ai/logo/08b0e36babaf659544244cf1204b5431.webp",
+     "mcap": 3775.1052501182303
+    }
+   ]
+  },
+  {
+   "name": "做市商叙事蹭热度",
+   "desc": "BMM 打着做市旗号上线一小时冲到 138 万，FlyTrader 也在跟，资金在赌“工具类 meme”的想象空间。",
+   "tokens": [
+    {
+     "symbol": "BMM",
+     "chain": "sol",
+     "ca": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES",
+     "icon": "https://cdn.dexscreener.com/cms/images/yQB0flsiMgG1NFMc?quality=95&size=lg",
+     "mcap": 4668.283735158936
     },
     {
      "symbol": "FlyTrader",
      "chain": "sol",
      "ca": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
      "icon": "https://sgrs.debot.ai/logo/e4c88fd6872e039d4dd144a3480b1b8c.webp",
-     "mcap": 164374.16274235997
+     "mcap": 54194.36672095758
     }
    ]
   },
   {
-   "name": "BSC中文盘集体开火",
-   "desc": "MEMOZ、美绵绵、炫舞银一小时齐发，中文社群羊群效应明显，短时冲量后快速分化。",
+   "name": "中文盘 BSC 羊群效应",
+   "desc": "女兒和美绵绵都是中文名，量不大但持续有单，BSC 中文群落习惯性抱团，小资金试盘为主。",
    "tokens": [
     {
-     "symbol": "MEMOZ",
+     "symbol": "女兒",
      "chain": "bsc",
-     "ca": "0x03951dd60cbe6e19658fd86a9edc8c3c0d137777",
-     "icon": "https://sgrs.debot.ai/logo/a8cd842d84e6431d611fbfceb4860382.webp",
-     "mcap": 28579.09816
+     "ca": "0x354a7de2fd26513749d454264bf5cea636f37777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreie3fcles3zu2kmuqja5c6t4bwgc7o4fjjqx52mspsb7arwgwighdq.png",
+     "mcap": 129740.9158
     },
     {
      "symbol": "美绵绵",
      "chain": "bsc",
      "ca": "0x3759283d321367af504b5127a7cf9dc0fd6a7777",
-     "icon": "https://cdn.dexscreener.com/cms/images/aEO_WNhWEAT4hiIA?quality=95&size=lg",
-     "mcap": 61970.4917543652
-    },
-    {
-     "symbol": "炫舞银",
-     "chain": "bsc",
-     "ca": "0x36d81ef2d4ecddc95da0e5d2591cc05c7bf77777",
-     "icon": "https://sgrs.debot.ai/logo/bafybeihv25a2ddnk6iibwcu5dixcsarlmock5j43kigcpc4iha22ionuki.png",
-     "mcap": 6284.021882
+     "icon": "https://cdn.dexscreener.com/cms/images/aEO_WNhWEAT4hiIA?width=800&height=800&quality=95&format=auto",
+     "mcap": 9032.57249446
     }
    ]
   },
   {
-   "name": "ETH老盘余温围猎",
-   "desc": "FUKU与ASTERMAS上线已超20小时仍有量，属于老盘二次拉升，资金在低位围猎补涨。",
+   "name": "名人账户题材回潮",
+   "desc": "Trump $250 和 3dDamien 都挂名人/事件标签，4 小时左右还能维持 40 万量，属于情绪派短线博弈。",
    "tokens": [
     {
-     "symbol": "FUKU",
-     "chain": "bsc",
-     "ca": "0xea3e3e4e2bd9e7d01987f4e46c729d5fe7883fca",
-     "icon": "https://assets.geckoterminal.com/8vttym3tw9mmuql162xasf7t0s47",
-     "mcap": 8901690.66417478
-    },
-    {
-     "symbol": "ASTERMAS",
-     "chain": "bsc",
-     "ca": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
-     "icon": "https://assets.geckoterminal.com/u46yx2s2bhlld2nrkgeaeujdx9vw",
-     "mcap": 10208743.9189063
-    }
-   ]
-  },
-  {
-   "name": "动物系羊群情绪狂欢",
-   "desc": "火羊、ZEAL、蚊子等动物符号扎堆，BSC与Solana双线开花，情绪驱动为主，追高需谨慎。",
-   "tokens": [
-    {
-     "symbol": "火羊",
-     "chain": "bsc",
-     "ca": "0x27c9b63e13e8b6ac176e26c13a4cfbcaace07777",
-     "icon": "https://sgrs.debot.ai/logo/36466a9cfa7e6c37b46676cd185117f2.webp",
-     "mcap": 8252.270188
-    },
-    {
-     "symbol": "ZEAL",
+     "symbol": "250",
      "chain": "sol",
-     "ca": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/asNJXSD_gGQrobSW?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1174
+     "ca": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump",
+     "icon": "aAS1jMA_fxUGZhk7",
+     "mcap": 1327
     },
     {
-     "symbol": "蚊子",
-     "chain": "bsc",
-     "ca": "0xe925d12e3aedbeee9c58321427d5951d65367777",
-     "icon": "https://sgrs.debot.ai/logo/4e43ac8777053cba5cf01dad9de1f445.png",
-     "mcap": 23312.825520000002
-    }
-   ]
-  },
-  {
-   "name": "工具类代币接力叙事",
-   "desc": "JELLYT、FMM、GPAD等工具盘陆续上线，资金押注功能型叙事，量能中等但话题延续性强。",
-   "tokens": [
-    {
-     "symbol": "JELLYT",
+     "symbol": "3DDAMIEN",
      "chain": "sol",
-     "ca": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-     "icon": "https://sgrs.debot.ai/logo/6dbd1c7c9b720dbaa8df71376352c94f.webp",
-     "mcap": 259630.00165665054
-    },
-    {
-     "symbol": "FMM",
-     "chain": "sol",
-     "ca": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-     "icon": "https://sgrs.debot.ai/logo/fa8675bb4a36a487ff5617a61ff891eb.webp",
-     "mcap": 43608.015779583046
-    },
-    {
-     "symbol": "GPAD",
-     "chain": "bsc",
-     "ca": "0xe7aFE9b928A564b8af81A453CCa0CAf9ad91991E",
-     "icon": "https://cdn.dexscreener.com/cms/images/a6WjmD8DSgmZ4p0n?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 20871
+     "ca": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/9Ho2tFx6b267qgAL?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 31200
     }
    ]
   }
