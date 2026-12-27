@@ -1,124 +1,138 @@
 {
- "updated_at": "2026-12-27T10:01:12.811+08:00",
+ "updated_at": "2026-12-27T15:01:43.676+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 开盘即爆量",
-   "desc": "两小时前上的 QPUMP 和 IF 直接冲上成交量榜首，资金追新不追老，早鸟盘抢筹情绪拉满。",
+   "name": "量子狗带飞BSC狗系",
+   "desc": "上线仅17分钟、成交量破500万，量子狗把BSC狗系情绪重新点燃，资金疯狂抢跑，连带同名的量子猫、七一起被抬起来。",
    "tokens": [
     {
-     "symbol": "QPUMP",
-     "chain": "sol",
-     "ca": "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK",
-     "icon": "https://sgrs.debot.ai/logo/bafybeied7avu7ptrj6ktjxnko67ypvzer3otum7z77pvp734o4jxgeztby.png",
-     "mcap": 91839.11369695768
-    },
-    {
-     "symbol": "IF",
-     "chain": "sol",
-     "ca": "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump",
-     "icon": "https://sgrs.debot.ai/logo/114c4e058792a3e3041d330524e02841.webp",
-     "mcap": 21690.133717966764
-    }
-   ]
-  },
-  {
-   "name": "BSC 政策题材围猎",
-   "desc": "GMC 和 Takin 都蹭不丹国家叙事，17 小时前上的 GMC 还能撑住 400 万量，说明有资金在赌地缘题材。",
-   "tokens": [
-    {
-     "symbol": "GMC",
+     "symbol": "量子狗",
      "chain": "bsc",
-     "ca": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
-     "icon": "https://sgrs.debot.ai/logo/66fe132a1119294f2a7c9b1cdc12a777.webp",
-     "mcap": 905343.1116000001
+     "ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "icon": "https://sgrs.debot.ai/logo/cb4872caf09e4e328a168f5229809204.png",
+     "mcap": 93681.15845
     },
     {
-     "symbol": "Takin",
+     "symbol": "量子猫",
      "chain": "bsc",
-     "ca": "0xa86faec5755c02bb7593e13e18f91e31bd1d7777",
-     "icon": "https://sgrs.debot.ai/logo/f79d6d905a01970700972774eef29806.webp",
-     "mcap": 16365.272429999999
-    }
-   ]
-  },
-  {
-   "name": "哈利波特梗批量点火",
-   "desc": "HOLDR 和 HARRY 几乎同时上线，半小时内各自砸出 200 万以上成交量，典型的 Solana 短时接力。",
-   "tokens": [
-    {
-     "symbol": "HOLDR",
-     "chain": "sol",
-     "ca": "CRHGayLNbAyd6z1AHNsuaRQ3HNbUXeRExNJ3gp4Vpump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreidonbam4vpatzzgd4xh6jgidjhulfqujdbju7ajglpdnaoxo6jx3m.png",
-     "mcap": 31954.26722231748
+     "ca": "0x6038cb05addb5cf78edec23aa734b593c0867777",
+     "icon": "https://sgrs.debot.ai/logo/4f38e9dadd96f2b65ee03679f1bcdc15.webp",
+     "mcap": 11824.85419
     },
     {
-     "symbol": "HARRY",
-     "chain": "sol",
-     "ca": "4ccfNJ8hrM5o2PSrZ74L4bjGDBBCKKvWvXfZ1DGNpump",
-     "icon": "https://sgrs.debot.ai/logo/08b0e36babaf659544244cf1204b5431.webp",
-     "mcap": 3775.1052501182303
-    }
-   ]
-  },
-  {
-   "name": "做市商叙事蹭热度",
-   "desc": "BMM 打着做市旗号上线一小时冲到 138 万，FlyTrader 也在跟，资金在赌“工具类 meme”的想象空间。",
-   "tokens": [
-    {
-     "symbol": "BMM",
-     "chain": "sol",
-     "ca": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES",
-     "icon": "https://cdn.dexscreener.com/cms/images/yQB0flsiMgG1NFMc?quality=95&size=lg",
-     "mcap": 4668.283735158936
-    },
-    {
-     "symbol": "FlyTrader",
-     "chain": "sol",
-     "ca": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-     "icon": "https://sgrs.debot.ai/logo/e4c88fd6872e039d4dd144a3480b1b8c.webp",
-     "mcap": 54194.36672095758
-    }
-   ]
-  },
-  {
-   "name": "中文盘 BSC 羊群效应",
-   "desc": "女兒和美绵绵都是中文名，量不大但持续有单，BSC 中文群落习惯性抱团，小资金试盘为主。",
-   "tokens": [
-    {
-     "symbol": "女兒",
+     "symbol": "七",
      "chain": "bsc",
-     "ca": "0x354a7de2fd26513749d454264bf5cea636f37777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreie3fcles3zu2kmuqja5c6t4bwgc7o4fjjqx52mspsb7arwgwighdq.png",
-     "mcap": 129740.9158
-    },
-    {
-     "symbol": "美绵绵",
-     "chain": "bsc",
-     "ca": "0x3759283d321367af504b5127a7cf9dc0fd6a7777",
-     "icon": "https://cdn.dexscreener.com/cms/images/aEO_WNhWEAT4hiIA?width=800&height=800&quality=95&format=auto",
-     "mcap": 9032.57249446
+     "ca": "0xddaf5363911af523816e186b9e81e99be7ca7777",
+     "icon": "https://sgrs.debot.ai/logo/9514a09831cf14b718c22c5de7b98669.png",
+     "mcap": 15448.888909999998
     }
    ]
   },
   {
-   "name": "名人账户题材回潮",
-   "desc": "Trump $250 和 3dDamien 都挂名人/事件标签，4 小时左右还能维持 40 万量，属于情绪派短线博弈。",
+   "name": "Solana猫头鹰与海豹的动物狂欢",
+   "desc": "Baby Hedwig以678万量领跑，Rogalik The Seal、mewzilla接力，动物系在Solana形成抱团效应，散户FOMO追高。",
    "tokens": [
+    {
+     "symbol": "Hedwig",
+     "chain": "sol",
+     "ca": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+     "icon": "https://sgrs.debot.ai/logo/1e6073e3c4f51783bcd6f7f6a8e41074.webp",
+     "mcap": 202484.66503568945
+    },
+    {
+     "symbol": "Rogalik",
+     "chain": "sol",
+     "ca": "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/fuM-V5hTB4wM8M0g?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 113494
+    },
+    {
+     "symbol": "mewzilla",
+     "chain": "sol",
+     "ca": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/Qi8TBpHYFsFjGdz-?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 17173
+    }
+   ]
+  },
+  {
+   "name": "特朗普概念币轮番上桌",
+   "desc": "TrumpIRA上线13分钟就冲到163万，Trump $250紧随其后，名人账户叙事在Solana持续发酵，资金快进快出。",
+   "tokens": [
+    {
+     "symbol": "TrumpIRA",
+     "chain": "sol",
+     "ca": "3fEhGJT8Py4ro8af4pJjGRrc5D5uohVPtxshGeMJpump",
+     "icon": "https://sgrs.debot.ai/logo/0d79946da54d60ee99f6932479be59e9.webp",
+     "mcap": 11106.18462
+    },
     {
      "symbol": "250",
      "chain": "sol",
      "ca": "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump",
      "icon": "aAS1jMA_fxUGZhk7",
-     "mcap": 1327
+     "mcap": 1295
+    }
+   ]
+  },
+  {
+   "name": "SOMETHING与EARLY早鸟抢跑",
+   "desc": "两个上线1小时的Solana新币双双破300万量，名字自带“早”和“某物”的模糊感，吸引早鸟盘批量点火。",
+   "tokens": [
+    {
+     "symbol": "SOMETHING",
+     "chain": "sol",
+     "ca": "2wmNDUsLPxA7YaXwuDbLSNoQUGik8HmpprjGVmPipump",
+     "icon": "https://sgrs.debot.ai/logo/1d792280379c55921815493b7179b04d.webp",
+     "mcap": 1677.3161346203913
     },
     {
-     "symbol": "3DDAMIEN",
+     "symbol": "EARLY",
      "chain": "sol",
-     "ca": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/9Ho2tFx6b267qgAL?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 31200
+     "ca": "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/pNMFoF3cR3YImeiQ?quality=95&size=lg",
+     "mcap": 4583.010649971787
+    }
+   ]
+  },
+  {
+   "name": "不丹与正念之城的文化题材",
+   "desc": "Bhutanese以218万量领衔，GMC格勒普正念之城跟涨，BSC上出现文化/地名系小盘，资金试探性接力。",
+   "tokens": [
+    {
+     "symbol": "Bhutanese",
+     "chain": "bsc",
+     "ca": "0x81cb6990b8c5f8888ff1b1a04183efb651867777",
+     "icon": "https://sgrs.debot.ai/logo/a46b7eeb43aac4916bb475e551406944.webp",
+     "mcap": 91585.22725
+    },
+    {
+     "symbol": "GMC",
+     "chain": "bsc",
+     "ca": "0xe81440043716426d2c87806c1d8c5023700cffff",
+     "icon": "https://sgrs.debot.ai/logo/8c0798d26a241f6858478ac6e02d2523.webp",
+     "mcap": 5360.374
+    }
+   ]
+  },
+  {
+   "name": "一美元与一SOL的价值梗",
+   "desc": "1PILLY和1SOL用“一美元/一SOL”做梗，上线数小时仍有百万级成交，属于老梗新炒的慢热型资金盘。",
+   "tokens": [
+    {
+     "symbol": "1PILLY",
+     "chain": "sol",
+     "ca": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+     "icon": "48k2KeDE7z3BK-wI",
+     "mcap": 1427
+    },
+    {
+     "symbol": "1SOL",
+     "chain": "sol",
+     "ca": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
+     "icon": "4j8wowPziHNhQfor",
+     "mcap": 2232
     }
    ]
   }
