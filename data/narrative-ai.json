@@ -1,152 +1,166 @@
 {
- "updated_at": "2026-12-28T15:04:28.925+08:00",
+ "updated_at": "2026-12-28T22:03:55.843+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "教皇狗双链同步围猎",
-   "desc": "Solana与BSC同分钟上线同名盘，10小时和42分钟分别吸金7200K与7000K，跨链资金同步抢跑。",
+   "name": "Solana 新盘扎堆抢跑",
+   "desc": "一小时内连上多个高量盘，NORA、cord 首小时即破 4000K，资金像抢跑一样往新合约里冲。",
    "tokens": [
     {
-     "symbol": "Max",
+     "symbol": "NORA",
      "chain": "sol",
-     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-     "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
-     "mcap": 362100.6033686871
+     "ca": "HBmEsQFgPDdcoLdvqGAL2WrqESwcgmHpUc1GfybxpnmL",
+     "icon": "https://sgrs.debot.ai/logo/91a8c8dea0777b82e75caf430ebc3084.webp",
+     "mcap": 5934.877196090025
     },
     {
-     "symbol": "Max",
+     "symbol": "cord",
      "chain": "sol",
-     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-     "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
-     "mcap": 362100.6033686871
+     "ca": "FPbz8qBywQxwF3kC4arYpenuYgjpyagZJft5KqU6pump",
+     "icon": "https://sgrs.debot.ai/logo/ff8cab99aa9eb85b4a6094cf2700e211.webp",
+     "mcap": 7367.73547222465
+    },
+    {
+     "symbol": "METADEX",
+     "chain": "sol",
+     "ca": "9Nv34KpKWiyHUdhGbHjfa8eMRNgekJZidmNexDf6pump",
+     "icon": "https://sgrs.debot.ai/logo/7bb02fb74104d486a48d43faf3befb0a.webp",
+     "mcap": 5060.2070020342935
     }
    ]
   },
   {
-   "name": "汤系三链批量点火",
-   "desc": "SI、SOUP、🥣/acc一小时内连发，Solana主盘8748K领跑，BSC跟盘801K接力，资金明显抱团。",
+   "name": "BSC 中文盘羊群效应",
+   "desc": "币安生活、橘仔、榜一接连点火，中文叙事盘在 BSC 批量出现，散户跟风追涨，成交量快速堆高。",
    "tokens": [
     {
-     "symbol": "SI",
-     "chain": "sol",
-     "ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
-     "icon": "https://sgrs.debot.ai/logo/1265ab88926d47c5b8d5572525efe9d7.webp",
-     "mcap": 84091.73644948524
-    },
-    {
-     "symbol": "🥣/acc",
-     "chain": "sol",
-     "ca": "DuVZmoPGE8NsqYXsVSVa5G67UndDwb2tTwnt1MRDpump",
-     "icon": "https://sgrs.debot.ai/logo/61acfe5c732e97af88c477496f71c649.webp",
-     "mcap": 8724.560877999998
-    },
-    {
-     "symbol": "SOUP",
-     "chain": "sol",
-     "ca": "48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump",
-     "icon": "https://sgrs.debot.ai/logo/5a7f4b4043a02ba934ff69f4afb5d723.webp",
-     "mcap": 11852.488889999977
-    }
-   ]
-  },
-  {
-   "name": "2027时间叙事FOMO",
-   "desc": "名字直接押注2027，1B一小时冲2460K、2027两小时877K，纯情绪盘靠话题拉新。",
-   "tokens": [
-    {
-     "symbol": "1B",
-     "chain": "sol",
-     "ca": "Gqxd7co7ZHBVXsmhKrfhE3Z862ia4cp1o1DFQrKpump",
-     "icon": "https://sgrs.debot.ai/logo/a97b8a0bdfe627a1f367008dcf9ca09d.webp",
-     "mcap": 1359.87755297631
-    },
-    {
-     "symbol": "2027",
-     "chain": "sol",
-     "ca": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-     "icon": "RKddClgtEXZgrq-e",
-     "mcap": 463853
-    }
-   ]
-  },
-  {
-   "name": "以太坊老盘慢热接力",
-   "desc": "FINE、FUKU、PEPEX上线近30小时仍维持2000K级成交，资金在ETH老币间轮动而非追新。",
-   "tokens": [
-    {
-     "symbol": "FINE",
+     "symbol": "币安生活",
      "chain": "bsc",
-     "ca": "0x36bac0fbac38696274d660ead92a17a69a8264fc",
-     "icon": "https://assets.geckoterminal.com/g90o128iomq7kih4zwdfrne38uw7",
-     "mcap": 3982778.9534974
+     "ca": "0xca52000000000000000000a7a91a125849a47777",
+     "icon": "https://sgrs.debot.ai/logo/3970bf167e4a11626ea5d66308ab8bae.webp",
+     "mcap": 55020.57568
     },
+    {
+     "symbol": "橘仔",
+     "chain": "bsc",
+     "ca": "0xca5200000000000000000076e040fc09d0457777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreiczpflrhfz6hnqs2wtaceun7dh3aplhxx2waf4bj75ytxzmwdnuii.webp",
+     "mcap": 10057.47282
+    },
+    {
+     "symbol": "榜一",
+     "chain": "bsc",
+     "ca": "0x8af6d030651bd488a42a782021aaf8f14fa67777",
+     "icon": "https://sgrs.debot.ai/logo/8eccf0e38dfb29a4d2a8470b09c5d49d.webp",
+     "mcap": 11525.54006201225
+    }
+   ]
+  },
+  {
+   "name": "名人政治梗币狂欢",
+   "desc": "特朗普、教皇狗、古巴题材扎堆上线，靠事件和名人账户带节奏，情绪盘短线接力明显。",
+   "tokens": [
+    {
+     "symbol": "Trumpler",
+     "chain": "sol",
+     "ca": "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/0xXr-bLwgh11DOie?quality=95&size=lg",
+     "mcap": 45935.136493469574
+    },
+    {
+     "symbol": "Max",
+     "chain": "sol",
+     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
+     "mcap": 281475.41264679376
+    },
+    {
+     "symbol": "LIBRE",
+     "chain": "sol",
+     "ca": "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump",
+     "icon": "https://sgrs.debot.ai/logo/bafkreifhpvzzqyyrcsecqvkt4jczgsqleoirj5jsxtxzozkgjeuwkzenkm.png",
+     "mcap": 40633.1513543463
+    }
+   ]
+  },
+  {
+   "name": "以太坊老盘企稳回流",
+   "desc": "FUKU、PEPEX、P3P3 上线已超一天仍维持千万级量，资金在 ETH 老梗盘里抱团做波段。",
+   "tokens": [
     {
      "symbol": "FUKU",
      "chain": "bsc",
      "ca": "0xba20d9e0c102c56718dd8086f36f4b83807877f3",
      "icon": "https://assets.geckoterminal.com/4id09t5u3qk4if7t9ap0rg7p2jqy",
-     "mcap": 2979528.97332548
+     "mcap": 2407624.69438454
     },
     {
      "symbol": "PEPEX",
      "chain": "bsc",
      "ca": "0x527466a950b89585a3cde35f79b01a29312fb9ff",
      "icon": "https://assets.geckoterminal.com/wenb07kht4atn5dgbaemxh8hrefq",
-     "mcap": 3332164.33458911
+     "mcap": 3792957.30022438
+    },
+    {
+     "symbol": "P3P3",
+     "chain": "bsc",
+     "ca": "0x42e1e9b51fd5233af6a4dae21d3d34ffbb51fa08",
+     "icon": "https://assets.geckoterminal.com/icei79o8kns8ux4btfe6mloocybc",
+     "mcap": 1463917.44836638
     }
    ]
   },
   {
-   "name": "BSC中文盘正念羊群",
-   "desc": "正念、羊羊得亿、同行者扎堆，中文叙事盘靠社群扩散，19小时羊羊得亿仍有1535K。",
+   "name": "吉祥羊与正念叙事",
+   "desc": "CAS20、CAS 借中文吉祥羊概念起量，GMC 打正念之城，BSC 上题材盘靠社区情绪拉盘。",
    "tokens": [
     {
-     "symbol": "正念",
+     "symbol": "CAS20",
      "chain": "bsc",
-     "ca": "0x3ad5edf271a787536eea258e3d82b1f0c8d47777",
-     "icon": "https://sgrs.debot.ai/logo/bafybeibgysggrine4h3xqqha4gtvchwh2isasuxp4ivq3uk5gaiytzrxf4.png",
-     "mcap": 9953.305415
+     "ca": "0xca520000000000000000002369a2fb014f367777",
+     "icon": "https://sgrs.debot.ai/logo/1f9a4299dadd4136d103c826044cce57.webp",
+     "mcap": 236199.12747535217
     },
     {
-     "symbol": "羊羊得亿",
+     "symbol": "GMC",
      "chain": "bsc",
-     "ca": "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777",
-     "icon": "https://sgrs.debot.ai/logo/91e6790202721f43d01f72dfe319a45e.webp",
-     "mcap": 526713.6172
+     "ca": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
+     "icon": "https://sgrs.debot.ai/logo/66fe132a1119294f2a7c9b1cdc12a777.webp",
+     "mcap": 721472.9556
     },
     {
-     "symbol": "同行者",
+     "symbol": "CAS",
      "chain": "bsc",
-     "ca": "0x77893b71c831a412a82d1f3454aaf9d8cd077777",
-     "icon": "https://sgrs.debot.ai/logo/b170b84f5e98ab6dbda5e90721c54bcd.webp",
-     "mcap": 9227.778514000001
+     "ca": "0xca520000000000000000001775a95899ec007777",
+     "icon": "https://sgrs.debot.ai/logo/1c0198eafc42b93202ec723035949b77.png",
+     "mcap": 24630.6616492587
     }
    ]
   },
   {
-   "name": "Solana早鸟小盘轮动",
-   "desc": "PCT、CLAVICULAR、RUSHMINE一小时级轮换，单盘1000K左右，早鸟资金快进快出。",
+   "name": "隐私与测试网概念试水",
+   "desc": "NPC 打 CZ 隐私牌、TESTNET 蹭 Solana 测试网，量不大但话题新，资金小仓位试探。",
    "tokens": [
     {
-     "symbol": "PCT",
-     "chain": "sol",
-     "ca": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-     "icon": "Y429VRyHL8h7OlEW",
-     "mcap": 131723
+     "symbol": "NPC",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000f36c59c0db29ba7777",
+     "icon": "https://sgrs.debot.ai/logo/a686d0692c7b4e7036bdfefd0e3825af.webp",
+     "mcap": 8360.039886
     },
     {
-     "symbol": "CLAVICULAR",
+     "symbol": "TESTNET",
      "chain": "sol",
-     "ca": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
-     "icon": "T0xWs2fZ86V3oWDb",
-     "mcap": 1241950
+     "ca": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
+     "icon": "id_9w5NrR6lPYSS2",
+     "mcap": 94528
     },
     {
-     "symbol": "RUSHMINE",
-     "chain": "sol",
-     "ca": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-     "icon": "tPjzkcEN-y1L2sDH",
-     "mcap": 537624
+     "symbol": "POPCZ",
+     "chain": "bsc",
+     "ca": "0x1c049fbaecec99a4a22c81c41a1ca882b5167777",
+     "icon": "https://sgrs.debot.ai/logo/fe903bae958d18e2a942aae1bb30fd37.webp",
+     "mcap": 79112.5487
     }
    ]
   }
