@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T10:03:05.766217+08:00",
+ "generated_at": "2026-12-28T15:05:00.941347+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -48,9 +48,77 @@
      "mcap": 256930
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$SI 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$SOUP 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$量子狗",
+     "chain": "bsc",
+     "ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/u7mUiiqmuxgRwtzT?width=800&height=800&quality=95&format=auto",
+     "mcap": 189002
+    },
+    {
+     "symbol": "$PCT",
+     "chain": "sol",
+     "ca": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/Y429VRyHL8h7OlEW?width=800&height=800&quality=95&format=auto",
+     "mcap": 141263
+    },
+    {
+     "symbol": "$SI",
+     "chain": "sol",
+     "ca": "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/hXR5KU0TOtT9KUBJ?width=800&height=800&quality=95&format=auto",
+     "mcap": 23833
+    }
+   ]
   }
  },
  "tags": [
+  {
+   "text": "#$Max 同名代币",
+   "coin_symbol": "$Max",
+   "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#$SI 同名代币",
+   "coin_symbol": "$SI",
+   "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+   "coin_chain": "sol"
+  },
+  {
+   "text": "#$SOUP 同名代币",
+   "coin_symbol": "$SOUP",
+   "coin_ca": "48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump",
+   "coin_chain": "sol"
+  },
   {
    "text": "#动物Meme持续发酵",
    "coin_symbol": "$量子狗",
@@ -59,14 +127,32 @@
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$PCT",
-   "coin_ca": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+   "coin_symbol": "$SI",
+   "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
    "coin_chain": "sol"
   }
  ],
  "history": {
   "2026-12-28": {
    "tags": [
+    {
+     "text": "#$Max 同名代币",
+     "coin_symbol": "$Max",
+     "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#$SI 同名代币",
+     "coin_symbol": "$SI",
+     "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+     "coin_chain": "sol"
+    },
+    {
+     "text": "#$SOUP 同名代币",
+     "coin_symbol": "$SOUP",
+     "coin_ca": "48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump",
+     "coin_chain": "sol"
+    },
     {
      "text": "#动物Meme持续发酵",
      "coin_symbol": "$量子狗",
@@ -75,8 +161,8 @@
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$PCT",
-     "coin_ca": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+     "coin_symbol": "$SI",
+     "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
      "coin_chain": "sol"
     }
    ],
