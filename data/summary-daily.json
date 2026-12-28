@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T15:05:00.941347+08:00",
+ "generated_at": "2026-12-28T22:04:37.414741+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -98,37 +98,83 @@
      "mcap": 23833
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#$Max 同名代币",
+     "hits": 7
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$SI 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#$SOUP 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Max",
+     "chain": "bsc",
+     "ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+     "hits": 13
+    },
+    {
+     "symbol": "$CAS20",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000002369a2fb014f367777",
+     "hits": 4,
+     "icon": "https://cdn.dexscreener.com/cms/images/JbDpo9EHDeivbrEm?width=800&height=800&quality=95&format=auto",
+     "mcap": 195763
+    },
+    {
+     "symbol": "$SI",
+     "chain": "sol",
+     "ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/UdQRpUuNM4d8UZZA?width=800&height=800&quality=95&format=auto",
+     "mcap": 31513
+    }
+   ]
   }
  },
  "tags": [
   {
    "text": "#$Max 同名代币",
    "coin_symbol": "$Max",
-   "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-   "coin_chain": "sol"
+   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+   "coin_chain": "bsc"
   },
   {
-   "text": "#$SI 同名代币",
-   "coin_symbol": "$SI",
-   "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#$SOUP 同名代币",
-   "coin_symbol": "$SOUP",
-   "coin_ca": "48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump",
-   "coin_chain": "sol"
+   "text": "#人物概念持续发酵",
+   "coin_symbol": "$POPCZ",
+   "coin_ca": "0x1c049fbaecec99a4a22c81c41a1ca882b5167777",
+   "coin_chain": "bsc"
   },
   {
    "text": "#动物Meme持续发酵",
-   "coin_symbol": "$量子狗",
-   "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+   "coin_symbol": "$Max",
+   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$SI",
-   "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+   "coin_symbol": "$NORA",
+   "coin_ca": "HBmEsQFgPDdcoLdvqGAL2WrqESwcgmHpUc1GfybxpnmL",
    "coin_chain": "sol"
   }
  ],
@@ -138,31 +184,25 @@
     {
      "text": "#$Max 同名代币",
      "coin_symbol": "$Max",
-     "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-     "coin_chain": "sol"
+     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+     "coin_chain": "bsc"
     },
     {
-     "text": "#$SI 同名代币",
-     "coin_symbol": "$SI",
-     "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#$SOUP 同名代币",
-     "coin_symbol": "$SOUP",
-     "coin_ca": "48EEoPTS4CwxvZHrE4iFuiNDsLn2J77LqePvwvC2pump",
-     "coin_chain": "sol"
+     "text": "#人物概念持续发酵",
+     "coin_symbol": "$POPCZ",
+     "coin_ca": "0x1c049fbaecec99a4a22c81c41a1ca882b5167777",
+     "coin_chain": "bsc"
     },
     {
      "text": "#动物Meme持续发酵",
-     "coin_symbol": "$量子狗",
-     "coin_ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+     "coin_symbol": "$Max",
+     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$SI",
-     "coin_ca": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+     "coin_symbol": "$NORA",
+     "coin_ca": "HBmEsQFgPDdcoLdvqGAL2WrqESwcgmHpUc1GfybxpnmL",
      "coin_chain": "sol"
     }
    ],
@@ -184,7 +224,32 @@
      "hits": 2
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#$Max 同名代币",
+     "hits": 7
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$SI 同名代币",
+     "hits": 2
+    },
+    {
+     "text": "#$SOUP 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
