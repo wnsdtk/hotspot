@@ -1,152 +1,159 @@
 {
- "updated_at": "2026-12-30T15:00:22.726+08:00",
+ "updated_at": "2026-12-30T22:00:31.148+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Claude 全家桶批量上线",
-   "desc": "AI 代理叙事在 Solana 集中爆发，Claudius、Claudinator、QUINNIE 一小时内扎堆上线，早鸟抢跑、资金接力明显。",
+   "name": "Solana 短命盘批量点火",
+   "desc": "上线即冲量，资金打一枪换一个地方，48 和 MM 一小时内双双破千万，典型的早鸟围猎局。",
    "tokens": [
     {
-     "symbol": "Claudius",
+     "symbol": "48",
      "chain": "sol",
-     "ca": "35SDi62EWGhVWThbRa4i93PkQuXc3FAWasZFuzA7pump",
-     "icon": "https://sgrs.debot.ai/logo/bafkreiddviic5oab73vylbfizinjbzd7jac53b3v5yh5pqrcxnthrber3u.webp",
-     "mcap": 18493.18281755101
+     "ca": "8n4N46Ru4mfiUY24x4p3SeZ6kGsHzFvCqGEhZF2Apump",
+     "icon": "https://sgrs.debot.ai/logo/2795a4ecfb1fa46baf22d62003154241.webp",
+     "mcap": 54484.181569172775
+    },
+    {
+     "symbol": "MM",
+     "chain": "sol",
+     "ca": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+     "icon": "https://sgrs.debot.ai/logo/e01930f88ef14510a006781204ad89ce.webp",
+     "mcap": 81017.92325191508
+    }
+   ]
+  },
+  {
+   "name": "BSC 中文盘羊群接力",
+   "desc": "飞羊一小时内冲到 6800 万，带动善绵绵、太阳城跟风，中文社群抱团扫货的节奏。",
+   "tokens": [
+    {
+     "symbol": "飞羊",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000003912ca67a7ce977777",
+     "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
+     "mcap": 334370.7602
+    },
+    {
+     "symbol": "善绵绵",
+     "chain": "bsc",
+     "ca": "0xd3675761249463eecd666990a064e253f125916a",
+     "icon": "https://assets.geckoterminal.com/hnnx0kzlotg16k51rea61b2q7lp8",
+     "mcap": 0
+    },
+    {
+     "symbol": "太阳城",
+     "chain": "bsc",
+     "ca": "0xe3e3c8402b2164daeb0e81eecfa19a6ecca87777",
+     "icon": "https://sgrs.debot.ai/logo/ad2e2f581f6576cf4d2e3744bbf2ec35.webp",
+     "mcap": 181797.0531
+    }
+   ]
+  },
+  {
+   "name": "AI 代理题材持续发酵",
+   "desc": "AINN 九小时近 6000 万，Claudinator、QUINNIE 紧跟，AI 叙事仍是 Solana 资金主战场。",
+   "tokens": [
+    {
+     "symbol": "AINN",
+     "chain": "sol",
+     "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+     "icon": "https://sgrs.debot.ai/logo/3cb972603d52a7e37bb0744153aa39cf.webp",
+     "mcap": 841631.4064744876
     },
     {
      "symbol": "Claudinator",
      "chain": "sol",
      "ca": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
      "icon": "NxdELMd03vThqbai",
-     "mcap": 470646
+     "mcap": 208124
     },
     {
      "symbol": "QUINNIE",
      "chain": "sol",
      "ca": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
      "icon": "van8NB54kye375Hm",
-     "mcap": 217945
+     "mcap": 186184
     }
    ]
   },
   {
-   "name": "Solana 单日成交破千万的顶流",
-   "desc": "Dittmann 上线一天成交超 1000 万美元，Max、MOLLOP 紧随其后，Solana 早鸟盘抱团，资金向头部集中。",
+   "name": "倒计时寿命币的荒诞狂欢",
+   "desc": "2028、2027、7M 扎堆上线，赌的是活到那年，情绪驱动为主，资金快进快出。",
    "tokens": [
     {
-     "symbol": "Dittmann",
+     "symbol": "2028",
      "chain": "sol",
-     "ca": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-     "icon": "https://sgrs.debot.ai/logo/8b4ceff1c10af7c26c581503827c5bea.webp",
-     "mcap": 104496.56547438331
+     "ca": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+     "icon": "https://sgrs.debot.ai/logo/a1b1a9819c4d9cd16da18afaba1ebc82.webp",
+     "mcap": 243848.72262491996
     },
+    {
+     "symbol": "2027",
+     "chain": "sol",
+     "ca": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+     "icon": "https://sgrs.debot.ai/logo/e7fdf9a776c397abcb7ac92c3f4d38e4.webp",
+     "mcap": 955511.2224673675
+    },
+    {
+     "symbol": "7M",
+     "chain": "sol",
+     "ca": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
+     "icon": "3zwfOOxgzDbxWiYU",
+     "mcap": 9960
+    }
+   ]
+  },
+  {
+   "name": "名人宠物与梗币蹭热度",
+   "desc": "Pope Leo XIV Dog 两天 4200 万，FIDEL、WOFL 跟进，靠名人符号和动物梗吸睛。",
+   "tokens": [
     {
      "symbol": "Max",
      "chain": "sol",
      "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
      "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
-     "mcap": 2650284.6080840873
+     "mcap": 3024447.951206052
     },
     {
-     "symbol": "MOLLOP",
+     "symbol": "FIDEL",
      "chain": "sol",
-     "ca": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-     "icon": "https://sgrs.debot.ai/logo/0e37232bdecea5f6d41c58daccd732f7.webp",
-     "mcap": 215929.57581831733
+     "ca": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+     "icon": "7OWXmZ_choFh5xFq",
+     "mcap": 97340
+    },
+    {
+     "symbol": "WOFL",
+     "chain": "sol",
+     "ca": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
+     "icon": "hTmXKX7O16vE7BSw",
+     "mcap": 154564
     }
    ]
   },
   {
-   "name": "BSC 中文盘羊群式点火",
-   "desc": "善绵绵、造浪、步步羔升等中文命名币扎堆上 BSC，上线即放量，羊群效应下短线资金快速轮动。",
+   "name": "BSC 项目方自造话题盘",
+   "desc": "安小队、蜕变、造浪靠项目方动作和口号拉盘，量级中等，资金偏短线博弈。",
    "tokens": [
     {
-     "symbol": "善绵绵",
+     "symbol": "安小队",
      "chain": "bsc",
-     "ca": "0xd3675761249463eecd666990a064e253f125916a",
-     "icon": "https://assets.geckoterminal.com/hnnx0kzlotg16k51rea61b2q7lp8",
-     "mcap": 2327813.856
+     "ca": "0xca520000000000000000007c846be936a8527777",
+     "icon": "https://sgrs.debot.ai/logo/7f05cd53410343713e3d5239d2bfa2fa.gif",
+     "mcap": 64994.19514999999
+    },
+    {
+     "symbol": "蜕变",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000e0dc65b0ade8c47777",
+     "icon": "https://sgrs.debot.ai/logo/1d72549968a3255553bf4a66b326def0.gif",
+     "mcap": 90232.68516
     },
     {
      "symbol": "造浪",
      "chain": "bsc",
      "ca": "0xca5200000000000000000072d6bfed53c0c07777",
      "icon": "https://sgrs.debot.ai/logo/bafybeihswefxgjsdpsxmxyrxr3txijwdjtbsbb32cbqakibs3rm7l2free.webp",
-     "mcap": 486648.7844
-    },
-    {
-     "symbol": "步步羔升",
-     "chain": "bsc",
-     "ca": "0xca52000000000000000000558f65800f1cb67777",
-     "icon": "https://sgrs.debot.ai/logo/bafybeih5esdxl6xpofozzk7y32zwlocfluzomvw3lyktaxdwhca3ikcf2e.png",
-     "mcap": 9355.366947
-    }
-   ]
-  },
-  {
-   "name": "量子叙事蹭上 Zcash 热度",
-   "desc": "QZEC 与量子猴借量子概念造势，前者在 Solana 放量、后者在 BSC 小盘试水，题材派资金押注。",
-   "tokens": [
-    {
-     "symbol": "QZEC",
-     "chain": "sol",
-     "ca": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-     "icon": "dAYNKVST1H_akp32",
-     "mcap": 1211
-    },
-    {
-     "symbol": "量子猴",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000004218e70057a3607777",
-     "icon": "https://sgrs.debot.ai/logo/3f797954b2f3cd8beade03b049269db2.webp",
-     "mcap": 9713.830776
-    }
-   ]
-  },
-  {
-   "name": "名人账户与教皇狗的双链围猎",
-   "desc": "EA 蹭马斯克账户、Max 蹭教皇狗，Solana 与 BSC 双链同名盘同时上线，情绪盘围猎热度。",
-   "tokens": [
-    {
-     "symbol": "EA",
-     "chain": "sol",
-     "ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
-     "icon": "https://sgrs.debot.ai/logo/9229b68f9fd9855a14ebb37bb638cd0d.webp",
-     "mcap": 22515.55033570107
-    },
-    {
-     "symbol": "Max",
-     "chain": "sol",
-     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-     "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
-     "mcap": 2650284.6080840873
-    }
-   ]
-  },
-  {
-   "name": "年份与游戏怀旧题材试水",
-   "desc": "MEME2027、2027、PS3 等以年份和主机怀旧为梗，Solana 小盘试水，成交有限但题材派在试探。",
-   "tokens": [
-    {
-     "symbol": "MEME2027",
-     "chain": "sol",
-     "ca": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
-     "icon": "HiMYAt23niNreVOA",
-     "mcap": 70146
-    },
-    {
-     "symbol": "2027",
-     "chain": "sol",
-     "ca": "CmCm9Vt9QiCxzccewEvbWttumQbQizvBtCrnMevMDsMd",
-     "icon": "https://sgrs.debot.ai/logo/72259266b97564566b043b5967c26618.webp",
-     "mcap": 4454.647968
-    },
-    {
-     "symbol": "PS3",
-     "chain": "sol",
-     "ca": "5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH",
-     "icon": "https://sgrs.debot.ai/logo/bafkreib6qlnubpf3ymzbq2d4qrmedqquooa65aaxefkbotcgc7xw3anoom.webp",
-     "mcap": 40633.69707133319
+     "mcap": 97823.93917999999
     }
    ]
   }
