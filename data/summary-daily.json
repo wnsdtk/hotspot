@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T15:00:58.321382+08:00",
+ "generated_at": "2026-12-30T22:01:13.377916+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -97,60 +97,82 @@
      "mcap": 39482
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#新币发行加速",
+     "hits": 6
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#$EA 马斯克提及发酵",
+     "hits": 2
+    },
+    {
+     "text": "#$Max 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$安小队",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000007c846be936a8527777",
+     "hits": 4
+    },
+    {
+     "symbol": "$Max",
+     "chain": "sol",
+     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "hits": 3,
+     "icon": "https://cdn.dexscreener.com/cms/images/y1weOMK_Soe6eJfq?width=800&height=800&quality=95&format=auto",
+     "mcap": 3001054
+    },
+    {
+     "symbol": "$EA",
+     "chain": "sol",
+     "ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
+     "hits": 2
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#$EA 马斯克提及发酵",
-   "coin_symbol": "$EA",
-   "coin_ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#$Max 同名代币",
-   "coin_symbol": "$Max",
-   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
-   "coin_chain": "bsc"
-  },
-  {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$Max",
-   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$飞羊",
+   "coin_ca": "0xca520000000000000000003912ca67a7ce977777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$BIBI",
-   "coin_ca": "0xca5200000000000000000094cc320bbb7fee7777",
-   "coin_chain": "bsc"
+   "coin_symbol": "$48",
+   "coin_ca": "8n4N46Ru4mfiUY24x4p3SeZ6kGsHzFvCqGEhZF2Apump",
+   "coin_chain": "sol"
   }
  ],
  "history": {
   "2026-12-30": {
    "tags": [
     {
-     "text": "#$EA 马斯克提及发酵",
-     "coin_symbol": "$EA",
-     "coin_ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#$Max 同名代币",
-     "coin_symbol": "$Max",
-     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
-     "coin_chain": "bsc"
-    },
-    {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$Max",
-     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$飞羊",
+     "coin_ca": "0xca520000000000000000003912ca67a7ce977777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$BIBI",
-     "coin_ca": "0xca5200000000000000000094cc320bbb7fee7777",
-     "coin_chain": "bsc"
+     "coin_symbol": "$48",
+     "coin_ca": "8n4N46Ru4mfiUY24x4p3SeZ6kGsHzFvCqGEhZF2Apump",
+     "coin_chain": "sol"
     }
    ],
    "morning": [
@@ -171,7 +193,28 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#新币发行加速",
+     "hits": 6
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 4
+    },
+    {
+     "text": "#$EA 马斯克提及发酵",
+     "hits": 2
+    },
+    {
+     "text": "#$Max 同名代币",
+     "hits": 1
+    }
+   ]
   }
  }
 }
