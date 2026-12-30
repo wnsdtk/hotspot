@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T10:03:57.643561+08:00",
+ "generated_at": "2026-12-30T15:00:58.321382+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -46,25 +46,82 @@
      "mcap": 461083
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#$EA 马斯克提及发酵",
+     "hits": 3
+    },
+    {
+     "text": "#$Max 同名代币",
+     "hits": 3
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 2
+    },
+    {
+     "text": "#游戏概念持续发酵",
+     "hits": 2
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Max",
+     "chain": "bsc",
+     "ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+     "hits": 6,
+     "mcap": 48958
+    },
+    {
+     "symbol": "$EA",
+     "chain": "sol",
+     "ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
+     "hits": 5,
+     "mcap": 23815
+    },
+    {
+     "symbol": "$PS3",
+     "chain": "sol",
+     "ca": "5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH",
+     "hits": 4,
+     "mcap": 39482
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$Max",
-   "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "text": "#$EA 马斯克提及发酵",
+   "coin_symbol": "$EA",
+   "coin_ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
    "coin_chain": "sol"
   },
   {
-   "text": "#BSC链新币最密集",
-   "coin_symbol": "$SUMMER",
-   "coin_ca": "0xca520000000000000000005e14e02907bd097777",
+   "text": "#$Max 同名代币",
+   "coin_symbol": "$Max",
+   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+   "coin_chain": "bsc"
+  },
+  {
+   "text": "#动物Meme持续发酵",
+   "coin_symbol": "$Max",
+   "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$SUMMER",
-   "coin_ca": "0xca520000000000000000005e14e02907bd097777",
+   "coin_symbol": "$BIBI",
+   "coin_ca": "0xca5200000000000000000094cc320bbb7fee7777",
    "coin_chain": "bsc"
   }
  ],
@@ -72,21 +129,27 @@
   "2026-12-30": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$Max",
-     "coin_ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "text": "#$EA 马斯克提及发酵",
+     "coin_symbol": "$EA",
+     "coin_ca": "3cqh4w2uaoDycDHxfnqG1HyqQVt1wpGp8qzFNvoQSaWi",
      "coin_chain": "sol"
     },
     {
-     "text": "#BSC链新币最密集",
-     "coin_symbol": "$SUMMER",
-     "coin_ca": "0xca520000000000000000005e14e02907bd097777",
+     "text": "#$Max 同名代币",
+     "coin_symbol": "$Max",
+     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+     "coin_chain": "bsc"
+    },
+    {
+     "text": "#动物Meme持续发酵",
+     "coin_symbol": "$Max",
+     "coin_ca": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$SUMMER",
-     "coin_ca": "0xca520000000000000000005e14e02907bd097777",
+     "coin_symbol": "$BIBI",
+     "coin_ca": "0xca5200000000000000000094cc320bbb7fee7777",
      "coin_chain": "bsc"
     }
    ],
