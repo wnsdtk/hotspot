@@ -1,152 +1,152 @@
 {
- "updated_at": "2026-12-29T22:05:10.647+08:00",
+ "updated_at": "2026-12-30T10:03:20.249+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "末日与2027的恐慌叙事",
-   "desc": "WW3 和 2027 这类末日/倒计时题材在以太坊和 Solana 上同时放量，资金押注的是情绪而非基本面，追高盘和恐慌盘互相接盘。",
+   "name": "BSC 双币一小时爆量",
+   "desc": "SUMMER 与 YIYI 上线仅 1 小时就分别冲到 1300 万和 530 万美元量级，BSC 羊群式抢跑明显，资金在开盘窗口集中点火，后续接力盘尚未验证。",
    "tokens": [
     {
-     "symbol": "WW3",
+     "symbol": "SUMMER",
      "chain": "bsc",
-     "ca": "0x708b49fd9f1a42a2ab934629506ed54bf8bf8bba",
-     "icon": "https://assets.geckoterminal.com/qg4ibwehzkytvwhzdx7pcfvtx1po",
-     "mcap": 5318800.54008712
+     "ca": "0xca520000000000000000005e14e02907bd097777",
+     "icon": "https://sgrs.debot.ai/logo/5bfff24ec661f7769e6794d855abbf11.webp",
+     "mcap": 103882.3668
     },
+    {
+     "symbol": "YIYI",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000780a78f169399f7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreicxhh62quenkalonludbvajvwqyjitarixg3s26the6drwd7cu7fu.png",
+     "mcap": 6590.530876
+    }
+   ]
+  },
+  {
+   "name": "2027 时间叙事在 Solana 复刻",
+   "desc": "Live Until 2027 以 1365 万美元量居首，MEME2027、INU 同步跟进，市场把“年份梗”打包成一组时间叙事，资金借同一主题批量铺开、互相抬轿。",
+   "tokens": [
     {
      "symbol": "2027",
      "chain": "sol",
      "ca": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
      "icon": "https://sgrs.debot.ai/logo/e7fdf9a776c397abcb7ac92c3f4d38e4.webp",
-     "mcap": 1729413.7525794196
+     "mcap": 2331420.6199382707
+    },
+    {
+     "symbol": "MEME2027",
+     "chain": "sol",
+     "ca": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+     "icon": "HiMYAt23niNreVOA",
+     "mcap": 129421
+    },
+    {
+     "symbol": "INU",
+     "chain": "sol",
+     "ca": "9DTj5qbvM25zXspa7qSGUW7L8fmn54YnhTvUb2bapump",
+     "icon": "https://sgrs.debot.ai/logo/044305eef77dc0dbd259699bfa8990da.webp",
+     "mcap": 3021.9100985819787
     }
    ]
   },
   {
-   "name": "Solana新盘批量点火",
-   "desc": "Solana 上 WHOLE、QUANT、Lunarcoin 等一小时级新盘集中上线，成交量迅速堆高，典型的早鸟抢跑加机器人接力，窗口期极短。",
+   "name": "AI 代理概念扎堆 Solana",
+   "desc": "QuantHedge、Synthetic Intelligence、Generative Intelligence 与 Claudinator 集中上线，AI 叙事仍是 Solana 早鸟资金偏好的题材，但量能分化，头部 300 万、尾部不足 30 万。",
    "tokens": [
     {
-     "symbol": "WHOLE",
+     "symbol": "QHEDGE",
      "chain": "sol",
-     "ca": "2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump",
-     "icon": "https://sgrs.debot.ai/logo/3a3845f771cf699b7bbb1fb95d2c5184.webp",
-     "mcap": 20156.20357340837
-    },
-    {
-     "symbol": "QUANT",
-     "chain": "sol",
-     "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
-     "icon": "v3q7DjE2GYZDmP8Q",
-     "mcap": 560118
-    },
-    {
-     "symbol": "Lunarcoin",
-     "chain": "sol",
-     "ca": "AY2i7GvAWiUYM1KNwNf1et3GTyKUqgniBxxrqgGX3zLA",
-     "icon": "https://sgrs.debot.ai/logo/c22cfed83d1511a0a9a157a792796d26.webp",
-     "mcap": 10098.98764542493
-    }
-   ]
-  },
-  {
-   "name": "BSC中文盘羊群开冲",
-   "desc": "大结果、闪身步、羊羊得亿这批中文梗盘在 BSC 上扎堆，社区喊单驱动，资金快进快出，换手率高但承接薄。",
-   "tokens": [
-    {
-     "symbol": "大结果",
-     "chain": "bsc",
-     "ca": "0x2444688daf3ab61010a4cd330773cedf33117777",
-     "icon": "https://sgrs.debot.ai/logo/250beae7d8303560035873b392490906.webp",
-     "mcap": 744308.1646213287
-    },
-    {
-     "symbol": "闪身步",
-     "chain": "bsc",
-     "ca": "0xca5200000000000000000069e410cd3adc047777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreidgjhz4hldibpq5zyxfbzps624exo5nx5u22vkpwd5ubw5hk5zuau.webp",
-     "mcap": 11816.035000000002
-    },
-    {
-     "symbol": "羊羊得亿",
-     "chain": "bsc",
-     "ca": "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777",
-     "icon": "https://sgrs.debot.ai/logo/91e6790202721f43d01f72dfe319a45e.webp",
-     "mcap": 446271.43700000003
-    }
-   ]
-  },
-  {
-   "name": "AI机器人概念接力",
-   "desc": "LeRobot、SI、Anthropig 围绕 AI 代理和合成智能做文章，Solana 上资金抱团炒作，叙事新鲜但同质化严重，靠接力维持热度。",
-   "tokens": [
-    {
-     "symbol": "LeRobot",
-     "chain": "sol",
-     "ca": "DqkFNGFGGp7DqNtGwFTo8vRzzqEcJkv8G187tyGbpump",
-     "icon": "https://sgrs.debot.ai/logo/22eecdba5faa7919df75f0455afa4f7a.webp",
-     "mcap": 3868.512835982748
+     "ca": "DHcsQ1J38XspZSDnUgiXvASdUKGt7BSDiMj9QU1vpump",
+     "icon": "https://sgrs.debot.ai/logo/bf9ab74e0d48157da123a5116392c665.webp",
+     "mcap": 1478.446624947236
     },
     {
      "symbol": "SI",
      "chain": "sol",
      "ca": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
      "icon": "UR9U2ReF7h63BMjr",
-     "mcap": 235778
+     "mcap": 1365
     },
     {
-     "symbol": "Anthropig",
+     "symbol": "Claudinator",
      "chain": "sol",
-     "ca": "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump",
-     "icon": "https://sgrs.debot.ai/logo/489f75ddb9bafe97d1a31dac0e16e0e8.webp",
-     "mcap": 45411.461437359845
+     "ca": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
+     "icon": "NxdELMd03vThqbai",
+     "mcap": 556554
     }
    ]
   },
   {
-   "name": "Max双链同名围猎",
-   "desc": "Solana 的 MAX 和 BSC 的 Max 几乎同时上线，同名不同链形成对照盘，资金在两条链之间试探性分流，赌的是哪个先跑出来。",
+   "name": "中文盘吉祥话在 BSC 抱团",
+   "desc": "造浪、善绵绵、羊羊得亿、CAS20 等中文命名币在 BSC 密集出现，题材偏吉祥话与情绪消费，资金以小额多点试错为主，缺乏单一大额承接。",
    "tokens": [
     {
-     "symbol": "MAX",
-     "chain": "sol",
-     "ca": "4LRjN63BRPkrnjUbYTsbS8i7vNtejDhv172nuCuMpump",
-     "icon": "https://sgrs.debot.ai/logo/48c723d8f6a281866976fdbc8e0a6017.webp",
-     "mcap": 6795.942955937707
+     "symbol": "造浪",
+     "chain": "bsc",
+     "ca": "0xca5200000000000000000072d6bfed53c0c07777",
+     "icon": "https://sgrs.debot.ai/logo/bafybeihswefxgjsdpsxmxyrxr3txijwdjtbsbb32cbqakibs3rm7l2free.webp",
+     "mcap": 433722.3695
     },
     {
-     "symbol": "MAX",
-     "chain": "sol",
-     "ca": "4LRjN63BRPkrnjUbYTsbS8i7vNtejDhv172nuCuMpump",
-     "icon": "https://sgrs.debot.ai/logo/48c723d8f6a281866976fdbc8e0a6017.webp",
-     "mcap": 6795.942955937707
+     "symbol": "善绵绵",
+     "chain": "bsc",
+     "ca": "0xd3675761249463eecd666990a064e253f125916a",
+     "icon": "https://assets.geckoterminal.com/hnnx0kzlotg16k51rea61b2q7lp8",
+     "mcap": 1968047.894
+    },
+    {
+     "symbol": "羊羊得亿",
+     "chain": "bsc",
+     "ca": "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777",
+     "icon": "https://sgrs.debot.ai/logo/91e6790202721f43d01f72dfe319a45e.webp",
+     "mcap": 401994.8443
     }
    ]
   },
   {
-   "name": "动物系与量子梗余温",
-   "desc": "量子狗、量子羊、WUF 这类动物加量子梗还在 BSC 和 Solana 上零星放量，属于上一波热点的尾盘，资金小规模试错。",
+   "name": "动物系在 Solana 继续围猎",
+   "desc": "neko、shep、WOFL、WUF 等动物币同日上线，延续 Solana 动物系的老套路，资金靠社区情绪和短时冲量博弈，量能普遍在百万美元上下，退潮也快。",
    "tokens": [
     {
-     "symbol": "量子狗",
-     "chain": "bsc",
-     "ca": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-     "icon": "https://sgrs.debot.ai/logo/535257a6cc4d7144934f69b73d78b422.webp",
-     "mcap": 108915.3954
-    },
-    {
-     "symbol": "量子羊",
-     "chain": "bsc",
-     "ca": "0xb17188811A887E0a4d22c9491024563f79577777",
-     "icon": "https://cdn.dexscreener.com/cms/images/CxNQJ3IcZJgwFC5b?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 10956
-    },
-    {
-     "symbol": "WUF",
+     "symbol": "neko",
      "chain": "sol",
-     "ca": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump",
-     "icon": "ElGhvndppkE2GSH_",
-     "mcap": 22138
+     "ca": "CPmzyJcUnW5HnNsxANNdo8WUihyPTjrKvdT8zQ1Qpump",
+     "icon": "https://sgrs.debot.ai/logo/33e926b59d9cf0c88957210d5d54f30a.webp",
+     "mcap": 1796.1783215937894
+    },
+    {
+     "symbol": "shep",
+     "chain": "sol",
+     "ca": "AM6uqBYn2omMtPSpkArAmNgAT3Z7KB1iFinczN6ipump",
+     "icon": "https://sgrs.debot.ai/logo/7c1b55a436f696cd3cc485d24e327711.webp",
+     "mcap": 2210.775698999998
+    },
+    {
+     "symbol": "WOFL",
+     "chain": "sol",
+     "ca": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
+     "icon": "hTmXKX7O16vE7BSw",
+     "mcap": 178345
+    }
+   ]
+  },
+  {
+   "name": "名人梗与教皇狗情绪盘",
+   "desc": "Pope Leo XIV Dog 以 415 万美元量领跑动物系，Fudel Castro 等名人梗同步出现，属于典型情绪驱动型围猎，资金看重话题传播而非基本面。",
+   "tokens": [
+    {
+     "symbol": "Max",
+     "chain": "sol",
+     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "icon": "https://sgrs.debot.ai/logo/9f8a3cac6d5bb19dbc267c1dbbc93830.webp",
+     "mcap": 1501139.2004517831
+    },
+    {
+     "symbol": "FUDEL",
+     "chain": "sol",
+     "ca": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
+     "icon": "https://sgrs.debot.ai/logo/08ed345e09c3877add5662139bd9d942.webp",
+     "mcap": 68440.25160297821
     }
    ]
   }
