@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T15:01:01.582122+08:00",
+ "generated_at": "2026-12-31T22:02:22.061455+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -103,21 +103,61 @@
      "mcap": 34404
     }
    ]
+  },
+  "evening": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#$火羊 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$SOCK 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$Max",
+     "chain": "sol",
+     "ca": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+     "hits": 7,
+     "icon": "https://cdn.dexscreener.com/cms/images/y1weOMK_Soe6eJfq?width=800&height=800&quality=95&format=auto",
+     "mcap": 4014187
+    },
+    {
+     "symbol": "$火羊",
+     "chain": "bsc",
+     "ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+     "hits": 2
+    },
+    {
+     "symbol": "$faucet",
+     "chain": "sol",
+     "ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/d3id0TK8jlsAy5o-?width=800&height=800&quality=95&format=auto",
+     "mcap": 461661
+    }
+   ]
   }
  },
  "tags": [
-  {
-   "text": "#$火羊 同名代币",
-   "coin_symbol": "$火羊",
-   "coin_ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
-   "coin_chain": "bsc"
-  },
-  {
-   "text": "#$SOCK 同名代币",
-   "coin_symbol": "$SOCK",
-   "coin_ca": "0xca52000000000000000000422ea7dacdf6c17777",
-   "coin_chain": "bsc"
-  },
   {
    "text": "#动物Meme持续发酵",
    "coin_symbol": "$Max",
@@ -126,32 +166,20 @@
   },
   {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$火羊",
-   "coin_ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+   "coin_symbol": "$羊茅",
+   "coin_ca": "0x858fdd32e0cb69d6ba5c404da71c74e8f0bc7777",
    "coin_chain": "bsc"
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$faucet",
-   "coin_ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "coin_symbol": "$GABL",
+   "coin_ca": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
    "coin_chain": "sol"
   }
  ],
  "history": {
   "2026-12-31": {
    "tags": [
-    {
-     "text": "#$火羊 同名代币",
-     "coin_symbol": "$火羊",
-     "coin_ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
-     "coin_chain": "bsc"
-    },
-    {
-     "text": "#$SOCK 同名代币",
-     "coin_symbol": "$SOCK",
-     "coin_ca": "0xca52000000000000000000422ea7dacdf6c17777",
-     "coin_chain": "bsc"
-    },
     {
      "text": "#动物Meme持续发酵",
      "coin_symbol": "$Max",
@@ -160,14 +188,14 @@
     },
     {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$火羊",
-     "coin_ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+     "coin_symbol": "$羊茅",
+     "coin_ca": "0x858fdd32e0cb69d6ba5c404da71c74e8f0bc7777",
      "coin_chain": "bsc"
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$faucet",
-     "coin_ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+     "coin_symbol": "$GABL",
+     "coin_ca": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
      "coin_chain": "sol"
     }
    ],
@@ -197,7 +225,32 @@
      "hits": 1
     }
    ],
-   "evening": []
+   "evening": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 7
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 7
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 5
+    },
+    {
+     "text": "#$火羊 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$SOCK 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 1
+    }
+   ]
   }
  }
 }
