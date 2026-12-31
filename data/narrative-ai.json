@@ -1,132 +1,124 @@
 {
- "updated_at": "2026-12-31T15:00:14.770+08:00",
+ "updated_at": "2026-12-31T22:01:52.498+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "AI代理做市题材批量点火",
-   "desc": "AI做市叙事集中爆发，资金抢跑上线不到一小时的新盘，Solana早鸟盘成主战场。",
+   "name": "Solana 视频叙事双雄抢跑",
+   "desc": "Gabl TV 与 SolTube 上线即爆量，资金押注“内容上链”新题材，短时冲高后接力盘明显。",
+   "tokens": [
+    {
+     "symbol": "GABL",
+     "chain": "sol",
+     "ca": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+     "icon": "https://sgrs.debot.ai/logo/b897cabc0968ca81347f90ea62f945af.webp",
+     "mcap": 84921.34116433201
+    },
+    {
+     "symbol": "SOLTUBE",
+     "chain": "sol",
+     "ca": "54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump",
+     "icon": "https://sgrs.debot.ai/logo/e05b2aeb8d25955f5cb87f8aacc86be1.webp",
+     "mcap": 31987.009468757635
+    }
+   ]
+  },
+  {
+   "name": "BSC 羊群集体点火围猎",
+   "desc": "BSC 羊系 meme 批量上新，飞羊领跑、羊茅与咩都不买紧随，社区羊群效应推动资金抱团。",
+   "tokens": [
+    {
+     "symbol": "飞羊",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000003912ca67a7ce977777",
+     "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
+     "mcap": 897550.2535
+    },
+    {
+     "symbol": "羊茅",
+     "chain": "bsc",
+     "ca": "0x858fdd32e0cb69d6ba5c404da71c74e8f0bc7777",
+     "icon": "https://sgrs.debot.ai/logo/73164b0e88aff4ff31b36307c96f811e.png",
+     "mcap": 43975.89204
+    },
+    {
+     "symbol": "咩都不买",
+     "chain": "bsc",
+     "ca": "0xca5200000000000000000078722d7eed2e7e7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreig2sgece7h2to5h3bnydxd776hndxaost3urthat6xcwaogpqrgae.webp",
+     "mcap": 3437.512014
+    }
+   ]
+  },
+  {
+   "name": "自我复制题材 AI 代理狂欢",
+   "desc": "faucet 与 SIR 主打自我复制概念，AI 代理叙事被资金快速放大，早鸟抢跑情绪浓厚。",
    "tokens": [
     {
      "symbol": "faucet",
      "chain": "sol",
      "ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
      "icon": "https://sgrs.debot.ai/logo/54e2173576ad8209656e2eea11b33641.webp",
-     "mcap": 113381.72302862706
+     "mcap": 464979.83169523586
     },
     {
-     "symbol": "CLAUDE",
+     "symbol": "SIR",
      "chain": "sol",
-     "ca": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
-     "icon": "https://sgrs.debot.ai/logo/3311d2e8aaace097a299e894b23cb647.webp",
-     "mcap": 59362.10474898697
-    },
-    {
-     "symbol": "AMM",
-     "chain": "sol",
-     "ca": "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA",
-     "icon": "https://cdn.dexscreener.com/cms/images/3OV-2pzvxTiV9c9L?quality=95&size=lg",
-     "mcap": 11923.089020000001
+     "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+     "icon": "https://sgrs.debot.ai/logo/63ec6fc1bddf14cf0af572dfe2a69f8f.webp",
+     "mcap": 448493.76380541135
     }
    ]
   },
   {
-   "name": "BSC羊系动物盘羊群围猎",
-   "desc": "中文盘接力点火，羊系动物币扎堆上线，BSC散户抱团冲量，成交额快速堆高。",
+   "name": "极简口号币情绪 FOMO",
+   "desc": "符号“1”与 Signal 靠极简叙事吸睛，上线即冲量，短线资金追逐情绪共识而非基本面。",
    "tokens": [
     {
-     "symbol": "火羊",
-     "chain": "bsc",
-     "ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
-     "icon": "https://sgrs.debot.ai/logo/d315700452490684a70e32a09ecef48e.webp",
-     "mcap": 216972.10198580418
-    },
-    {
-     "symbol": "飞羊",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000003912ca67a7ce977777",
-     "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
-     "mcap": 260185.97530000002
-    },
-    {
-     "symbol": "火球",
-     "chain": "bsc",
-     "ca": "0x966350300ffb8500a4fa33ce4866b93043a17777",
-     "icon": "https://sgrs.debot.ai/logo/b07068d3e886a1138c1457d5a4a7b4b0.webp",
-     "mcap": 77723.27407601273
-    }
-   ]
-  },
-  {
-   "name": "跨链同名盘火羊双线抢跑",
-   "desc": "同名火羊在Solana与BSC同步上线，跨链套利盘快速介入，18分钟即拉出量能。",
-   "tokens": [
-    {
-     "symbol": "火羊",
-     "chain": "bsc",
-     "ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
-     "icon": "https://sgrs.debot.ai/logo/d315700452490684a70e32a09ecef48e.webp",
-     "mcap": 216972.10198580418
-    },
-    {
-     "symbol": "UPONLY",
-     "chain": "bsc",
-     "ca": "0xf076c0e1051564aa06155cb6e9c0e191f6997777",
-     "icon": "https://sgrs.debot.ai/logo/2857503b22f34c3c8e7b86dd8f471c6c.png",
-     "mcap": 128881.15929999998
-    }
-   ]
-  },
-  {
-   "name": "Solana新盘接力FOMO升温",
-   "desc": "上线数小时的新币持续接力，资金从早期龙头向二线盘扩散，情绪偏FOMO。",
-   "tokens": [
-    {
-     "symbol": "YUTO",
+     "symbol": "1",
      "chain": "sol",
-     "ca": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
-     "icon": "https://sgrs.debot.ai/logo/c4cd65439401ebe41b80a42414e2ea53.webp",
-     "mcap": 69163.97813899614
+     "ca": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump",
+     "icon": "https://sgrs.debot.ai/logo/1555d0311abdcbfd3de08c4dfd1b30b9.webp",
+     "mcap": 47038.451388165275
     },
+    {
+     "symbol": "Signal",
+     "chain": "sol",
+     "ca": "5BiNZFKEQQUepYmoo5usenkLMNnXMcrxtmajM9V8pump",
+     "icon": "https://sgrs.debot.ai/logo/379ceb7fc6d03057a8b1d87bae34c5e0.webp",
+     "mcap": 15433.814700129666
+    }
+   ]
+  },
+  {
+   "name": "动物正义事件驱动恐慌盘",
+   "desc": "Katniss 借“Justice For Katniss”事件题材发酵，情绪盘快速聚集，资金短线博弈事件热度。",
+   "tokens": [
+    {
+     "symbol": "Katniss",
+     "chain": "sol",
+     "ca": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
+     "icon": "https://sgrs.debot.ai/logo/6975a61c10a595c85dc96a4108b02228.webp",
+     "mcap": 134283.54039392524
+    }
+   ]
+  },
+  {
+   "name": "AI 资讯与自我意识概念接力",
+   "desc": "AINN 与 SAM 延续 AI 叙事，资讯网络与自我意识 meme 接力，资金在 AI 板块内部轮动。",
+   "tokens": [
     {
      "symbol": "AINN",
      "chain": "sol",
      "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
      "icon": "https://sgrs.debot.ai/logo/3cb972603d52a7e37bb0744153aa39cf.webp",
-     "mcap": 1619404.2491813086
+     "mcap": 1454008.4046644655
     },
     {
-     "symbol": "SOLICUP",
+     "symbol": "SAM",
      "chain": "sol",
-     "ca": "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump",
-     "icon": "8kWS9QRGffZhR2SM",
-     "mcap": 84278
-    }
-   ]
-  },
-  {
-   "name": "通缩叙事与老盘余温",
-   "desc": "通缩概念DTC仍有人接，老盘mimbo、QUANT靠存量资金维持热度，新老交替明显。",
-   "tokens": [
-    {
-     "symbol": "DTC",
-     "chain": "bsc",
-     "ca": "0xa25c0845a7f229721cf2d0026ce16c20c7117777",
-     "icon": "https://sgrs.debot.ai/logo/3e54e50b51697de09805906e7256aba2.webp",
-     "mcap": 5768.179802000001
-    },
-    {
-     "symbol": "mimbo",
-     "chain": "sol",
-     "ca": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-     "icon": "L5Gi6q6OJhvwvDQK",
-     "mcap": 131788
-    },
-    {
-     "symbol": "QUANT",
-     "chain": "sol",
-     "ca": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
-     "icon": "https://sgrs.debot.ai/logo/dbc64540f861c14529ff10423a7fa309.webp",
-     "mcap": 180631.57250192968
+     "ca": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+     "icon": "https://cdn.dexscreener.com/cms/images/QAxhsUCwo4XSaQ-d?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 163872
     }
    ]
   }
