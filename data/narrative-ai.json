@@ -1,159 +1,166 @@
 {
- "updated_at": "2027-01-01T15:00:08.315+08:00",
+ "updated_at": "2027-01-01T22:01:43.193+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana新币开盘即巅峰",
-   "desc": "上线不到一小时就冲上千万量级，MARGARET和Dex几乎同时点火，资金抢的是最早那几笔成交。",
+   "name": "自我复制狂潮席卷Solana",
+   "desc": "同题材批量点火，资金在复制叙事里快速轮动；CINDERWAKE 39分钟冲到9628K，SIR 两日稳居第二，faucet 与 FART 仍在接力。",
    "tokens": [
     {
-     "symbol": "MARGARET",
+     "symbol": "CINDERWAKE",
      "chain": "sol",
-     "ca": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-     "icon": "https://sgrs.debot.ai/logo/257429a62f3af186f0ee87d7a8cf8a71.webp",
-     "mcap": 85465.56036879729
+     "ca": "4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump",
+     "icon": "https://sgrs.debot.ai/logo/ca8bb444da990ec95636f637ee874304.png",
+     "mcap": 20069.393466281002
     },
-    {
-     "symbol": "Dex",
-     "chain": "sol",
-     "ca": "7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump",
-     "icon": "https://sgrs.debot.ai/logo/567c17166fc9a70b1c1711c2e1fe3199.webp",
-     "mcap": 53055.64446212148
-    },
-    {
-     "symbol": "G.O.A.T",
-     "chain": "sol",
-     "ca": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
-     "icon": "https://sgrs.debot.ai/logo/3f2b9470c6bf3430f0e8d322a019d5d3.webp",
-     "mcap": 39577.182650331015
-    }
-   ]
-  },
-  {
-   "name": "火星系双胞胎跨链互搏",
-   "desc": "BSC上MarsCity和火星城相隔一分钟上线，同一叙事左右手互打，短线资金在两边来回切。",
-   "tokens": [
-    {
-     "symbol": "MarsCity",
-     "chain": "bsc",
-     "ca": "0xca52000000000000000000a186e23c0a13a27777",
-     "icon": "https://sgrs.debot.ai/logo/a2051dab34af60ffc3e7bbac486d0a70.png",
-     "mcap": 7911.959794
-    },
-    {
-     "symbol": "火星城",
-     "chain": "bsc",
-     "ca": "0xca52000000000000000000b6201c817cad647777",
-     "icon": "https://sgrs.debot.ai/logo/bafkreidhvffjpl3omm76e7rnp5qbrmhq2fckzxiwv3dt44v36bbgrscxz4.webp",
-     "mcap": 4911.546539
-    },
-    {
-     "symbol": "SaturnCoin",
-     "chain": "bsc",
-     "ca": "0xca52000000000000000000271706cb78232e7777",
-     "icon": "https://cdn.dexscreener.com/cms/images/85aGqjBipu35d8xW?quality=95&size=lg",
-     "mcap": 10646.69958
-    }
-   ]
-  },
-  {
-   "name": "自复制叙事卷土重来",
-   "desc": "SIR和faucet把自我复制概念重新包装，AI代理热度退潮后，这条老梗靠新符号再吃一波。",
-   "tokens": [
     {
      "symbol": "SIR",
      "chain": "sol",
      "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
      "icon": "https://sgrs.debot.ai/logo/63ec6fc1bddf14cf0af572dfe2a69f8f.webp",
-     "mcap": 793717.2332574115
+     "mcap": 1449296.1097653785
     },
     {
      "symbol": "faucet",
      "chain": "sol",
      "ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
      "icon": "https://sgrs.debot.ai/logo/54e2173576ad8209656e2eea11b33641.webp",
-     "mcap": 147569.55468749584
-    },
+     "mcap": 199451.137807279
+    }
+   ]
+  },
+  {
+   "name": "AI自省代理抢跑早鸟",
+   "desc": "Solana 早鸟围猎 AI 代理概念，SAM 一日4216K、AINN 两日3249K，AGENT4 十小时428K，资金正从老叙事向新符号迁移。",
+   "tokens": [
     {
      "symbol": "SAM",
      "chain": "sol",
      "ca": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
      "icon": "https://sgrs.debot.ai/logo/c1fea2044798964d0f6db194b817c1db.webp",
-     "mcap": 216169.5199182261
-    }
-   ]
-  },
-  {
-   "name": "2027穿越梗提前开炒",
-   "desc": "FIRST2027把未来年份做成符号，纯情绪盘，买的是时间错位的荒诞感而非基本面。",
-   "tokens": [
-    {
-     "symbol": "FIRST2027",
-     "chain": "sol",
-     "ca": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
-     "icon": "https://sgrs.debot.ai/logo/c532e7b4d6affeeae3e6ea3f91d133cc.webp",
-     "mcap": 15931.568168945803
+     "mcap": 520875.40444152756
     },
-    {
-     "symbol": "Mogwarts",
-     "chain": "sol",
-     "ca": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
-     "icon": "https://cdn.dexscreener.com/cms/images/uPK8fBLHR5bH8iUG?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 29025
-    }
-   ]
-  },
-  {
-   "name": "BSC羊群集体过火",
-   "desc": "飞羊、火羊、三羊开泰扎堆上线，中文盘熟悉的生肖模板复刻，量能分散但氛围一致。",
-   "tokens": [
-    {
-     "symbol": "飞羊",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000003912ca67a7ce977777",
-     "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
-     "mcap": 814305.2641
-    },
-    {
-     "symbol": "火羊",
-     "chain": "bsc",
-     "ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
-     "icon": "https://sgrs.debot.ai/logo/d315700452490684a70e32a09ecef48e.webp",
-     "mcap": 274060.5337520372
-    },
-    {
-     "symbol": "三羊开泰",
-     "chain": "bsc",
-     "ca": "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
-     "icon": "https://cdn.dexscreener.com/cms/images/zhVN2uiOe0bjnv-7?width=800&height=800&quality=95&format=auto",
-     "mcap": 322739.1554
-    }
-   ]
-  },
-  {
-   "name": "AI新闻与龙系冷启动",
-   "desc": "AINN和Druk走的是慢热路线，量不大但持续有单，像是提前埋伏下一波题材轮动。",
-   "tokens": [
     {
      "symbol": "AINN",
      "chain": "sol",
      "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
      "icon": "https://sgrs.debot.ai/logo/3cb972603d52a7e37bb0744153aa39cf.webp",
-     "mcap": 970246.874500724
-    },
-    {
-     "symbol": "Druk",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000005d9f4c8f525aaa7777",
-     "icon": "https://sgrs.debot.ai/logo/3327a30fb5e84c66ed81f4602a17bce9.webp",
-     "mcap": 169365.69801273133
+     "mcap": 783967.2409452018
     },
     {
      "symbol": "AGENT4",
      "chain": "sol",
      "ca": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/XlEYAPIue_yhwgP8?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 195626
+     "icon": "https://sgrs.debot.ai/logo/c9776c15ad9d30f4e2b8688eaa2ad3b7.webp",
+     "mcap": 49449.744356082454
+    }
+   ]
+  },
+  {
+   "name": "BSC羊群批量点火新年盘",
+   "desc": "BSC 中文盘集体狂欢，MUTANT 22分钟3776K领跑，HNY 17分钟2476K紧随，飞羊与三羊开泰形成羊系抱团。",
+   "tokens": [
+    {
+     "symbol": "MUTANT",
+     "chain": "bsc",
+     "ca": "0x0573baaf45e23c343ec21b6dc1c907df0c457777",
+     "icon": "https://sgrs.debot.ai/logo/af1bffd4c4b9961e222405b44028f7c3.webp",
+     "mcap": 44595.55931719078
+    },
+    {
+     "symbol": "HNY",
+     "chain": "sol",
+     "ca": "8GDWMkMYqy1Hi65thMap7yd65UZP2sMUJKv5mNivpump",
+     "icon": "https://sgrs.debot.ai/logo/6293938c4b29f63aca772433b188ff6d.webp",
+     "mcap": 5260.096868999995
+    },
+    {
+     "symbol": "飞羊",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000003912ca67a7ce977777",
+     "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
+     "mcap": 864289.9896
+    }
+   ]
+  },
+  {
+   "name": "古埃及寓言与元铢的东方叙事",
+   "desc": "中文社区偏爱文化梗，替法老疼的人一小时2355K、元铢33分钟1223K，资金在寓言与货币符号间做短线接力。",
+   "tokens": [
+    {
+     "symbol": "替法老疼的人",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000a1f73362d3f4357777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibnmyj3sjyls6rkx26v6ka2ff54svmosfyrddlfsgqxbtvwxf3gpq.webp",
+     "mcap": 15516.953979999998
+    },
+    {
+     "symbol": "元铢",
+     "chain": "bsc",
+     "ca": "0xca5200000000000000000085a438409181df7777",
+     "icon": "https://sgrs.debot.ai/logo/3547c562f7a8ce97bd537bd0d3ebd0f5.webp",
+     "mcap": 4720.171789999999
+    },
+    {
+     "symbol": "Z",
+     "chain": "bsc",
+     "ca": "0xb19883a45d4803369953f7d93f989febb3f07777",
+     "icon": "https://sgrs.debot.ai/logo/11b71c01cff0d29c4529c4e50c6371cd.png",
+     "mcap": 4970.218604175732
+    }
+   ]
+  },
+  {
+   "name": "跨链同名币齐夏双线围猎",
+   "desc": "同一符号在 Solana 与 BSC 同时上线，齐夏两链合计731K，资金在跨链价差间来回搬运，典型中文盘打法。",
+   "tokens": [
+    {
+     "symbol": "齐夏",
+     "chain": "sol",
+     "ca": "H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/GGCptQGr8ZgJWgmI?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 45897
+    },
+    {
+     "symbol": "Skip",
+     "chain": "sol",
+     "ca": "veEt1EaMZtJK8qPi1kRSQbD6jqV71RRQU7Gw1eCZN67",
+     "icon": "https://sgrs.debot.ai/logo/08a3fe31d4f9684271de44ca5bc1771f.webp",
+     "mcap": 1640.3249484917815
+    },
+    {
+     "symbol": "COMPUTER",
+     "chain": "sol",
+     "ca": "AfQT8bvcJbJa1m4U8V7k8Qtrak2SnhZxNNqmraC6RPdQ",
+     "icon": "https://sgrs.debot.ai/logo/57ce573d62354a3d45970036530ada28.png",
+     "mcap": 11541.327177473202
+    }
+   ]
+  },
+  {
+   "name": "动物系老梗余温与恐慌盘",
+   "desc": "Opiumbird、FARTYBIRD、DEX 等动物系成交量回落至百万级以下，早期资金已撤，剩下的是接盘与恐慌出逃。",
+   "tokens": [
+    {
+     "symbol": "Opium",
+     "chain": "sol",
+     "ca": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/_A295-AGO2PUpSL8?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 130832
+    },
+    {
+     "symbol": "FARTYBIRD",
+     "chain": "sol",
+     "ca": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
+     "icon": "https://cdn.dexscreener.com/cms/images/IY_a0FYibiDmTRDa?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 110136
+    },
+    {
+     "symbol": "DEX",
+     "chain": "sol",
+     "ca": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
+     "icon": "7TMkSkkgP-NbA10l",
+     "mcap": 95805
     }
    ]
   }
