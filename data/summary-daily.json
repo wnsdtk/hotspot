@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T10:01:07.203188+08:00",
+ "generated_at": "2027-01-01T15:00:37.587967+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -56,21 +56,62 @@
      "mcap": 658334
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 4
+    },
+    {
+     "text": "#$SF 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#$KEN 同名代币",
+     "hits": 1
+    },
+    {
+     "text": "#AI/Agent概念持续发酵",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$SIR",
+     "chain": "sol",
+     "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+     "hits": 5,
+     "icon": "https://cdn.dexscreener.com/cms/images/SKx7MrGF2mpWMBCK?width=800&height=800&quality=95&format=auto",
+     "mcap": 766523
+    },
+    {
+     "symbol": "$SF",
+     "chain": "sol",
+     "ca": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
+     "hits": 2,
+     "icon": "https://cdn.dexscreener.com/cms/images/Dc2fjNJ6odOVk5P1?width=800&height=800&quality=95&format=auto",
+     "mcap": 20045
+    },
+    {
+     "symbol": "$MOONCOIN",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000daad25e5864a497777",
+     "hits": 2,
+     "mcap": 33331
+    }
+   ]
   }
  },
  "tags": [
-  {
-   "text": "#$SF 同名代币",
-   "coin_symbol": "$SF",
-   "coin_ca": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
-   "coin_chain": "sol"
-  },
-  {
-   "text": "#$KEN 同名代币",
-   "coin_symbol": "$KEN",
-   "coin_ca": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
-   "coin_chain": "sol"
-  },
   {
    "text": "#动物Meme持续发酵",
    "coin_symbol": "$SIR",
@@ -78,9 +119,15 @@
    "coin_chain": "sol"
   },
   {
+   "text": "#BSC链新币最密集",
+   "coin_symbol": "$MarsCity",
+   "coin_ca": "0xca52000000000000000000a186e23c0a13a27777",
+   "coin_chain": "bsc"
+  },
+  {
    "text": "#新币发行加速",
-   "coin_symbol": "$SF",
-   "coin_ca": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
+   "coin_symbol": "$MARGARET",
+   "coin_ca": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
    "coin_chain": "sol"
   }
  ],
@@ -88,27 +135,21 @@
   "2027-01-01": {
    "tags": [
     {
-     "text": "#$SF 同名代币",
-     "coin_symbol": "$SF",
-     "coin_ca": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
-     "coin_chain": "sol"
-    },
-    {
-     "text": "#$KEN 同名代币",
-     "coin_symbol": "$KEN",
-     "coin_ca": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
-     "coin_chain": "sol"
-    },
-    {
      "text": "#动物Meme持续发酵",
      "coin_symbol": "$SIR",
      "coin_ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
      "coin_chain": "sol"
     },
     {
+     "text": "#BSC链新币最密集",
+     "coin_symbol": "$MarsCity",
+     "coin_ca": "0xca52000000000000000000a186e23c0a13a27777",
+     "coin_chain": "bsc"
+    },
+    {
      "text": "#新币发行加速",
-     "coin_symbol": "$SF",
-     "coin_ca": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
+     "coin_symbol": "$MARGARET",
+     "coin_ca": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
      "coin_chain": "sol"
     }
    ],
