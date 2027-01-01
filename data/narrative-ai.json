@@ -1,145 +1,159 @@
 {
- "updated_at": "2027-01-01T10:00:38.847+08:00",
+ "updated_at": "2027-01-01T15:00:08.315+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "自我进化概念批量点火",
-   "desc": "Solana 上“自我改进/自我复制”系新币扎堆上线，叙事同质化但资金照单全收，早鸟抢跑后接力盘迅速跟上。",
+   "name": "Solana新币开盘即巅峰",
+   "desc": "上线不到一小时就冲上千万量级，MARGARET和Dex几乎同时点火，资金抢的是最早那几笔成交。",
    "tokens": [
     {
-     "symbol": "ROKO",
+     "symbol": "MARGARET",
      "chain": "sol",
-     "ca": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
-     "icon": "https://sgrs.debot.ai/logo/cc8e95230953de70ebbbe62aa5527ab1.webp",
-     "mcap": 10998.733361661461
+     "ca": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+     "icon": "https://sgrs.debot.ai/logo/257429a62f3af186f0ee87d7a8cf8a71.webp",
+     "mcap": 85465.56036879729
+    },
+    {
+     "symbol": "Dex",
+     "chain": "sol",
+     "ca": "7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump",
+     "icon": "https://sgrs.debot.ai/logo/567c17166fc9a70b1c1711c2e1fe3199.webp",
+     "mcap": 53055.64446212148
+    },
+    {
+     "symbol": "G.O.A.T",
+     "chain": "sol",
+     "ca": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
+     "icon": "https://sgrs.debot.ai/logo/3f2b9470c6bf3430f0e8d322a019d5d3.webp",
+     "mcap": 39577.182650331015
+    }
+   ]
+  },
+  {
+   "name": "火星系双胞胎跨链互搏",
+   "desc": "BSC上MarsCity和火星城相隔一分钟上线，同一叙事左右手互打，短线资金在两边来回切。",
+   "tokens": [
+    {
+     "symbol": "MarsCity",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000a186e23c0a13a27777",
+     "icon": "https://sgrs.debot.ai/logo/a2051dab34af60ffc3e7bbac486d0a70.png",
+     "mcap": 7911.959794
+    },
+    {
+     "symbol": "火星城",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000b6201c817cad647777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreidhvffjpl3omm76e7rnp5qbrmhq2fckzxiwv3dt44v36bbgrscxz4.webp",
+     "mcap": 4911.546539
+    },
+    {
+     "symbol": "SaturnCoin",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000271706cb78232e7777",
+     "icon": "https://cdn.dexscreener.com/cms/images/85aGqjBipu35d8xW?quality=95&size=lg",
+     "mcap": 10646.69958
+    }
+   ]
+  },
+  {
+   "name": "自复制叙事卷土重来",
+   "desc": "SIR和faucet把自我复制概念重新包装，AI代理热度退潮后，这条老梗靠新符号再吃一波。",
+   "tokens": [
+    {
+     "symbol": "SIR",
+     "chain": "sol",
+     "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+     "icon": "https://sgrs.debot.ai/logo/63ec6fc1bddf14cf0af572dfe2a69f8f.webp",
+     "mcap": 793717.2332574115
+    },
+    {
+     "symbol": "faucet",
+     "chain": "sol",
+     "ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+     "icon": "https://sgrs.debot.ai/logo/54e2173576ad8209656e2eea11b33641.webp",
+     "mcap": 147569.55468749584
     },
     {
      "symbol": "SAM",
      "chain": "sol",
      "ca": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
      "icon": "https://sgrs.debot.ai/logo/c1fea2044798964d0f6db194b817c1db.webp",
-     "mcap": 257093.60070053296
-    },
-    {
-     "symbol": "SIR",
-     "chain": "sol",
-     "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-     "icon": "https://sgrs.debot.ai/logo/63ec6fc1bddf14cf0af572dfe2a69f8f.webp",
-     "mcap": 485404.21113802283
+     "mcap": 216169.5199182261
     }
    ]
   },
   {
-   "name": "同名双链同步开盘",
-   "desc": "SF RACING 与 Kencoin 在 Solana、BSC 两链几乎同时上线，资金双向对赌，Solana 端量能明显占优。",
+   "name": "2027穿越梗提前开炒",
+   "desc": "FIRST2027把未来年份做成符号，纯情绪盘，买的是时间错位的荒诞感而非基本面。",
    "tokens": [
     {
-     "symbol": "SF",
+     "symbol": "FIRST2027",
      "chain": "sol",
-     "ca": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
-     "icon": "https://sgrs.debot.ai/logo/a2e97f6b252524927e2774242f01edbd.webp",
-     "mcap": 309276.97706252174
+     "ca": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
+     "icon": "https://sgrs.debot.ai/logo/c532e7b4d6affeeae3e6ea3f91d133cc.webp",
+     "mcap": 15931.568168945803
     },
     {
-     "symbol": "KEN",
+     "symbol": "Mogwarts",
      "chain": "sol",
-     "ca": "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/5r9iKX4v10vNYtMH?quality=95&size=lg",
-     "mcap": 34718.16835166226
+     "ca": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+     "icon": "https://cdn.dexscreener.com/cms/images/uPK8fBLHR5bH8iUG?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 29025
     }
    ]
   },
   {
-   "name": "AI 新闻概念情绪升温",
-   "desc": "AI News Network 上线一天量能仍居前列，AI 代理题材持续吸金，资金在新闻叙事与 meme 之间来回切换。",
-   "tokens": [
-    {
-     "symbol": "AINN",
-     "chain": "sol",
-     "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-     "icon": "https://sgrs.debot.ai/logo/3cb972603d52a7e37bb0744153aa39cf.webp",
-     "mcap": 1060112.8582239
-    },
-    {
-     "symbol": "GMP",
-     "chain": "sol",
-     "ca": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/Vjg8Tue4Noxr7T4T?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1294
-    }
-   ]
-  },
-  {
-   "name": "BSC 羊系中文盘围猎",
-   "desc": "飞羊、火羊、三羊开泰扎堆 BSC，中文社区羊群效应明显，开盘即被围猎，量能集中在头部几只。",
+   "name": "BSC羊群集体过火",
+   "desc": "飞羊、火羊、三羊开泰扎堆上线，中文盘熟悉的生肖模板复刻，量能分散但氛围一致。",
    "tokens": [
     {
      "symbol": "飞羊",
      "chain": "bsc",
      "ca": "0xca520000000000000000003912ca67a7ce977777",
      "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
-     "mcap": 1035219.267
+     "mcap": 814305.2641
     },
     {
      "symbol": "火羊",
      "chain": "bsc",
      "ca": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
      "icon": "https://sgrs.debot.ai/logo/d315700452490684a70e32a09ecef48e.webp",
-     "mcap": 335758.1542572183
+     "mcap": 274060.5337520372
     },
     {
      "symbol": "三羊开泰",
      "chain": "bsc",
      "ca": "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
      "icon": "https://cdn.dexscreener.com/cms/images/zhVN2uiOe0bjnv-7?width=800&height=800&quality=95&format=auto",
-     "mcap": 424588.4035
+     "mcap": 322739.1554
     }
    ]
   },
   {
-   "name": "2027 时间叙事押注",
-   "desc": "以 2027 为名的币在 Solana、BSC 密集出现，赌的是时间节点情绪，资金小仓位试盘、快进快出。",
+   "name": "AI新闻与龙系冷启动",
+   "desc": "AINN和Druk走的是慢热路线，量不大但持续有单，像是提前埋伏下一波题材轮动。",
    "tokens": [
     {
-     "symbol": "2027",
+     "symbol": "AINN",
      "chain": "sol",
-     "ca": "A8cDA7jpP7dmF7EB6pmfQWXVoLbcfESfUNwzT4gjpump",
-     "icon": "https://cdn.dexscreener.com/cms/images/kXd6stzpAPYKRvB9?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1238
+     "ca": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+     "icon": "https://sgrs.debot.ai/logo/3cb972603d52a7e37bb0744153aa39cf.webp",
+     "mcap": 970246.874500724
     },
     {
-     "symbol": "10MLIVE",
-     "chain": "sol",
-     "ca": "AHs8AYAyEQG97dFy9ea7YrNiEWm6UEcQ65GZvagppump",
-     "icon": "https://cdn.dexscreener.com/cms/images/7iktqFIvHb_TYdXW?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 2124
-    },
-    {
-     "symbol": "开门红",
+     "symbol": "Druk",
      "chain": "bsc",
-     "ca": "0xca52000000000000000000a3ae46326f20277777",
-     "icon": "https://sgrs.debot.ai/logo/5924d4cfcd833b6d4c38851131495ef3.webp",
-     "mcap": 13337.4776
-    }
-   ]
-  },
-  {
-   "name": "水龙头复制盘接力",
-   "desc": "self-replicating faucet 上线不足一天量能已破百万，复制叙事接力自我进化系，短线资金抱团炒作。",
-   "tokens": [
-    {
-     "symbol": "faucet",
-     "chain": "sol",
-     "ca": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-     "icon": "https://sgrs.debot.ai/logo/54e2173576ad8209656e2eea11b33641.webp",
-     "mcap": 155987.8398906269
+     "ca": "0xca520000000000000000005d9f4c8f525aaa7777",
+     "icon": "https://sgrs.debot.ai/logo/3327a30fb5e84c66ed81f4602a17bce9.webp",
+     "mcap": 169365.69801273133
     },
     {
-     "symbol": "PUP",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000005ae601afa8879e7777",
-     "icon": "https://sgrs.debot.ai/logo/ac4daa2021c866511ab0ff8188d8b56f.webp",
-     "mcap": 22505.4536
+     "symbol": "AGENT4",
+     "chain": "sol",
+     "ca": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/XlEYAPIue_yhwgP8?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 195626
     }
    ]
   }
