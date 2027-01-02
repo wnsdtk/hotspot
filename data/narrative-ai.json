@@ -1,166 +1,152 @@
 {
- "updated_at": "2027-01-02T10:00:35.455+08:00",
+ "updated_at": "2027-01-02T15:04:04.155+08:00",
  "model": "deepseek-chat",
  "narratives": [
   {
-   "name": "Solana 战争叙事批量点火",
-   "desc": "战争题材集中爆发，Backed、WWIII、Peace 上线即放量，资金在战争与和平之间快速切换，早期筹码被疯抢。",
+   "name": "Solana开盘即巅峰的抢跑狂欢",
+   "desc": "上线一小时就冲到千万量级，早鸟资金在极短时间内完成建仓、拉盘、派发，典型的Solana新盘围猎节奏。",
    "tokens": [
     {
-     "symbol": "Backed",
+     "symbol": "GROKBOY",
      "chain": "sol",
-     "ca": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
-     "icon": "https://sgrs.debot.ai/logo/072901f0a458b5bb25d89b3c045a2d39.webp",
-     "mcap": 24644.34308563906
+     "ca": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+     "icon": "https://sgrs.debot.ai/logo/d10d2af4ecd3cda4bb85a9e2908bccb3.webp",
+     "mcap": 118287.21831363409
     },
     {
-     "symbol": "WWIII",
+     "symbol": "IPG",
      "chain": "sol",
-     "ca": "9k6RpUXt4PqJofzQjj8wc8q1PPTvw4udfAyxAA7dpump",
-     "icon": "https://sgrs.debot.ai/logo/b2fd2d7237291ac244436d9c5dff5ebb.webp",
-     "mcap": 1790.1888357952948
+     "ca": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
+     "icon": "https://sgrs.debot.ai/logo/739636049fe937bbbe6957d9b0deec7b.webp",
+     "mcap": 6881.228062138525
     },
     {
-     "symbol": "Peace",
+     "symbol": "PLETHORA",
      "chain": "sol",
-     "ca": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
-     "icon": "https://sgrs.debot.ai/logo/b09b7bdba35c05ca7b0c8cfa6d10e4b6.webp",
-     "mcap": 44305.16372927333
+     "ca": "FBdsvuy62nUtdmaPtF8j6269mRHT9AvzLGggBLaspump",
+     "icon": "https://sgrs.debot.ai/logo/5f2fea665767a93534ae9728632e8f69.webp",
+     "mcap": 3533.539079678423
     }
    ]
   },
   {
-   "name": "BSC 羊群集体冲锋",
-   "desc": "中文盘羊系代币扎堆上线，飞羊、三羊开泰、领头羊接力拉盘，BSC 社区羊群效应明显，资金抱团取暖。",
+   "name": "BSC羊群叙事批量点火",
+   "desc": "中文盘扎堆上羊系题材，领头羊、飞羊、三羊开泰接力出现，资金抱团蹭同一套叙事，短线情绪高度共振。",
    "tokens": [
+    {
+     "symbol": "领头羊",
+     "chain": "bsc",
+     "ca": "0xca5200000000000000000056c2b6b6685fe87777",
+     "icon": "https://sgrs.debot.ai/logo/6f4fdcf230164041b8a58dd0854b8921.webp",
+     "mcap": 10336.558860000001
+    },
     {
      "symbol": "飞羊",
      "chain": "bsc",
      "ca": "0xca520000000000000000003912ca67a7ce977777",
      "icon": "https://sgrs.debot.ai/logo/3032c01ca399170116dbc969bb958799.webp",
-     "mcap": 960259.5935
+     "mcap": 1127418.8560000001
     },
     {
      "symbol": "三羊开泰",
      "chain": "bsc",
      "ca": "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
-     "icon": "https://sgrs.debot.ai/logo/85530fe72aebef817c49702516902cf6.webp",
-     "mcap": 106048.26460000001
-    },
-    {
-     "symbol": "领头羊",
-     "chain": "bsc",
-     "ca": "0xca520000000000000000001257094a8ba7b17777",
-     "icon": "https://sgrs.debot.ai/logo/4b2db8ab06ba45d981d0a5327d2f204b.webp",
-     "mcap": 3989.013272
+     "icon": "https://cdn.dexscreener.com/cms/images/zhVN2uiOe0bjnv-7?width=800&height=800&quality=95&format=auto",
+     "mcap": 25689.70509
     }
    ]
   },
   {
-   "name": "AI 自我意识代理轮动",
-   "desc": "AI 代理叙事延续，SAM、SAN、SX3 等自我意识概念被反复炒作，资金在同类标的间轮动接力。",
+   "name": "AI代理概念继续被反复翻炒",
+   "desc": "Grok系与Claude系名字密集上线，项目方借AI热度快速发币，资金追的是符号联想而非实际产品。",
    "tokens": [
+    {
+     "symbol": "Grok5",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000005477d8bf985a067777",
+     "icon": "https://sgrs.debot.ai/logo/16d30dd53688c95d273ec8b7588067db.webp",
+     "mcap": 8634.648199
+    },
+    {
+     "symbol": "CLAUDETERM",
+     "chain": "sol",
+     "ca": "2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump",
+     "icon": "sKoejy8F100OtWEM",
+     "mcap": 28481
+    },
     {
      "symbol": "SAM",
      "chain": "sol",
      "ca": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
      "icon": "https://sgrs.debot.ai/logo/c1fea2044798964d0f6db194b817c1db.webp",
-     "mcap": 301701.25770399044
-    },
-    {
-     "symbol": "SAN",
-     "chain": "sol",
-     "ca": "EuQZPPtT52pJmUcFavyLVwFsZFJK9oy7fHNqbQj7pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/OW6t2IglFF78BnqG?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 1132
-    },
-    {
-     "symbol": "SX3",
-     "chain": "sol",
-     "ca": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
-     "icon": "R3J6nplqIZufKg8x",
-     "mcap": 207234
+     "mcap": 289995.40700015886
     }
    ]
   },
   {
-   "name": "Solana 新盘抢跑围猎",
-   "desc": "CLUSTER、LM、5Chan 上线数小时内成交飙升，早鸟资金围猎新盘，FOMO 情绪推高换手。",
+   "name": "古埃及与历史梗的情绪围猎",
+   "desc": "替法老疼的人、齐夏这类中文历史梗盘靠社区情绪驱动，量能集中在少数地址，散户跟风博弈。",
    "tokens": [
     {
-     "symbol": "CLUSTER",
-     "chain": "sol",
-     "ca": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
-     "icon": "https://sgrs.debot.ai/logo/4bbcf0b26d7e6b9503a3d8cd7aca4237.webp",
-     "mcap": 16257.693299356559
+     "symbol": "替法老疼的人",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000a1f73362d3f4357777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreibnmyj3sjyls6rkx26v6ka2ff54svmosfyrddlfsgqxbtvwxf3gpq.webp",
+     "mcap": 55235.43079
     },
     {
-     "symbol": "LM",
-     "chain": "sol",
-     "ca": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-     "icon": "https://sgrs.debot.ai/logo/5c00ec2b970d9dfe456b084577df64d1.webp",
-     "mcap": 287433.9960144388
-    },
-    {
-     "symbol": "5Chan",
-     "chain": "sol",
-     "ca": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
-     "icon": "https://sgrs.debot.ai/logo/043027fe9388c8e17702933dfb135a7f.webp",
-     "mcap": 14529.106312401025
+     "symbol": "齐夏",
+     "chain": "bsc",
+     "ca": "0xca52000000000000000000836fc2d907e0ed7777",
+     "icon": "https://sgrs.debot.ai/logo/bafkreigkevo64zpyxah6l5j33lc2hlggivzeianx4qxqeuztgyqatcqhei.webp",
+     "mcap": 60795.27573
     }
    ]
   },
   {
-   "name": "战争与和平情绪对冲",
-   "desc": "WAR、WWW 与 Peace 同台竞技，资金在战争与和平叙事间对冲押注，情绪博弈主导短线流向。",
+   "name": "战争与末日题材的恐慌式FOMO",
+   "desc": "WW3、WAR等末日叙事借地缘情绪吸引眼球，资金短线冲进冲出不恋战，波动极大。",
    "tokens": [
+    {
+     "symbol": "WW3",
+     "chain": "sol",
+     "ca": "6qGHfdsTVU9KKhqwp5GzxYXBYwCXN4uPP6FPmmSmpump",
+     "icon": "https://cdn.dexscreener.com/cms/images/Qh71pTq8yqqJw3J3?width=64&height=64&fit=crop&quality=95&format=auto",
+     "mcap": 14693
+    },
     {
      "symbol": "WAR",
      "chain": "sol",
      "ca": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
-     "icon": "https://cdn.dexscreener.com/cms/images/uu2SHv8hc5TU4RUA?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 162238
-    },
-    {
-     "symbol": "WWW",
-     "chain": "sol",
-     "ca": "EbrZRbPwrYwnuHtYPEzTv79MffgUhbi1dtBHeNLipump",
-     "icon": "https://cdn.dexscreener.com/cms/images/UisenGHcHCbTE_iS?width=64&height=64&fit=crop&quality=95&format=auto",
-     "mcap": 22971
+     "icon": "https://sgrs.debot.ai/logo/d956e786ca320359ab4b5780f57e0784.webp",
+     "mcap": 35108.65028858797
     },
     {
      "symbol": "Peace",
      "chain": "sol",
      "ca": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
-     "icon": "https://sgrs.debot.ai/logo/b09b7bdba35c05ca7b0c8cfa6d10e4b6.webp",
-     "mcap": 44305.16372927333
+     "icon": "suBjIYCbtrbUTZmr",
+     "mcap": 2387
     }
    ]
   },
   {
-   "name": "BSC 龙羊双线接力",
-   "desc": "Druk 雷龙与羊羔、蚂蚁雪球同日上线，BSC 题材多元化，资金在龙系与羊系间分流接力。",
+   "name": "动物系老梗在以太坊低调复活",
+   "desc": "MRFROG、SPAWN等动物与怪诞题材在以太坊上线，量能偏小，属于低热度试探性资金。",
    "tokens": [
     {
-     "symbol": "Druk",
+     "symbol": "MRFROG",
      "chain": "bsc",
-     "ca": "0xca520000000000000000005d9f4c8f525aaa7777",
-     "icon": "https://sgrs.debot.ai/logo/3327a30fb5e84c66ed81f4602a17bce9.webp",
-     "mcap": 150854.567592509
+     "ca": "0xCe83B10a1C85e737622f0766cb0833ce5AeDB115",
+     "icon": "APvcLdwtroZszmoI",
+     "mcap": 53108
     },
     {
-     "symbol": "羊羔",
+     "symbol": "SPAWN",
      "chain": "bsc",
-     "ca": "0xca52000000000000000000d21ea132d8d7a97777",
-     "icon": "https://sgrs.debot.ai/logo/15f38302234e3ddc9f1f075adf4ee036.webp",
-     "mcap": 3466.726566
-    },
-    {
-     "symbol": "蚂蚁雪球🔥🔥🔥🔥🔥",
-     "chain": "bsc",
-     "ca": "0xae220b9679637ea2489c9d20b1716d6999217777",
-     "icon": "https://sgrs.debot.ai/logo/fd43ab635480891a59017b434b2e247b.webp",
-     "mcap": 9758.601599852427
+     "ca": "0xd9cA91E3FADE904B6de6622Baf365bF1ed3d1264",
+     "icon": "AiqGapQjd_ggrc-T",
+     "mcap": 10308
     }
    ]
   }
