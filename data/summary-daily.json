@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T10:01:19.356360+08:00",
+ "generated_at": "2027-01-02T15:04:38.565276+08:00",
  "source": "tag-log",
  "periods": {
   "morning": {
@@ -54,19 +54,62 @@
      "mcap": 4266
     }
    ]
+  },
+  "afternoon": {
+   "themes": [
+    {
+     "text": "#动物Meme持续发酵",
+     "hits": 5
+    },
+    {
+     "text": "#$SIR 聪明钱扎堆",
+     "hits": 5
+    },
+    {
+     "text": "#新币发行加速",
+     "hits": 5
+    },
+    {
+     "text": "#BSC链新币最密集",
+     "hits": 3
+    },
+    {
+     "text": "#$Grok5 同名代币",
+     "hits": 1
+    }
+   ],
+   "coins": [
+    {
+     "symbol": "$SIR",
+     "chain": "sol",
+     "ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+     "hits": 10,
+     "icon": "https://cdn.dexscreener.com/cms/images/SKx7MrGF2mpWMBCK?width=800&height=800&quality=95&format=auto",
+     "mcap": 1170785
+    },
+    {
+     "symbol": "$Grok5",
+     "chain": "bsc",
+     "ca": "0xca520000000000000000005477d8bf985a067777",
+     "hits": 2,
+     "mcap": 8440
+    },
+    {
+     "symbol": "$Justitia",
+     "chain": "bsc",
+     "ca": "0x10cf7284001b5f4e7c8557a82ed95763592d7777",
+     "hits": 1,
+     "icon": "https://cdn.dexscreener.com/cms/images/hvlbg2gASnxt1faU?width=800&height=800&quality=95&format=auto",
+     "mcap": 3012
+    }
+   ]
   }
  },
  "tags": [
   {
-   "text": "#动物Meme持续发酵",
-   "coin_symbol": "$SIR",
-   "coin_ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-   "coin_chain": "sol"
-  },
-  {
    "text": "#BSC链新币最密集",
-   "coin_symbol": "$Justitia",
-   "coin_ca": "0x10cf7284001b5f4e7c8557a82ed95763592d7777",
+   "coin_symbol": "$Koko",
+   "coin_ca": "0xca520000000000000000006a4ae433c4775c7777",
    "coin_chain": "bsc"
   },
   {
@@ -77,8 +120,8 @@
   },
   {
    "text": "#新币发行加速",
-   "coin_symbol": "$Backed",
-   "coin_ca": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+   "coin_symbol": "$GROKBOY",
+   "coin_ca": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
    "coin_chain": "sol"
   }
  ],
@@ -86,15 +129,9 @@
   "2027-01-02": {
    "tags": [
     {
-     "text": "#动物Meme持续发酵",
-     "coin_symbol": "$SIR",
-     "coin_ca": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-     "coin_chain": "sol"
-    },
-    {
      "text": "#BSC链新币最密集",
-     "coin_symbol": "$Justitia",
-     "coin_ca": "0x10cf7284001b5f4e7c8557a82ed95763592d7777",
+     "coin_symbol": "$Koko",
+     "coin_ca": "0xca520000000000000000006a4ae433c4775c7777",
      "coin_chain": "bsc"
     },
     {
@@ -105,8 +142,8 @@
     },
     {
      "text": "#新币发行加速",
-     "coin_symbol": "$Backed",
-     "coin_ca": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+     "coin_symbol": "$GROKBOY",
+     "coin_ca": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
      "coin_chain": "sol"
     }
    ],
